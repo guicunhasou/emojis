@@ -28,20 +28,26 @@
         <button type="button" class="seta baixo direita" id="proximoBoca" aria-label="Próxima boca"><img src="images/seta-dir.svg" alt=""></button>
       </div>
 
-      <div class="emoji" role="img" aria-label="Emoji com olhos 1 de 30 e boca 1 de 28">
+      <div class="emoji" id="expressao" role="img" aria-label="Emoji com olhos 1 de 31, boca 1 de 29 e nenhum acessório">
         <img class="elemento base" src="images/bases/base01.png" alt="">
         <img class="elemento olhos" id="olhos" src="images/olhos/olhos01.svg" alt="">
         <img class="elemento boca" id="boca" src="images/bocas/boca01.svg" alt="">
+        <img class="elemento acessorio" id="acessorio" alt="" hidden>
       </div>
 
     </main>
 
-    <button type="button" class="aleatorio" id="aleatorio" aria-label="Gerar combinação aleatória" title="Gerar combinação aleatória">
-      <span class="dado" aria-hidden="true"></span>
-    </button>
+    <div class="personalizacao" role="group" aria-label="Acessório e combinação" aria-describedby="instrucoes">
+      <button type="button" class="controle acessorios sem-acessorio" id="trocarAcessorio" aria-controls="expressao" aria-label="Acessório: nenhum. Trocar para óculos escuros" title="Acessório: nenhum. Trocar para óculos escuros">
+        <span class="icone-acessorio" aria-hidden="true"><img src="images/acessorios/oculos-escuros.svg" alt=""></span>
+      </button>
+      <button type="button" class="controle aleatorio" id="aleatorio" aria-label="Gerar combinação aleatória" title="Gerar combinação aleatória">
+        <span class="dado" aria-hidden="true"></span>
+      </button>
+    </div>
 
-    <p id="instrucoes" class="somente-leitura">As setas de cima trocam os olhos; as de baixo trocam a boca. Use Tab para escolher um botão e Enter ou Espaço para ativar. Com foco nas setas, use I/O para olhos anteriores/próximos e V/B para boca anterior/próxima. O botão de dado sorteia olhos e boca.</p>
-    <p id="selecao" class="somente-leitura" role="status" aria-atomic="true">Olhos 1 de 30 · Boca 1 de 28</p>
+    <p id="instrucoes" class="somente-leitura">As setas de cima trocam os olhos; as de baixo trocam a boca. Use Tab para escolher um botão e Enter ou Espaço para ativar. Com foco nas setas, use I/O para olhos anteriores/próximos e V/B para boca anterior/próxima. O botão de acessório alterna entre nenhum e óculos escuros; nele, as setas do teclado também mudam a opção. Os óculos cobrem os olhos, mas sua seleção é mantida. O botão de dado sorteia olhos, boca e acessório, incluindo nenhum.</p>
+    <p id="selecao" class="somente-leitura" role="status" aria-atomic="true">Olhos 1 de 31 · Boca 1 de 29 · Acessório: nenhum</p>
 
     <script src="script.js"></script>
     
