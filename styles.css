@@ -46,19 +46,22 @@ body {
   pointer-events: none;
 }
 
-.seta {
+.seta, .aleatorio {
   padding: 0;
   display: grid;
   place-items: center;
+  border-radius: 50%;
+  background-color: hsl(330, 95%, 95%);
+  cursor: pointer;
+}
+
+.seta {
   position: absolute;
   width: 5vw;
   height: 5vw;
   min-width: 44px;
   min-height: 44px;
-  border-radius: 50%;
   border: var(--borda) solid #FB6AB2;
-  background-color: hsl(330, 95%, 95%);
-  cursor: pointer;
   pointer-events: auto;
 }
 
@@ -80,11 +83,11 @@ body {
   top: 65%;
 }
 
-.seta:hover{
+.seta:hover, .aleatorio:hover {
   background-color: hsl(330, 95%, 90%);
 }
 
-.seta:active {
+.seta:active, .aleatorio:active {
   background-color: hsl(330, 95%, 80%);
 }
 
@@ -138,9 +141,41 @@ body {
   height: 100%;
 }
 
-.seta:focus-visible {
+.seta:focus-visible, .aleatorio:focus-visible {
   outline: 3px solid #54203f;
   outline-offset: 4px;
+}
+
+.aleatorio {
+  flex-shrink: 0;
+  width: clamp(52px, 7vw, 72px);
+  height: clamp(52px, 7vw, 72px);
+  margin-top: 1.5rem;
+  border: clamp(3px, 0.5vw, 6px) solid #FB6AB2;
+  color: #84204E;
+  font-size: clamp(20px, 2.5vw, 28px);
+}
+
+.dado {
+  position: relative;
+  width: 1em;
+  height: 1em;
+  border: 0.09em solid currentColor;
+  border-radius: 0.2em;
+  transform: rotate(-12deg);
+}
+
+.dado::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.16em;
+  height: 0.16em;
+  border-radius: 50%;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+  box-shadow: -0.28em -0.28em, 0.28em -0.28em, -0.28em 0.28em, 0.28em 0.28em;
 }
 
 .somente-leitura {

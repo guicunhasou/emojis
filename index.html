@@ -36,7 +36,11 @@
 
     </main>
 
-    <p id="instrucoes" class="somente-leitura">As setas de cima trocam os olhos; as de baixo trocam a boca. Use Tab para escolher um botão e Enter ou Espaço para ativar. Com foco nas setas, use I/O para olhos anteriores/próximos e V/B para boca anterior/próxima.</p>
+    <button type="button" class="aleatorio" id="aleatorio" aria-label="Gerar combinação aleatória" title="Gerar combinação aleatória">
+      <span class="dado" aria-hidden="true"></span>
+    </button>
+
+    <p id="instrucoes" class="somente-leitura">As setas de cima trocam os olhos; as de baixo trocam a boca. Use Tab para escolher um botão e Enter ou Espaço para ativar. Com foco nas setas, use I/O para olhos anteriores/próximos e V/B para boca anterior/próxima. O botão de dado sorteia olhos e boca.</p>
     <p id="selecao" class="somente-leitura" role="status" aria-atomic="true">Olhos 1 de 30 · Boca 1 de 28</p>
 
     <script src="script.js"></script>
