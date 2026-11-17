@@ -1,7 +1,9 @@
 body {
   margin: 0;
-  padding: 0;
-  height: 100vh;
+  padding: clamp(3rem, 10vw, 8rem) 1.5rem 2rem;
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -11,6 +13,7 @@ body {
 }
 
 .fundo {
+  flex-shrink: 0;
   position: relative;
   width: 32vw;
   height: 32vw;
@@ -36,6 +39,9 @@ body {
 }
 
 .seta {
+  padding: 0;
+  display: grid;
+  place-items: center;
   position: absolute;
   width: 5vw;
   height: 5vw;
@@ -132,4 +138,28 @@ body {
   .seta.direita {
     right: -6.5vw;
   }
+}
+.seta img {
+  width: 100%;
+  height: 100%;
+}
+
+.seta:focus-visible {
+  outline: 3px solid #54203f;
+  outline-offset: 4px;
+}
+
+.instrucoes, .selecao {
+  max-width: 42rem;
+  color: #54203f;
+  font: 1rem/1.5 system-ui, sans-serif;
+  text-align: center;
+}
+
+.instrucoes {
+  margin: 2rem 0 0;
+}
+
+.selecao {
+  margin: 0.75rem 0 0;
 }

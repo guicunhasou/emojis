@@ -1,12 +1,3 @@
-let lastTouchEnd = 0;
-document.addEventListener('touchend', function(event) {
-    const now = (new Date()).getTime();
-    if (now - lastTouchEnd <= 300) {
-        event.preventDefault();
-    }
-    lastTouchEnd = now;
-}, false);
-
 let numeroImgOlhosAtual = 1;
 let numeroImgBocaAtual = 1;
 const totalImagensOlhos = 30;
@@ -14,14 +5,22 @@ const totalImagensBocas = 28;
 const imagemOlhosMostrada = document.getElementById('olhos');
 const imagemBocaMostrada = document.getElementById('boca');
 
+function atualizarSelecao() {
+  const descricao = `Olhos ${numeroImgOlhosAtual} de ${totalImagensOlhos} · Boca ${numeroImgBocaAtual} de ${totalImagensBocas}`;
+  document.getElementById('selecao').textContent = descricao;
+  document.querySelector('.emoji').setAttribute('aria-label', `Emoji: ${descricao}`);
+}
+
 function trocarImagemOlhos() {
   let numeroAlteradoOlhos = numeroImgOlhosAtual.toString().padStart(2, '0');
   imagemOlhosMostrada.src = `images/olhos/olhos${numeroAlteradoOlhos}.svg`;
+  atualizarSelecao();
 }    
 
 function trocarImagemBoca() {
   let numeroAlteradoBoca = numeroImgBocaAtual.toString().padStart(2, '0');
   imagemBocaMostrada.src = `images/bocas/boca${numeroAlteradoBoca}.svg`;
+  atualizarSelecao();
 }
 
 document.getElementById('proximoOlhos').addEventListener('click', function() {
@@ -44,7 +43,8 @@ document.getElementById('anteriorBoca').addEventListener('click', function() {
   trocarImagemBoca();
 });
 
-document.addEventListener('keydown', function(event) {
+document.querySelector('.navegacao').addEventListener('keydown', function(event) {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
   if (event.key.toLowerCase() === 'o') {
       numeroImgOlhosAtual = numeroImgOlhosAtual < totalImagensOlhos ? numeroImgOlhosAtual + 1 : 1;
       trocarImagemOlhos();
