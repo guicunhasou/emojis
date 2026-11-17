@@ -1,7 +1,9 @@
 body {
   margin: 0;
-  padding: 0;
-  height: 100vh;
+  padding: clamp(3rem, 10vw, 8rem) 1.5rem 2rem;
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -11,11 +13,13 @@ body {
 }
 
 .fundo {
+  --borda: 0.5vw;
+  flex-shrink: 0;
   position: relative;
   width: 32vw;
   height: 32vw;
   border-radius: 20%;
-  border: 0.5vw solid #FB6AB2;
+  border: var(--borda) solid #FB6AB2;
   background: linear-gradient(243deg, #FDBFE2 7.84%, #FA9ACF 91.01%);
 }
 
@@ -35,23 +39,40 @@ body {
   width: 20vw;
 }
 
-.seta {
+.navegacao {
   position: absolute;
-  width: 5vw;
-  height: 5vw;
-  transform: translateY(-50%);
+  /* A referência passa pelo meio da borda, em todos os quatro lados. */
+  inset: calc(var(--borda) / -2);
+  pointer-events: none;
+}
+
+.seta, .aleatorio {
+  padding: 0;
+  display: grid;
+  place-items: center;
   border-radius: 50%;
-  border: 0.5vw solid hsl(330, 95%, 70%);
   background-color: hsl(330, 95%, 95%);
   cursor: pointer;
 }
 
+.seta {
+  position: absolute;
+  width: 5vw;
+  height: 5vw;
+  min-width: 44px;
+  min-height: 44px;
+  border: var(--borda) solid #FB6AB2;
+  pointer-events: auto;
+}
+
 .seta.esquerda {
-  left: -3.5vw;
+  left: 0;
+  transform: translate(-50%, -50%);
 }
 
 .seta.direita {
-  right: -3.5vw;
+  right: 0;
+  transform: translate(50%, -50%);
 }
 
 .seta.cima {
@@ -62,20 +83,20 @@ body {
   top: 65%;
 }
 
-.seta:hover{
+.seta:hover, .aleatorio:hover {
   background-color: hsl(330, 95%, 90%);
 }
 
-.seta:active {
+.seta:active, .aleatorio:active {
   background-color: hsl(330, 95%, 80%);
 }
 
 @media (max-width: 1440px) {
 
 	.fundo {
+    --borda: 0.8vw;
     width: 45vw;
     height: 45vw;
-    border: 0.8vw solid #FB6AB2;
   }
 
   .logo {
@@ -90,24 +111,15 @@ body {
   .seta {
     width: 7vw;
     height: 7vw;
-    border: 0.8vw solid #FB6AB2;
-  }
-
-  .seta.esquerda {
-    left: -5vw;
-  }
-  
-  .seta.direita {
-    right: -5vw;
   }
 }
 
 @media (max-width: 1024px) {
 
 	.fundo {
+    --borda: 1.1vw;
     width: 65vw;
     height: 65vw;
-    border: 1.1vw solid #FB6AB2;
   }
 
   .logo {
@@ -122,14 +134,58 @@ body {
   .seta {
     width: 10vw;
     height: 10vw;
-    border: 1.1vw solid #FB6AB2;
   }
+}
+.seta img {
+  width: 100%;
+  height: 100%;
+}
 
-  .seta.esquerda {
-    left: -6.5vw;
-  }
-  
-  .seta.direita {
-    right: -6.5vw;
-  }
+.seta:focus-visible, .aleatorio:focus-visible {
+  outline: 3px solid #54203f;
+  outline-offset: 4px;
+}
+
+.aleatorio {
+  flex-shrink: 0;
+  width: clamp(52px, 7vw, 72px);
+  height: clamp(52px, 7vw, 72px);
+  margin-top: 1.5rem;
+  border: clamp(3px, 0.5vw, 6px) solid #FB6AB2;
+  color: #84204E;
+  font-size: clamp(20px, 2.5vw, 28px);
+}
+
+.dado {
+  position: relative;
+  width: 1em;
+  height: 1em;
+  border: 0.09em solid currentColor;
+  border-radius: 0.2em;
+  transform: rotate(-12deg);
+}
+
+.dado::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.16em;
+  height: 0.16em;
+  border-radius: 50%;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+  box-shadow: -0.28em -0.28em, 0.28em -0.28em, -0.28em 0.28em, 0.28em 0.28em;
+}
+
+.somente-leitura {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }

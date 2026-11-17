@@ -1,61 +1,67 @@
-let lastTouchEnd = 0;
-document.addEventListener('touchend', function(event) {
-    const now = (new Date()).getTime();
-    if (now - lastTouchEnd <= 300) {
-        event.preventDefault();
-    }
-    lastTouchEnd = now;
-}, false);
+// Somente os grupos disponíveis participam da navegação e do sorteio.
+const grupos = {
+  olhos: {
+    atual: 1,
+    total: 30,
+    rotulo: 'Olhos',
+    imagem: document.getElementById('olhos'),
+    caminho: numero => `images/olhos/olhos${numero}.svg`
+  },
+  boca: {
+    atual: 1,
+    total: 28,
+    rotulo: 'Boca',
+    imagem: document.getElementById('boca'),
+    caminho: numero => `images/bocas/boca${numero}.svg`
+  }
+};
 
-let numeroImgOlhosAtual = 1;
-let numeroImgBocaAtual = 1;
-const totalImagensOlhos = 30;
-const totalImagensBocas = 28;
-const imagemOlhosMostrada = document.getElementById('olhos');
-const imagemBocaMostrada = document.getElementById('boca');
-
-function trocarImagemOlhos() {
-  let numeroAlteradoOlhos = numeroImgOlhosAtual.toString().padStart(2, '0');
-  imagemOlhosMostrada.src = `images/olhos/olhos${numeroAlteradoOlhos}.svg`;
-}    
-
-function trocarImagemBoca() {
-  let numeroAlteradoBoca = numeroImgBocaAtual.toString().padStart(2, '0');
-  imagemBocaMostrada.src = `images/bocas/boca${numeroAlteradoBoca}.svg`;
+function atualizarSelecao() {
+  const descricao = Object.values(grupos)
+    .map(grupo => `${grupo.rotulo} ${grupo.atual} de ${grupo.total}`)
+    .join(' · ');
+  document.getElementById('selecao').textContent = descricao;
+  document.querySelector('.emoji').setAttribute('aria-label', `Emoji: ${descricao}`);
 }
 
-document.getElementById('proximoOlhos').addEventListener('click', function() {
-  numeroImgOlhosAtual = numeroImgOlhosAtual < totalImagensOlhos ? numeroImgOlhosAtual + 1 : 1;
-  trocarImagemOlhos();
-});    
+function atualizarImagem(grupo) {
+  grupo.imagem.src = grupo.caminho(String(grupo.atual).padStart(2, '0'));
+}
 
-document.getElementById('anteriorOlhos').addEventListener('click', function() {
-  numeroImgOlhosAtual = numeroImgOlhosAtual > 1 ? numeroImgOlhosAtual - 1 : totalImagensOlhos;
-  trocarImagemOlhos();
-});    
+function trocarParte(nome, passo) {
+  const grupo = grupos[nome];
+  grupo.atual = (grupo.atual - 1 + passo + grupo.total) % grupo.total + 1;
+  atualizarImagem(grupo);
+  atualizarSelecao();
+}
 
-document.getElementById('proximoBoca').addEventListener('click', function() {
-  numeroImgBocaAtual = numeroImgBocaAtual < totalImagensBocas ? numeroImgBocaAtual + 1 : 1;
-  trocarImagemBoca();
+const controles = {
+  anteriorOlhos: ['olhos', -1],
+  proximoOlhos: ['olhos', 1],
+  anteriorBoca: ['boca', -1],
+  proximoBoca: ['boca', 1]
+};
+
+Object.entries(controles).forEach(([id, [nome, passo]]) => {
+  document.getElementById(id).addEventListener('click', () => trocarParte(nome, passo));
 });
 
-document.getElementById('anteriorBoca').addEventListener('click', function() {
-  numeroImgBocaAtual = numeroImgBocaAtual > 1 ? numeroImgBocaAtual - 1 : totalImagensBocas;
-  trocarImagemBoca();
+document.getElementById('aleatorio').addEventListener('click', function() {
+  Object.values(grupos).forEach(grupo => {
+    grupo.atual = Math.floor(Math.random() * grupo.total) + 1;
+    atualizarImagem(grupo);
+  });
+  atualizarSelecao();
 });
 
-document.addEventListener('keydown', function(event) {
-  if (event.key.toLowerCase() === 'o') {
-      numeroImgOlhosAtual = numeroImgOlhosAtual < totalImagensOlhos ? numeroImgOlhosAtual + 1 : 1;
-      trocarImagemOlhos();
-  } else if (event.key.toLowerCase() === 'i') {
-      numeroImgOlhosAtual = numeroImgOlhosAtual > 1 ? numeroImgOlhosAtual - 1 : totalImagensOlhos;
-      trocarImagemOlhos();
-  } else if (event.key.toLowerCase() === 'b') {
-      numeroImgBocaAtual = numeroImgBocaAtual < totalImagensBocas ? numeroImgBocaAtual + 1 : 1;
-      trocarImagemBoca();
-  } else if (event.key.toLowerCase() === 'v') {
-      numeroImgBocaAtual = numeroImgBocaAtual > 1 ? numeroImgBocaAtual - 1 : totalImagensBocas;
-      trocarImagemBoca();
+const atalhos = { i: controles.anteriorOlhos, o: controles.proximoOlhos,
+  v: controles.anteriorBoca, b: controles.proximoBoca };
+
+document.querySelector('.navegacao').addEventListener('keydown', function(event) {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
+  const acao = atalhos[event.key.toLowerCase()];
+  if (acao) {
+    event.preventDefault();
+    trocarParte(...acao);
   }
 });
