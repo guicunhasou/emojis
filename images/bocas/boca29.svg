@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g clip-path="url(#boca-diagonal-clip0_73_801)"><rect x="10.0105" y="20.7861" width="11.9062" height="1.89062" rx="0.945312" transform="rotate(-15.5737 10.0105 20.7861)" fill="url(#boca-diagonal-paint11_linear_73_801)" />
+<rect x="10.0105" y="20.7861" width="11.9062" height="1.89062" rx="0.945312" transform="rotate(-15.5737 10.0105 20.7861)" fill="url(#boca-diagonal-paint12_linear_73_801)" />
+<rect x="10.0105" y="20.7861" width="11.9062" height="1.89062" rx="0.945312" transform="rotate(-15.5737 10.0105 20.7861)" fill="url(#boca-diagonal-paint13_radial_73_801)" />
+<rect x="10.0105" y="20.7861" width="11.9062" height="1.89062" rx="0.945312" transform="rotate(-15.5737 10.0105 20.7861)" fill="url(#boca-diagonal-paint14_linear_73_801)" />
+</g><defs><linearGradient id="boca-diagonal-paint11_linear_73_801" x1="15.9636" y1="20.7861" x2="15.9636" y2="22.4268" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4B383A" />
+<stop offset="1" stop-color="#53265D" />
+</linearGradient>
+<linearGradient id="boca-diagonal-paint12_linear_73_801" x1="10.0105" y1="21.7314" x2="11.1355" y2="21.7314" gradientUnits="userSpaceOnUse">
+<stop stop-color="#503333" />
+<stop offset="1" stop-color="#503333" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="boca-diagonal-paint13_radial_73_801" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.9675 21.2492) rotate(160.527) scale(1.5746 1.22898)">
+<stop stop-color="#605052" />
+<stop offset="1" stop-color="#605052" stop-opacity="0" />
+</radialGradient>
+<linearGradient id="boca-diagonal-paint14_linear_73_801" x1="15.9636" y1="20.7861" x2="15.9636" y2="22.6768" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C4B51" stop-opacity="0" />
+<stop offset="0.453125" stop-color="#5C4B51" />
+<stop offset="1" stop-color="#5C4B51" stop-opacity="0" />
+</linearGradient>
+<clipPath id="boca-diagonal-clip0_73_801">
+<rect width="32" height="32" fill="white" />
+</clipPath>
+</defs><metadata>Prova de conceito; fonte: Face with diagonal mouth.svg; SHA-256: 63e8936478bf564c11acdbd4f9d2ea0842e031b95cfa4b0b1bc05ae8c558c6cf; grupos de inspeção: [3]. Geometria e área 32x32 preservadas.</metadata></svg>
