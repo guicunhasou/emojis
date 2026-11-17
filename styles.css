@@ -45,6 +45,8 @@ body {
   position: absolute;
   width: 5vw;
   height: 5vw;
+  min-width: 44px;
+  min-height: 44px;
   transform: translateY(-50%);
   border-radius: 50%;
   border: 0.5vw solid hsl(330, 95%, 70%);
