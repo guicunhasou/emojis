@@ -17,7 +17,13 @@ const catalogoComponentes = {
     { rotulo: "olhos semicerrados assimétricos", caminho: "images/olhos/olhos38.svg" }
   ],
   boca: [
-    ...partesNumeradas('bocas', 'boca', 29)
+    ...partesNumeradas('bocas', 'boca', 29),
+    { rotulo: "boca com dentes incisivos", caminho: "images/bocas/boca30.svg" },
+    { rotulo: "lábios de palhaço", caminho: "images/bocas/boca31.svg" },
+    { rotulo: "boca e língua de dinheiro", caminho: "images/bocas/boca32.svg" },
+    { rotulo: "boca de náusea", caminho: "images/bocas/boca33.svg" },
+    { rotulo: "boca com presas", caminho: "images/bocas/boca34.svg" },
+    { rotulo: "boca em zigue-zague", caminho: "images/bocas/boca35.svg" }
   ],
   acessorio: [
     { rotulo: 'óculos escuros', caminho: 'images/acessorios/oculos-escuros.svg' }

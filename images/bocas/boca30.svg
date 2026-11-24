@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M23 20C23 23.87 19.87 27 16 27C12.13 27 9 23.87 9 20H16H23Z" fill="url(#b10-paint9_radial_73_780)" />
+<path d="M13 20H19V20.5C19 21.0523 18.5523 21.5 18 21.5H14C13.4477 21.5 13 21.0523 13 20.5V20Z" fill="url(#b10-paint10_linear_73_780)" />
+<defs><radialGradient id="b10-paint9_radial_73_780" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16 28.5556) rotate(-90) scale(9.55556 19.1111)">
+<stop stop-color="#F70A8D" />
+<stop offset="1" stop-color="#89029C" />
+</radialGradient>
+<linearGradient id="b10-paint10_linear_73_780" x1="16" y1="20" x2="16" y2="21.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CEA4F3" />
+<stop offset="0.279919" stop-color="#ECCDFF" />
+<stop offset="1" stop-color="white" />
+</linearGradient>
+</defs><metadata>B10 · E067 Nerd face.svg · SHA-256 c5289333254eef89d28a5374307a7943576b9fc13e181f81a222536a2e77d6e7 · camadas 1-2</metadata></svg>

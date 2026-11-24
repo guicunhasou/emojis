@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M15.9988 26C8.99878 26 8.99878 19 8.99878 19H22.9988C22.9988 19 22.9988 26 15.9988 26Z" fill="url(#b17-paint38_radial_73_1177)" />
+<use xlink:href="#b17-stroke3_73_1177" fill="url(#b17-paint39_radial_73_1177)" />
+<use xlink:href="#b17-stroke3_73_1177" fill="url(#b17-paint40_linear_73_1177)" />
+<use xlink:href="#b17-stroke3_73_1177" fill="url(#b17-paint41_linear_73_1177)" />
+<use xlink:href="#b17-stroke3_73_1177" fill="url(#b17-paint42_linear_73_1177)" />
+<use xlink:href="#b17-stroke3_73_1177" fill="url(#b17-paint43_linear_73_1177)" />
+<use xlink:href="#b17-stroke3_73_1177" fill="url(#b17-paint44_radial_73_1177)" />
+<use xlink:href="#b17-stroke4_73_1177" fill="url(#b17-paint45_linear_73_1177)" />
+<use xlink:href="#b17-stroke4_73_1177" fill="url(#b17-paint46_linear_73_1177)" />
+<use xlink:href="#b17-stroke4_73_1177" fill="url(#b17-paint47_linear_73_1177)" />
+<use xlink:href="#b17-stroke4_73_1177" fill="url(#b17-paint48_linear_73_1177)" />
+<path d="M16 22.5C16.2761 22.5 16.5 22.7239 16.5 23V23.5C16.5 23.5283 16.4977 23.556 16.4932 23.583C17.0793 23.7869 17.5 24.3443 17.5 25C17.5 25.2761 17.2761 25.5 17 25.5C16.7239 25.5 16.5 25.2761 16.5 25C16.5 24.7239 16.2761 24.5 16 24.5H15.9271C15.6912 24.5 15.5 24.6912 15.5 24.9271C15.5 25.0888 15.5914 25.2367 15.7361 25.309L16.7111 25.7966C17.1946 26.0383 17.5 26.5324 17.5 27.0729C17.5 27.7138 17.0776 28.256 16.496 28.4363C16.4986 28.4571 16.5 28.4784 16.5 28.5V29C16.5 29.2761 16.2761 29.5 16 29.5C15.7239 29.5 15.5 29.2761 15.5 29V28.5C15.5 28.4717 15.5023 28.444 15.5068 28.417C14.9207 28.2131 14.5 27.6557 14.5 27C14.5 26.7239 14.7239 26.5 15 26.5C15.2761 26.5 15.5 26.7239 15.5 27C15.5 27.2761 15.7239 27.5 16 27.5H16.0729C16.3088 27.5 16.5 27.3088 16.5 27.0729C16.5 26.9112 16.4086 26.7633 16.2639 26.691L15.2889 26.2034C14.8054 25.9617 14.5 25.4676 14.5 24.9271C14.5 24.2862 14.9224 23.744 15.504 23.5637C15.5014 23.5429 15.5 23.5216 15.5 23.5V23C15.5 22.7239 15.7239 22.5 16 22.5Z" fill="#523850" />
+<defs><radialGradient id="b17-paint38_radial_73_1177" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15.9988 27.5556) rotate(-90) scale(8.55556 17.1111)">
+<stop stop-color="#F70A8D" />
+<stop offset="1" stop-color="#89029C" />
+</radialGradient>
+<radialGradient id="b17-paint39_radial_73_1177" cx="0" cy="0" r="1" gradientTransform="matrix(1.31971 11.1407 -8.91376 1.70577 15.213 22.2969)" gradientUnits="userSpaceOnUse">
+<stop offset="0.4375" stop-color="#50F299" />
+<stop offset="0.608387" stop-color="#82FFBB" />
+<stop offset="0.634764" stop-color="#82FFBB" />
+<stop offset="0.793443" stop-color="#50F09A" />
+</radialGradient>
+<linearGradient id="b17-paint40_linear_73_1177" x1="20.2017" y1="22.6478" x2="19.5408" y2="25.1483" gradientUnits="userSpaceOnUse">
+<stop stop-color="#49EF91" />
+<stop offset="1" stop-color="#4FF297" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b17-paint41_linear_73_1177" x1="10.5" y1="28" x2="16.9521" y2="25.8684" gradientUnits="userSpaceOnUse">
+<stop offset="0.321346" stop-color="#40AE95" />
+<stop offset="1" stop-color="#40B794" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b17-paint42_linear_73_1177" x1="16.5" y1="33" x2="16.4563" y2="28.4907" gradientUnits="userSpaceOnUse">
+<stop offset="0.321346" stop-color="#57B6B8" />
+<stop offset="1" stop-color="#57B6B8" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b17-paint43_linear_73_1177" x1="16.0142" y1="21.62" x2="17.1453" y2="26.2076" gradientUnits="userSpaceOnUse">
+<stop stop-color="#44CA7E" />
+<stop offset="1" stop-color="#45C57C" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="b17-paint44_radial_73_1177" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.0142 26.8955) rotate(87.4948) scale(11.1151 20.7535)">
+<stop offset="0.348077" stop-color="#44C07B" stop-opacity="0" />
+<stop offset="0.541669" stop-color="#142920" />
+</radialGradient>
+<linearGradient id="b17-paint45_linear_73_1177" x1="15.9988" y1="18.1137" x2="15.9988" y2="19.5664" gradientUnits="userSpaceOnUse">
+<stop stop-color="#ECCDFF" />
+<stop offset="1" stop-color="#FFEAFF" />
+</linearGradient>
+<linearGradient id="b17-paint46_linear_73_1177" x1="7.91614" y1="20.2685" x2="10.1326" y2="19.899" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FE9AFF" />
+<stop offset="1" stop-color="#EF9EF6" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b17-paint47_linear_73_1177" x1="23.8535" y1="20.6231" x2="21.95" y2="19.5407" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FE9AFF" />
+<stop offset="1" stop-color="#EF9EF6" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b17-paint48_linear_73_1177" x1="15.9988" y1="20.0591" x2="15.9988" y2="18.9414" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4DFFF" stop-opacity="0" />
+<stop offset="0.790987" stop-color="#FFB8FF" />
+<stop offset="1" stop-color="#DA7CE9" />
+</linearGradient>
+<path id="b17-stroke3_73_1177" d="M16.0155 31C21.0155 31 20.8855 24.8 21.0155 23.75C21.1155 22.9 20.6655 22.47 20.1755 22.18C19.6855 21.89 18.2155 21.62 16.0155 21.62C13.8155 21.62 12.3555 21.89 11.8555 22.18C11.3555 22.47 10.9055 22.9 11.0155 23.75C11.1455 24.8 11.0155 31 16.0155 31Z" />
+<path id="b17-stroke4_73_1177" d="M22.8588 20.43C22.9488 19.97 22.9988 19.49 22.9988 19C18.3388 19 11.8388 19 8.99878 19C8.99878 19.49 9.04878 19.96 9.13878 20.43H22.8588Z" />
+</defs><metadata>B17 · E065 Money-mouth face.svg · SHA-256 84969560e3847025bf60e182efe93db74ac49fb6cf9a92f690a81861bab72351 · camadas 3-6</metadata></svg>
