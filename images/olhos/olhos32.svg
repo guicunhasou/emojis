@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(0 -3)"><use xlink:href="#o04-stroke1_73_1232" fill="url(#o04-paint5_radial_73_1232)" />
+<use xlink:href="#o04-stroke1_73_1232" fill="url(#o04-paint6_radial_73_1232)" />
+<use xlink:href="#o04-stroke1_73_1232" fill="url(#o04-paint7_radial_73_1232)" />
+<use xlink:href="#o04-stroke1_73_1232" fill="url(#o04-paint8_radial_73_1232)" />
+<use xlink:href="#o04-stroke2_73_1232" fill="url(#o04-paint9_radial_73_1232)" />
+<use xlink:href="#o04-stroke2_73_1232" fill="url(#o04-paint10_radial_73_1232)" />
+<use xlink:href="#o04-stroke2_73_1232" fill="url(#o04-paint11_radial_73_1232)" />
+<use xlink:href="#o04-stroke2_73_1232" fill="url(#o04-paint12_radial_73_1232)" />
+<path d="M26.17 13.1101C26.95 13.8901 27.09 15.0101 26.48 15.6201C25.87 16.2301 24.75 16.0901 23.97 15.3101C23.19 14.5301 23.05 13.4101 23.66 12.8001C24.27 12.1901 25.4 12.3401 26.17 13.1101Z" fill="url(#o04-paint13_linear_73_1232)" />
+<path d="M12.89 13.1101C13.67 13.8901 13.81 15.0101 13.2 15.6201C12.59 16.2301 11.47 16.0901 10.69 15.3101C9.91 14.5301 9.77 13.4101 10.38 12.8001C10.99 12.1901 12.11 12.3401 12.89 13.1101Z" fill="url(#o04-paint14_linear_73_1232)" />
+</g><defs><radialGradient id="o04-paint5_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12.645 25.1178) rotate(-106.489) scale(11.7042 14.5244)">
+<stop stop-color="#482641" />
+<stop offset="0.234375" stop-color="#4A2943" />
+<stop offset="1" stop-color="#654F5F" />
+</radialGradient>
+<radialGradient id="o04-paint6_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.6738 17.9377) rotate(-142.786) scale(11.105 7.13314)">
+<stop offset="0.53125" stop-color="#1A1819" stop-opacity="0" />
+<stop offset="0.979459" stop-color="#1A1819" />
+</radialGradient>
+<radialGradient id="o04-paint7_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.3925 20.6564) rotate(-153.486) scale(15.5407 11.8197)">
+<stop offset="0.857975" stop-color="#A28D8F" stop-opacity="0" />
+<stop offset="1" stop-color="#A28D8F" />
+</radialGradient>
+<radialGradient id="o04-paint8_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(14.0616 16.282) rotate(95.6637) scale(3.7998 1.75322)">
+<stop stop-color="#624F5B" />
+<stop offset="1" stop-color="#604E5A" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="o04-paint9_radial_73_1232" cx="0" cy="0" r="1" gradientTransform="matrix(-3.32081 -11.2229 -13.9222 4.12242 25.3465 25.1178)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#482641" />
+<stop offset="0.234375" stop-color="#4A2943" />
+<stop offset="1" stop-color="#654F5F" />
+</radialGradient>
+<radialGradient id="o04-paint10_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.1425 17.1877) rotate(-139.304) scale(9.15014 7.86603)">
+<stop offset="0.494858" stop-color="#1A1819" stop-opacity="0" />
+<stop offset="0.979459" stop-color="#1A1819" />
+</radialGradient>
+<radialGradient id="o04-paint11_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.8925 13.2502) rotate(22.7928) scale(12.7453 20.3749)">
+<stop offset="0.713432" stop-color="#1A1819" stop-opacity="0" />
+<stop offset="0.979459" stop-color="#1A1819" />
+</radialGradient>
+<radialGradient id="o04-paint12_radial_73_1232" cx="0" cy="0" r="1" gradientTransform="matrix(-13.9014 -6.9375 5.27456 -10.5766 30.0924 20.6564)" gradientUnits="userSpaceOnUse">
+<stop offset="0.857975" stop-color="#A28D8F" stop-opacity="0" />
+<stop offset="1" stop-color="#A28D8F" />
+</radialGradient>
+<linearGradient id="o04-paint13_linear_73_1232" x1="25.07" y1="12.0543" x2="24.9823" y2="16" gradientUnits="userSpaceOnUse">
+<stop offset="0.197917" stop-color="white" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="o04-paint14_linear_73_1232" x1="11.79" y1="12.0543" x2="11.7023" y2="16" gradientUnits="userSpaceOnUse">
+<stop offset="0.197917" stop-color="white" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</linearGradient>
+<path id="o04-stroke1_73_1232" d="M13.86 20.7802C11.68 22.9602 9.4 21.7002 7.21 19.5102C5.02 17.3202 3.76 15.0502 5.94 12.8602C8.12 10.6702 11.67 10.6802 13.85 12.8602C16.03 15.0402 16.05 18.6002 13.86 20.7802Z" />
+<path id="o04-stroke2_73_1232" d="M19.14 20.7802C21.32 22.9602 23.6 21.7002 25.79 19.5102C27.98 17.3202 29.24 15.0502 27.06 12.8602C24.88 10.6702 21.33 10.6802 19.15 12.8602C16.97 15.0402 16.96 18.6002 19.14 20.7802Z" />
+</defs><metadata>O04 · E001 Alien.svg · SHA-256 f59682f8b01c6d5e12384aea058fd2e73c5b45a45c97cd9c4c6c69bf8b29488e · camadas 1-4</metadata></svg>

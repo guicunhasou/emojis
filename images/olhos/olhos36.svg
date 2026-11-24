@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(-0.5 -0.75)"><circle cx="11.5" cy="16" r="3" fill="white" />
+<circle cx="10.25" cy="16.25" r="0.75" fill="url(#o23-paint41_radial_73_939)" />
+<circle cx="21.5" cy="16" r="3" fill="white" />
+<circle cx="22.75" cy="16.25" r="0.75" fill="url(#o23-paint42_radial_73_939)" />
+<use xlink:href="#o23-stroke7_73_939" fill="url(#o23-paint56_radial_73_939)" />
+<use xlink:href="#o23-stroke7_73_939" fill="url(#o23-paint57_linear_73_939)" />
+<use xlink:href="#o23-stroke7_73_939" fill="url(#o23-paint58_radial_73_939)" />
+<use xlink:href="#o23-stroke7_73_939" fill="url(#o23-paint59_radial_73_939)" />
+<use xlink:href="#o23-stroke7_73_939" fill="url(#o23-paint60_linear_73_939)" />
+<use xlink:href="#o23-stroke7_73_939" fill="url(#o23-paint61_radial_73_939)" />
+<use xlink:href="#o23-stroke8_73_939" fill="url(#o23-paint62_radial_73_939)" />
+<use xlink:href="#o23-stroke8_73_939" fill="url(#o23-paint63_linear_73_939)" />
+<use xlink:href="#o23-stroke9_73_939" fill="#761F74" />
+<use xlink:href="#o23-stroke9_73_939" fill="url(#o23-paint64_radial_73_939)" />
+<use xlink:href="#o23-stroke9_73_939" fill="url(#o23-paint65_radial_73_939)" />
+<use xlink:href="#o23-stroke9_73_939" fill="url(#o23-paint66_radial_73_939)" />
+<use xlink:href="#o23-stroke9_73_939" fill="url(#o23-paint67_radial_73_939)" />
+<use xlink:href="#o23-stroke9_73_939" fill="url(#o23-paint68_linear_73_939)" />
+</g><defs><radialGradient id="o23-paint41_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10.5 16) rotate(116.565) scale(1.11803)">
+<stop offset="0.145833" stop-color="#6D2C78" />
+<stop offset="1" stop-color="#3E1C66" />
+</radialGradient>
+<radialGradient id="o23-paint42_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.9687 16.0781) rotate(125.446) scale(1.1316)">
+<stop offset="0.166667" stop-color="#6D2C78" />
+<stop offset="1" stop-color="#3E1C66" />
+</radialGradient>
+<radialGradient id="o23-paint56_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.827 13.4219) rotate(-69.9454) scale(4.05859 5.06409)">
+<stop offset="0.468047" stop-color="#56235F" />
+<stop offset="0.671875" stop-color="#974D96" />
+<stop offset="1" stop-color="#853D84" />
+</radialGradient>
+<linearGradient id="o23-paint57_linear_73_939" x1="18.1757" y1="11.6308" x2="19.2245" y2="10.7895" gradientUnits="userSpaceOnUse">
+<stop stop-color="#211965" />
+<stop offset="0.979167" stop-color="#211965" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="o23-paint58_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.3038 13.2552) rotate(-91.776) scale(2.37483 3.22363)">
+<stop offset="0.822917" stop-color="#772079" />
+<stop offset="0.979167" stop-color="#6B1871" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="o23-paint59_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.3038 13.2552) rotate(-91.8841) scale(2.79842 3.79862)">
+<stop offset="0.890625" stop-color="#6B1871" stop-opacity="0" />
+<stop offset="1" stop-color="#751E73" />
+</radialGradient>
+<linearGradient id="o23-paint60_linear_73_939" x1="18.4885" y1="11.9856" x2="19.2061" y2="11.1391" gradientUnits="userSpaceOnUse">
+<stop stop-color="#211965" />
+<stop offset="1" stop-color="#211965" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="o23-paint61_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.2854 13.2184) rotate(-91.9252) scale(2.19092 2.97399)">
+<stop offset="0.854231" stop-color="#580E50" />
+<stop offset="0.979167" stop-color="#6B1871" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="o23-paint62_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10.6563 13.0001) rotate(-72.6211) scale(4.28957 5.3523)">
+<stop offset="0.42538" stop-color="#56235F" />
+<stop offset="0.82297" stop-color="#91349D" />
+</radialGradient>
+<linearGradient id="o23-paint63_linear_73_939" x1="9.96877" y1="14.2501" x2="11.9063" y2="11.1563" gradientUnits="userSpaceOnUse">
+<stop stop-color="#211965" />
+<stop offset="0.979167" stop-color="#211965" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="o23-paint64_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.6245 13.2552) rotate(-88.224) scale(2.37483 3.22363)">
+<stop offset="0.822917" stop-color="#772079" />
+<stop offset="0.979167" stop-color="#6B1871" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="o23-paint65_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.4779 12.7768) rotate(-98.5143) scale(2.54336 3.4524)">
+<stop offset="0.790654" stop-color="#6B1871" stop-opacity="0" />
+<stop offset="1" stop-color="#662453" />
+</radialGradient>
+<radialGradient id="o23-paint66_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.6619 13.66) rotate(-86.4677) scale(2.98659 4.05404)">
+<stop offset="0.726173" stop-color="#580E50" />
+<stop offset="0.979167" stop-color="#6B1871" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="o23-paint67_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(13.7964 11.3784) rotate(-173.83) scale(0.684793 0.929548)">
+<stop stop-color="#88468C" />
+<stop offset="0.447917" stop-color="#8A4A8E" stop-opacity="0.239264" />
+<stop offset="0.848958" stop-color="#8B4B8E" stop-opacity="0" />
+</radialGradient>
+<linearGradient id="o23-paint68_linear_73_939" x1="8.20255" y1="13.3656" x2="8.75457" y2="12.5928" gradientUnits="userSpaceOnUse">
+<stop stop-color="#211965" />
+<stop offset="0.979167" stop-color="#211965" stop-opacity="0" />
+</linearGradient>
+<path id="o23-stroke7_73_939" d="M21.6023 11.4676C20.7857 11.417 20.0534 11.6844 19.699 11.9645C19.439 12.17 19.0617 12.1258 18.8562 11.8658C18.6507 11.6058 18.6949 11.2285 18.9549 11.023C19.5693 10.5375 20.6026 10.2033 21.6766 10.2699C22.7803 10.3383 23.967 10.8331 24.8193 12.0572C25.0087 12.3291 24.9417 12.7031 24.6698 12.8924C24.3979 13.0818 24.0239 13.0148 23.8346 12.7429C23.2181 11.8576 22.3892 11.5164 21.6023 11.4676Z" fill-rule="evenodd" clip-rule="evenodd" />
+<path id="o23-stroke8_73_939" d="M11.3247 11.4676C12.1413 11.417 12.8736 11.6844 13.228 11.9645C13.488 12.17 13.8653 12.1258 14.0708 11.8658C14.2763 11.6058 14.2321 11.2285 13.9721 11.023C13.3578 10.5375 12.3244 10.2033 11.2504 10.2699C10.1467 10.3383 8.95998 10.8331 8.10765 12.0572C7.9183 12.3291 7.98525 12.7031 8.2572 12.8924C8.52914 13.0818 8.90309 13.0148 9.09244 12.7429C9.70886 11.8576 10.5378 11.5164 11.3247 11.4676Z" fill-rule="evenodd" clip-rule="evenodd" />
+<path id="o23-stroke9_73_939" d="M11.3259 11.4676C12.1426 11.417 12.8749 11.6844 13.2293 11.9645C13.4893 12.17 13.8666 12.1258 14.0721 11.8658C14.2775 11.6058 14.2333 11.2285 13.9734 11.023C13.359 10.5375 12.3257 10.2033 11.2517 10.2699C10.148 10.3383 8.96127 10.8331 8.10894 12.0572C7.91958 12.3291 7.98654 12.7031 8.25848 12.8924C8.53042 13.0818 8.90437 13.0148 9.09373 12.7429C9.71015 11.8576 10.5391 11.5164 11.3259 11.4676Z" fill-rule="evenodd" clip-rule="evenodd" />
+</defs><metadata>O23 · E069 Ogre.svg · SHA-256 795da19db8073f238e772d762b686525da740a7943d58bd7ac7eaf0c19fb6c4a · camadas 6-9,15-17</metadata></svg>

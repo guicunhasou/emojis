@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M8 13C8 12.4477 8.44772 12 9 12H13C13.5523 12 14 12.4477 14 13C14 13.5523 13.5523 14 13 14H9C8.44772 14 8 13.5523 8 13Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#o33-paint7_linear_73_1009)" />
+<path d="M18 13C18 12.4477 18.4477 12 19 12H23C23.5523 12 24 12.4477 24 13C24 13.5523 23.5523 14 23 14H19C18.4477 14 18 13.5523 18 13Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#o33-paint8_linear_73_1009)" />
+<defs><linearGradient id="o33-paint7_linear_73_1009" x1="14" y1="12.5" x2="14" y2="13.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F3C43" />
+<stop offset="1" stop-color="#512756" />
+</linearGradient>
+<linearGradient id="o33-paint8_linear_73_1009" x1="24" y1="12.5" x2="24" y2="13.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F3C43" />
+<stop offset="1" stop-color="#512756" />
+</linearGradient>
+</defs><metadata>O33 · E019 Expressionless face.svg · SHA-256 391f6feaa8fa8cec347418fe091c65ebc88de76939068169f5bbb29694403298 · camadas 1-2</metadata></svg>
