@@ -1,28 +1,22 @@
 // Posições em unidades do canvas original 32 × 32, independentes por categoria.
 const ajuste = { passo: 0.5, limite: 3 };
-const grupos = {
-  olhos: {
-    atual: 1, total: 31, posicao: 0, rotulo: 'Olhos',
-    imagem: document.getElementById('olhos'),
-    previa: document.getElementById('previaOlhos'),
-    caminho: numero => `images/olhos/olhos${numero}.svg`
-  },
-  boca: {
-    atual: 1, total: 29, posicao: 0, rotulo: 'Boca',
-    imagem: document.getElementById('boca'),
-    previa: document.getElementById('previaBoca'),
-    caminho: numero => `images/bocas/boca${numero}.svg`
-  },
-  acessorio: {
-    atual: 1, posicao: 0, ativo: false, rotulo: 'Acessório',
-    get total() { return this.opcoes.length; },
-    imagem: document.getElementById('acessorio'),
-    previa: document.getElementById('previaAcessorio'),
-    opcoes: [
-      { rotulo: 'óculos escuros', caminho: 'images/acessorios/oculos-escuros.svg' }
-    ]
-  }
-};
+const grupos = Object.fromEntries([
+  ['olhos', 'Olhos', 'previaOlhos'],
+  ['boca', 'Boca', 'previaBoca'],
+  ['acessorio', 'Acessório', 'previaAcessorio']
+].map(([id, rotulo, idPrevia]) => {
+  const opcoes = catalogoComponentes[id];
+  return [id, {
+    atual: 1,
+    total: opcoes.length,
+    posicao: 0,
+    rotulo,
+    imagem: document.getElementById(id),
+    previa: document.getElementById(idPrevia),
+    opcoes
+  }];
+}));
+grupos.acessorio.ativo = false;
 
 const escolhasAjuste = document.querySelector('.partes-ajuste');
 const previaPosicao = document.getElementById('previaPosicao');
@@ -61,9 +55,9 @@ function atualizarSelecao() {
   const acessorio = grupos.acessorio;
   const descricao = Object.values(grupos).map(grupo => {
     if (grupo === acessorio && !grupo.ativo) return 'Acessórios desativados';
-    const parte = grupo.opcoes
-      ? `${grupo.rotulo}: ${grupo.opcoes[grupo.atual - 1].rotulo}`
-      : `${grupo.rotulo} ${grupo.atual} de ${grupo.total}`;
+    const opcao = grupo.opcoes[grupo.atual - 1];
+    const numero = `${grupo.atual} de ${grupo.total}`;
+    const parte = `${grupo.rotulo} ${numero}${opcao.rotulo ? `: ${opcao.rotulo}` : ''}`;
     return grupo.posicao ? `${parte}, ${descreverPosicao(grupo.posicao)}` : parte;
   }).join(' · ');
   document.getElementById('selecao').textContent = descricao;
@@ -81,9 +75,7 @@ function atualizarSelecao() {
 }
 
 function atualizarImagem(grupo) {
-  const caminho = grupo.opcoes
-    ? grupo.opcoes[grupo.atual - 1].caminho
-    : grupo.caminho(String(grupo.atual).padStart(2, '0'));
+  const { caminho } = grupo.opcoes[grupo.atual - 1];
   for (const camada of [grupo.imagem, grupo.previa]) {
     if (camada.getAttribute('src') !== caminho) camada.src = caminho;
     camada.hidden = grupo === grupos.acessorio && !grupo.ativo;
