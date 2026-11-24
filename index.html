@@ -15,57 +15,65 @@
 
 <body>
 
-    <main class="fundo" aria-label="Criar uma expressão">
+    <main class="area-editor" aria-label="Criar uma expressão">
+      <div class="editor">
+        <div class="fundo">
+          <h1 class="header">
+            <img class="logo" src="images/logo.svg" alt="emojis!">
+          </h1>
 
-      <h1 class="header">
-        <img class="logo" src="images/logo.svg" alt="emojis!">
-      </h1>
+          <div class="navegacao" role="group" aria-label="Escolher olhos, acessórios e boca" aria-describedby="instrucoes">
+            <button type="button" class="seta cima esquerda" id="anteriorOlhos" aria-label="Olhos anteriores"></button>
+            <button type="button" class="seta cima direita" id="proximoOlhos" aria-label="Próximos olhos"></button>
+            <button type="button" class="seta meio esquerda seta-acessorio" id="anteriorAcessorio" aria-label="Acessório anterior" title="Apenas um acessório disponível" disabled hidden></button>
+            <button type="button" class="seta meio direita seta-acessorio" id="proximoAcessorio" aria-label="Próximo acessório" title="Apenas um acessório disponível" disabled hidden></button>
+            <button type="button" class="seta baixo esquerda" id="anteriorBoca" aria-label="Boca anterior"></button>
+            <button type="button" class="seta baixo direita" id="proximoBoca" aria-label="Próxima boca"></button>
+          </div>
 
-      <div class="navegacao" role="group" aria-label="Escolher olhos, acessórios e boca" aria-describedby="instrucoes">
-        <button type="button" class="seta cima esquerda" id="anteriorOlhos" aria-label="Olhos anteriores"><img src="images/seta-esq.svg" alt=""></button>
-        <button type="button" class="seta cima direita" id="proximoOlhos" aria-label="Próximos olhos"><img src="images/seta-dir.svg" alt=""></button>
-        <button type="button" class="seta meio esquerda seta-acessorio" id="anteriorAcessorio" aria-label="Acessório anterior" title="Apenas um acessório disponível" disabled hidden><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M78.224 25.1802C80.2232 28.6176 79.0573 33.0247 75.62 35.0239L43.088 53.9447L75.6249 72.986C79.0569 74.9944 80.2108 79.4047 78.2024 82.8367C76.1939 86.2686 71.7836 87.4226 68.3517 85.4142L25.1635 60.1396C22.9535 58.8463 21.5967 56.4764 21.6001 53.9158C21.6036 51.3551 22.9667 48.989 25.1802 47.7016L68.3802 22.5762C71.8176 20.577 76.2248 21.7429 78.224 25.1802Z"/></svg></button>
-        <button type="button" class="seta meio direita seta-acessorio" id="proximoAcessorio" aria-label="Próximo acessório" title="Apenas um acessório disponível" disabled hidden><svg viewBox="0 0 108 108" aria-hidden="true"><path d="M29.776 25.1802C27.7768 28.6176 28.9427 33.0247 32.38 35.0239L64.912 53.9447L32.3751 72.986C28.9431 74.9944 27.7892 79.4047 29.7976 82.8367C31.8061 86.2686 36.2164 87.4226 39.6483 85.4142L82.8365 60.1396C85.0465 58.8463 86.4033 56.4764 86.3999 53.9158C86.3964 51.3551 85.0333 48.989 82.8198 47.7016L39.6198 22.5762C36.1824 20.577 31.7752 21.7429 29.776 25.1802Z"/></svg></button>
-        <button type="button" class="seta baixo esquerda" id="anteriorBoca" aria-label="Boca anterior"><img src="images/seta-esq.svg" alt=""></button>
-        <button type="button" class="seta baixo direita" id="proximoBoca" aria-label="Próxima boca"><img src="images/seta-dir.svg" alt=""></button>
+          <div class="emoji" id="expressao" role="img" aria-label="Emoji com olhos 1 de 31, boca 1 de 29 e nenhum acessório">
+            <img class="elemento base" src="images/bases/base01.png" alt="">
+            <img class="elemento olhos" id="olhos" src="images/olhos/olhos01.svg" alt="">
+            <img class="elemento boca" id="boca" src="images/bocas/boca01.svg" alt="">
+            <img class="elemento acessorio" id="acessorio" alt="" hidden>
+          </div>
+        </div>
+
+        <div class="personalizacao" role="group" aria-label="Personalizar expressão" aria-describedby="instrucoes">
+          <button type="button" class="controle acessorios" id="trocarAcessorio" aria-controls="expressao anteriorAcessorio proximoAcessorio" aria-pressed="false" aria-label="Acessórios" title="Ativar acessórios"></button>
+          <button type="button" class="controle aleatorio" id="aleatorio" aria-label="Gerar combinação aleatória" title="Gerar combinação aleatória"></button>
+          <button type="button" class="controle ajustes" id="abrirAjustes" aria-controls="painelAjustes" aria-expanded="false" aria-label="Ajustar posição" title="Ajustar posição"></button>
+        </div>
       </div>
 
-      <div class="emoji" id="expressao" role="img" aria-label="Emoji com olhos 1 de 31, boca 1 de 29 e nenhum acessório">
-        <img class="elemento base" src="images/bases/base01.png" alt="">
-        <img class="elemento olhos" id="olhos" src="images/olhos/olhos01.svg" alt="">
-        <img class="elemento boca" id="boca" src="images/bocas/boca01.svg" alt="">
-        <img class="elemento acessorio" id="acessorio" alt="" hidden>
-      </div>
+      <section class="painel-ajustes" id="painelAjustes" aria-labelledby="tituloAjustes" hidden>
+        <header class="cabecalho-ajustes">
+          <h2 id="tituloAjustes">Ajustar posição</h2>
+          <button type="button" id="fecharAjustes" class="fechar-ajustes" aria-label="Fechar ajustes">×</button>
+        </header>
+        <fieldset class="partes-ajuste">
+          <legend class="somente-leitura">Parte a ajustar</legend>
+          <label><input class="somente-leitura" type="radio" name="parteAjuste" value="olhos" checked><span>Olhos</span></label>
+          <label><input class="somente-leitura" type="radio" name="parteAjuste" value="boca"><span>Boca</span></label>
+          <label id="opcaoAcessorio" hidden><input class="somente-leitura" type="radio" name="parteAjuste" value="acessorio" disabled><span>Acessório</span></label>
+        </fieldset>
 
+        <div class="previa-posicao" id="previaPosicao" data-parte="olhos" aria-hidden="true">
+          <img class="elemento base" src="images/bases/base01.png" alt="">
+          <img class="elemento olhos" id="previaOlhos" alt="">
+          <img class="elemento boca" id="previaBoca" alt="">
+          <img class="elemento acessorio" id="previaAcessorio" alt="" hidden>
+          <span class="guias-posicao"></span>
+        </div>
+        <p id="posicaoAtual">Posição original</p>
+
+        <div class="acoes-posicao">
+          <button type="button" id="subir"><span aria-hidden="true">↑</span> Subir</button>
+          <button type="button" id="descer"><span aria-hidden="true">↓</span> Descer</button>
+          <button type="button" id="restaurar" disabled><span aria-hidden="true">↻</span> Restaurar posição</button>
+        </div>
+      </section>
     </main>
-
-    <div class="personalizacao" role="group" aria-label="Personalizar expressão" aria-describedby="instrucoes">
-      <button type="button" class="controle acessorios" id="trocarAcessorio" aria-controls="expressao anteriorAcessorio proximoAcessorio" aria-pressed="false" aria-label="Acessórios" title="Ativar acessórios">
-        <svg class="icone" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10l-1 7c-.5 3-7 3-8 0L3 8Zm16 0h10l-1 7c-1 3-7.5 3-8 0l-1-7ZM13 10c2-2 4-2 6 0M1 7l2 1m26 0 2-1"/></svg>
-      </button>
-      <button type="button" class="controle aleatorio" id="aleatorio" aria-label="Gerar combinação aleatória" title="Gerar combinação aleatória">
-        <svg class="icone" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3c5 0 13 16 18 16h3M23 19l5 5-5 5M4 24h3c2 0 4-3 6-6m6-6c2-3 4-4 6-4h3M23 3l5 5-5 5"/></svg>
-      </button>
-      <button type="button" class="controle ajustes" id="abrirAjustes" aria-controls="painelAjustes" aria-expanded="false" aria-label="Ajustar posição" title="Ajustar posição">
-        <svg class="icone" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 9h22M5 23h22"/><circle cx="12" cy="9" r="3.5"/><circle cx="21" cy="23" r="3.5"/></svg>
-      </button>
-    </div>
-
-    <section class="painel-ajustes" id="painelAjustes" aria-labelledby="tituloAjustes" hidden>
-      <h2 id="tituloAjustes">Posição</h2>
-      <label for="parteAjuste" class="somente-leitura">Parte a ajustar</label>
-      <select id="parteAjuste">
-        <option value="olhos">Olhos</option>
-        <option value="boca">Boca</option>
-        <option value="acessorio" id="opcaoAcessorio">Acessório</option>
-      </select>
-      <p id="posicaoAtual">Posição original</p>
-      <div class="acoes-posicao">
-        <button type="button" id="subir">Subir</button>
-        <button type="button" id="descer">Descer</button>
-        <button type="button" id="restaurar" disabled>Restaurar</button>
-      </div>
-    </section>
 
     <p id="instrucoes" class="somente-leitura">As setas rosas de cima trocam os olhos; as de baixo trocam a boca. Use Tab para escolher um botão e Enter ou Espaço para ativar. Com foco nas setas, use I/O para olhos anteriores/próximos e V/B para boca anterior/próxima. O botão de acessórios ativa ou desativa a última escolha. Com o modo ativo, as setas lilás escolhem o acessório; estão desabilitadas enquanto houver apenas uma opção. Os olhos permanecem sob o acessório. O botão de setas cruzadas sorteia as categorias ativas, sem alterar suas posições. Em Ajustar posição, escolha a parte e use Subir, Descer ou Restaurar. Escape recolhe o painel.</p>
     <p id="selecao" class="somente-leitura" role="status" aria-atomic="true">Olhos 1 de 31 · Boca 1 de 29 · Acessórios desativados</p>
