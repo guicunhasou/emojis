@@ -4,24 +4,29 @@ const grupos = {
   olhos: {
     atual: 1, total: 31, posicao: 0, rotulo: 'Olhos',
     imagem: document.getElementById('olhos'),
+    previa: document.getElementById('previaOlhos'),
     caminho: numero => `images/olhos/olhos${numero}.svg`
   },
   boca: {
     atual: 1, total: 29, posicao: 0, rotulo: 'Boca',
     imagem: document.getElementById('boca'),
+    previa: document.getElementById('previaBoca'),
     caminho: numero => `images/bocas/boca${numero}.svg`
   },
   acessorio: {
     atual: 1, posicao: 0, ativo: false, rotulo: 'Acessório',
     get total() { return this.opcoes.length; },
     imagem: document.getElementById('acessorio'),
+    previa: document.getElementById('previaAcessorio'),
     opcoes: [
       { rotulo: 'óculos escuros', caminho: 'images/acessorios/oculos-escuros.svg' }
     ]
   }
 };
 
-const seletorAjuste = document.getElementById('parteAjuste');
+const escolhasAjuste = document.querySelector('.partes-ajuste');
+const previaPosicao = document.getElementById('previaPosicao');
+const parteSelecionada = () => escolhasAjuste.querySelector('input:checked').value;
 const opcaoAcessorio = document.getElementById('opcaoAcessorio');
 const painelAjustes = document.getElementById('painelAjustes');
 const abrirAjustes = document.getElementById('abrirAjustes');
@@ -33,14 +38,16 @@ function descreverPosicao(posicao) {
 }
 
 function atualizarPainel() {
-  if (grupos.acessorio.ativo) {
-    if (opcaoAcessorio.parentElement !== seletorAjuste) seletorAjuste.append(opcaoAcessorio);
+  const disponivel = grupos.acessorio.ativo;
+  opcaoAcessorio.hidden = !disponivel;
+  opcaoAcessorio.querySelector('input').disabled = !disponivel;
+  if (!disponivel && parteSelecionada() === 'acessorio') {
+    escolhasAjuste.querySelector('[value="olhos"]').checked = true;
   }
-  else {
-    if (seletorAjuste.value === 'acessorio') seletorAjuste.value = 'olhos';
-    opcaoAcessorio.remove();
-  }
-  const grupo = grupos[seletorAjuste.value];
+  const parte = parteSelecionada();
+  const grupo = grupos[parte];
+  previaPosicao.dataset.parte = parte;
+  previaPosicao.style.setProperty('--guia-deslocamento', `${grupo.posicao * 0.84 / 32 * 100}cqw`);
   document.getElementById('posicaoAtual').textContent = descreverPosicao(grupo.posicao);
   for (const [id, verbo] of [['subir', 'Subir'], ['descer', 'Descer'], ['restaurar', 'Restaurar posição de']]) {
     document.getElementById(id).setAttribute('aria-label', `${verbo} ${grupo.rotulo.toLowerCase()}`);
@@ -77,10 +84,12 @@ function atualizarImagem(grupo) {
   const caminho = grupo.opcoes
     ? grupo.opcoes[grupo.atual - 1].caminho
     : grupo.caminho(String(grupo.atual).padStart(2, '0'));
-  if (grupo.imagem.getAttribute('src') !== caminho) grupo.imagem.src = caminho;
-  grupo.imagem.hidden = grupo === grupos.acessorio && !grupo.ativo;
-  // A porcentagem se refere à altura da própria camada, preservando a escala responsiva.
-  grupo.imagem.style.setProperty('--deslocamento-y', `${grupo.posicao * 100 / 32}%`);
+  for (const camada of [grupo.imagem, grupo.previa]) {
+    if (camada.getAttribute('src') !== caminho) camada.src = caminho;
+    camada.hidden = grupo === grupos.acessorio && !grupo.ativo;
+    // A porcentagem se refere à altura da camada, nas duas escalas da composição.
+    camada.style.setProperty('--deslocamento-y', `${grupo.posicao * 100 / 32}%`);
+  }
 }
 
 function trocarParte(nome, passo) {
@@ -127,30 +136,34 @@ document.querySelector('.navegacao').addEventListener('keydown', function(event)
   if (acao) { event.preventDefault(); trocarParte(...acao); }
 });
 
-function ajustarPosicao(passo) {
-  const grupo = grupos[seletorAjuste.value];
-  grupo.posicao = Math.max(-ajuste.limite, Math.min(ajuste.limite, grupo.posicao + passo));
+function ajustarPosicao(passo, destinoSeDesabilitado) {
+  const controleAtivo = document.activeElement;
+  const grupo = grupos[parteSelecionada()];
+  grupo.posicao = passo === 0
+    ? 0
+    : Math.max(-ajuste.limite, Math.min(ajuste.limite, grupo.posicao + passo));
   atualizarImagem(grupo);
   atualizarSelecao();
+  if (controleAtivo?.disabled) document.getElementById(destinoSeDesabilitado).focus();
 }
-seletorAjuste.addEventListener('change', atualizarPainel);
-document.getElementById('subir').addEventListener('click', () => ajustarPosicao(-ajuste.passo));
-document.getElementById('descer').addEventListener('click', () => ajustarPosicao(ajuste.passo));
-document.getElementById('restaurar').addEventListener('click', () => {
-  const grupo = grupos[seletorAjuste.value];
-  grupo.posicao = 0;
-  atualizarImagem(grupo);
-  atualizarSelecao();
-});
+escolhasAjuste.addEventListener('change', atualizarPainel);
+document.getElementById('subir').addEventListener('click', () => ajustarPosicao(-ajuste.passo, 'descer'));
+document.getElementById('descer').addEventListener('click', () => ajustarPosicao(ajuste.passo, 'subir'));
+document.getElementById('restaurar').addEventListener('click', () => ajustarPosicao(0, 'subir'));
 function alternarPainel(aberto) {
   painelAjustes.hidden = !aberto;
   abrirAjustes.setAttribute('aria-expanded', String(aberto));
 }
 abrirAjustes.addEventListener('click', () => alternarPainel(painelAjustes.hidden));
-painelAjustes.addEventListener('keydown', event => {
-  if (event.key === 'Escape') {
-    alternarPainel(false);
-    abrirAjustes.focus();
+function fecharPainel() {
+  alternarPainel(false);
+  abrirAjustes.focus();
+}
+document.getElementById('fecharAjustes').addEventListener('click', fecharPainel);
+document.querySelector('.area-editor').addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !painelAjustes.hidden) {
+    event.preventDefault();
+    fecharPainel();
   }
 });
 
