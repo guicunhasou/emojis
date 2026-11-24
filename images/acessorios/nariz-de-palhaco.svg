@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#a29-stroke6_73_814" fill="url(#a29-paint28_radial_73_814)" />
+<use xlink:href="#a29-stroke6_73_814" fill="url(#a29-paint29_radial_73_814)" />
+<use xlink:href="#a29-stroke6_73_814" fill="url(#a29-paint30_radial_73_814)" />
+<defs><radialGradient id="a29-paint28_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.7536 16.4673) rotate(122.468) scale(3.15654)">
+<stop stop-color="#FC4588" />
+<stop offset="0.619792" stop-color="#F8266E" />
+<stop offset="0.90625" stop-color="#E2133D" />
+</radialGradient>
+<radialGradient id="a29-paint29_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.7713 16.9209) rotate(98.6955) scale(1.41833)">
+<stop stop-color="#FF5C98" />
+<stop offset="1" stop-color="#FF5C98" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a29-paint30_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.8623 17.9561) rotate(72.0612) scale(5.12913)">
+<stop offset="0.358255" stop-color="#9E2849" stop-opacity="0" />
+<stop offset="1" stop-color="#9C2647" />
+</radialGradient>
+<path id="a29-stroke6_73_814" d="M16.0011 18.933C16.9676 18.933 17.7511 18.1495 17.7511 17.183C17.7511 16.2165 16.9676 15.433 16.0011 15.433C15.0346 15.433 14.2511 16.2165 14.2511 17.183C14.2511 18.1495 15.0346 18.933 16.0011 18.933Z" />
+</defs><metadata>A29 · E008 Clown face.svg · SHA-256 7a12d0cf784cf7ffa19f0f5f17a01d032f39b5dc9594518fec6620f97911f55f · camadas 9</metadata></svg>

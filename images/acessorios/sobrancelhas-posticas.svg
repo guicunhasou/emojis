@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#a36-stroke1_73_896" fill="url(#a36-paint11_radial_73_896)" />
+<use xlink:href="#a36-stroke1_73_896" fill="url(#a36-paint12_radial_73_896)" />
+<use xlink:href="#a36-stroke1_73_896" fill="url(#a36-paint13_radial_73_896)" />
+<use xlink:href="#a36-stroke1_73_896" fill="url(#a36-paint14_radial_73_896)" />
+<use xlink:href="#a36-stroke2_73_896" fill="url(#a36-paint15_radial_73_896)" />
+<use xlink:href="#a36-stroke2_73_896" fill="url(#a36-paint16_radial_73_896)" />
+<use xlink:href="#a36-stroke2_73_896" fill="url(#a36-paint17_radial_73_896)" />
+<use xlink:href="#a36-stroke2_73_896" fill="url(#a36-paint18_radial_73_896)" />
+<defs><radialGradient id="a36-paint11_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.4375 14.5965) rotate(-96.6882) scale(19.319 17.7365)">
+<stop stop-color="#482641" />
+<stop offset="0.521277" stop-color="#54414F" />
+<stop offset="0.9643" stop-color="#482641" />
+</radialGradient>
+<radialGradient id="a36-paint12_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.625 16.284) rotate(-99.8336) scale(9.51479 8.74653)">
+<stop offset="0.645833" stop-color="#1A1819" />
+<stop offset="1" stop-color="#1A1819" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a36-paint13_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10.5937 7.22154) rotate(157.221) scale(11.2188 11.7023)">
+<stop offset="0.489068" stop-color="#1A1819" stop-opacity="0" />
+<stop offset="1" stop-color="#1A1819" />
+</radialGradient>
+<radialGradient id="a36-paint14_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12.2885 5.0926) rotate(50.3291) scale(4.24746 2.37761)">
+<stop stop-color="#5C4E4F" />
+<stop offset="1" stop-color="#5C4E4F" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a36-paint15_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.5625 14.5965) rotate(-83.3118) scale(19.319 17.7365)">
+<stop stop-color="#482641" />
+<stop offset="0.521277" stop-color="#54414F" />
+<stop offset="0.9643" stop-color="#482641" />
+</radialGradient>
+<radialGradient id="a36-paint16_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.375 16.284) rotate(-80.1664) scale(9.51479 8.74653)">
+<stop offset="0.645833" stop-color="#1A1819" />
+<stop offset="1" stop-color="#1A1819" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a36-paint17_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25.2188 8.69029) rotate(-124.28) scale(10.0978 12.9064)">
+<stop offset="0.489068" stop-color="#1A1819" stop-opacity="0" />
+<stop offset="1" stop-color="#1A1819" />
+</radialGradient>
+<radialGradient id="a36-paint18_radial_73_896" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.7437 5.55965) rotate(49.8529) scale(3.49944 2.58799)">
+<stop stop-color="#5C4E4F" />
+<stop offset="1" stop-color="#5C4E4F" stop-opacity="0" />
+</radialGradient>
+<path id="a36-stroke1_73_896" d="M9.87869 9.12131C9.05026 8.29289 7.94976 8.29289 7.12133 9.12133C5.94976 10.2929 4.05027 10.2929 2.87869 9.12135C1.70711 7.94978 1.7071 6.05029 2.87867 4.87871C6.05024 1.70711 10.9497 1.70711 14.1213 4.87865C15.2929 6.05022 15.2929 7.94971 14.1213 9.12129C12.9498 10.2929 11.0503 10.2929 9.87869 9.12131Z" fill-rule="evenodd" clip-rule="evenodd" />
+<path id="a36-stroke2_73_896" d="M22.1213 9.12131C22.9497 8.29289 24.0502 8.29289 24.8787 9.12133C26.0502 10.2929 27.9497 10.2929 29.1213 9.12135C30.2929 7.94978 30.2929 6.05029 29.1213 4.87871C25.9498 1.70711 21.0503 1.70711 17.8787 4.87865C16.7071 6.05022 16.7071 7.94971 17.8787 9.12129C19.0502 10.2929 20.9497 10.2929 22.1213 9.12131Z" fill-rule="evenodd" clip-rule="evenodd" />
+</defs><metadata>A36 · E015 Disguised face.svg · SHA-256 6598c2a2ccae01d00bdeba905aecbead86d6d704fa03d1c1e3c6828e6259dcf3 · camadas 1-2</metadata></svg>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M1 13C1 12.4477 1.44772 12 2 12H4.5V14H2C1.44772 14 1 13.5523 1 13ZM29.913 14H27.5V12H29.913C30.5109 12 31 12.45 31 13C31 13.55 30.5109 14 29.913 14ZM14 12H18V14H14V12Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#a33-paint11_linear_73_780)" />
+<circle cx="9.5" cy="13.5" r="5.5" fill="url(#a33-paint12_radial_73_780)" clip-path="url(#a33-vazado-0)" />
+<circle cx="9.5" cy="13.5" r="5.5" fill="url(#a33-paint13_radial_73_780)" clip-path="url(#a33-vazado-0)" />
+<circle cx="22.5" cy="13.5" r="5.5" fill="url(#a33-paint14_radial_73_780)" clip-path="url(#a33-vazado-1)" />
+<circle cx="22.5" cy="13.5" r="5.5" fill="url(#a33-paint15_radial_73_780)" clip-path="url(#a33-vazado-1)" />
+<clipPath id="a33-vazado-0"><path clip-rule="evenodd" d="M0 0H32V32H0Z M5.25 13.5 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0Z" /></clipPath><clipPath id="a33-vazado-1"><path clip-rule="evenodd" d="M0 0H32V32H0Z M18.25 13.5 a4.25 4.25 0 1 0 8.5 0 a4.25 4.25 0 1 0 -8.5 0Z" /></clipPath><defs><linearGradient id="a33-paint11_linear_73_780" x1="16" y1="12" x2="16" y2="14" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5F5253" />
+<stop offset="1" stop-color="#4D2C4F" />
+</linearGradient>
+<radialGradient id="a33-paint12_radial_73_780" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(13 11) rotate(131.186) scale(10.6301)">
+<stop stop-color="#54424A" />
+<stop offset="1" stop-color="#52394D" />
+</radialGradient>
+<radialGradient id="a33-paint13_radial_73_780" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10 13.5) rotate(170.538) scale(6.08276)">
+<stop offset="0.899365" stop-color="#3B2131" stop-opacity="0" />
+<stop offset="1" stop-color="#422833" />
+</radialGradient>
+<radialGradient id="a33-paint14_radial_73_780" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26 11) rotate(131.186) scale(10.6301)">
+<stop stop-color="#54424A" />
+<stop offset="1" stop-color="#52394D" />
+</radialGradient>
+<radialGradient id="a33-paint15_radial_73_780" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23 13.5) rotate(170.538) scale(6.08276)">
+<stop offset="0.899365" stop-color="#3B2131" stop-opacity="0" />
+<stop offset="1" stop-color="#422833" />
+</radialGradient>
+</defs><metadata>A33 · E067 Nerd face.svg · SHA-256 c5289333254eef89d28a5374307a7943576b9fc13e181f81a222536a2e77d6e7 · camadas 5-7</metadata></svg>

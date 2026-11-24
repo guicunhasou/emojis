@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(0 -0.75)"><use xlink:href="#a11-stroke2_73_1101" fill="url(#a11-paint23_radial_73_1101)" />
+<use xlink:href="#a11-stroke2_73_1101" fill="url(#a11-paint24_radial_73_1101)" />
+<path d="M18.2449 21.8171C18.02 21.5889 18.02 21.25 18.02 21.25V18.02C18.02 16.92 17.12 16.02 16.02 16.02C14.92 16.02 14.02 16.92 14.02 18.02V26.25C16.5 24 17 23.5 18.2449 21.8171Z" fill="url(#a11-paint25_linear_73_1101)" />
+</g><defs><radialGradient id="a11-paint23_radial_73_1101" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22 23) rotate(-180) scale(9 18.5521)">
+<stop offset="0.143441" stop-color="#FFEA67" />
+<stop offset="0.574707" stop-color="#FFC13F" />
+<stop offset="0.904482" stop-color="#DF9030" />
+</radialGradient>
+<radialGradient id="a11-paint24_radial_73_1101" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16 20) rotate(105.422) scale(15.0416 21.0707)">
+<stop offset="0.555608" stop-color="#FFEA67" stop-opacity="0" />
+<stop offset="0.793942" stop-color="#F9708E" />
+</radialGradient>
+<linearGradient id="a11-paint25_linear_73_1101" x1="18.5" y1="20.5" x2="13.5" y2="21" gradientUnits="userSpaceOnUse">
+<stop offset="0.143441" stop-color="#FFEA67" />
+<stop offset="1" stop-color="#E09332" stop-opacity="0" />
+</linearGradient>
+<path id="a11-stroke2_73_1101" d="M18.79 22.02C18.02 22.02 18.02 21.25 18.02 21.25V18.02C18.02 16.92 17.12 16.02 16.02 16.02C14.92 16.02 14.02 16.92 14.02 18.02V26.25V27.72C14.02 30.06 15.92 31.95 18.25 31.95H18.78C21.12 31.95 23.01 30.05 23.01 27.72V26.25C23.02 23.92 21.3 22.02 18.79 22.02Z" />
+</defs><metadata>A11 · E080 Shushing face.svg · SHA-256 23b0fe0cfed8bf660720b9fbb686d595c50be609da9ab8727f5eca663d1741cd · camadas 6-7</metadata></svg>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#a35-stroke0_73_1508" fill="url(#a35-paint16_radial_73_1508)" fill-opacity="0.5" />
+<use xlink:href="#a35-stroke0_73_1508" fill="url(#a35-paint17_radial_73_1508)" fill-opacity="0.5" />
+<defs><radialGradient id="a35-paint16_radial_73_1508" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.83619 20.1957) scale(5.39461)">
+<stop stop-color="#F70A8D" stop-opacity="0.59" />
+<stop offset="1" stop-color="#FF6DC6" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a35-paint17_radial_73_1508" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.5 20.1957) rotate(-180) scale(5.5)">
+<stop stop-color="#F70A8D" stop-opacity="0.59" />
+<stop offset="1" stop-color="#FF6DC6" stop-opacity="0" />
+</radialGradient>
+<path id="a35-stroke0_73_1508" d="M15.9989 29.9978C25.3333 29.9978 29.9978 23.7303 29.9978 15.9989C29.9978 8.26751 25.3333 2 15.9989 2C6.66443 2 2 8.26751 2 15.9989C2 23.7303 6.66443 29.9978 15.9989 29.9978Z" />
+</defs><metadata>A35 · E045 Flushed face.svg · SHA-256 baf11667bfdc9c012a3eefaa27b9de4e431a3b1abc8dc2c34ed6d84985b3f75a · camadas 0</metadata></svg>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="26.25" y="10.5" width="2" height="16" rx="1" fill="url(#a27-paint23_linear_73_909)" />
+<rect x="26.25" y="10.5" width="2" height="16" rx="1" fill="url(#a27-paint24_linear_73_909)" />
+<rect x="26.25" y="10.5" width="2" height="16" rx="1" fill="url(#a27-paint25_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint26_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint27_linear_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint28_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint29_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint30_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint31_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint32_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint33_linear_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint34_radial_73_909)" />
+<use xlink:href="#a27-stroke1_73_909" fill="url(#a27-paint35_radial_73_909)" />
+<defs><linearGradient id="a27-paint23_linear_73_909" x1="26.25" y1="19" x2="28.25" y2="19" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3A1F31" />
+<stop offset="1" stop-color="#5A4A4F" />
+</linearGradient>
+<linearGradient id="a27-paint24_linear_73_909" x1="26.25" y1="26.2736" x2="27.7612" y2="18.9651" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F2652" />
+<stop offset="1" stop-color="#4F2652" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="a27-paint25_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26.25 14.6733) rotate(13.3017) scale(1.22386 3.56903)">
+<stop stop-color="#2B1323" />
+<stop offset="1" stop-color="#2E1525" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a27-paint26_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.6885 10.5635) rotate(116.114) scale(7.80971 8.39468)">
+<stop stop-color="#55434D" />
+<stop offset="1" stop-color="#4B294C" />
+</radialGradient>
+<linearGradient id="a27-paint27_linear_73_909" x1="22.8135" y1="13.0948" x2="27.9542" y2="19.001" gradientUnits="userSpaceOnUse">
+<stop stop-color="#574150" stop-opacity="0" />
+<stop offset="1" stop-color="#715467" />
+</linearGradient>
+<radialGradient id="a27-paint28_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.5323 7.84477) rotate(106.682) scale(9.68901 8.41753)">
+<stop offset="0.861199" stop-color="#4D2951" stop-opacity="0" />
+<stop offset="1" stop-color="#4E2754" />
+</radialGradient>
+<radialGradient id="a27-paint29_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.2611 12.3185) rotate(-120.05) scale(4.64395)">
+<stop offset="0.749092" stop-color="#554A4B" />
+<stop offset="1" stop-color="#554A4B" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a27-paint30_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26.9252 10.8788) rotate(169.796) scale(0.492047 1.09189)">
+<stop stop-color="#736367" />
+<stop offset="1" stop-color="#5C4C50" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a27-paint31_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.6275 11.6665) rotate(143.484) scale(1.31547)">
+<stop stop-color="#67595B" />
+<stop offset="1" stop-color="#5E5052" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a27-paint32_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.4266 11.7486) rotate(79.9175) scale(5.9189 6.12921)">
+<stop stop-color="#564050" />
+<stop offset="0.773594" stop-color="#564050" stop-opacity="0" />
+<stop offset="0.902414" stop-color="#5C4656" />
+<stop offset="1" stop-color="#564050" stop-opacity="0" />
+</radialGradient>
+<linearGradient id="a27-paint33_linear_73_909" x1="25.5989" y1="1.49695" x2="19.751" y2="17.126" gradientUnits="userSpaceOnUse">
+<stop offset="0.67927" stop-color="#4D304C" stop-opacity="0" />
+<stop offset="1" stop-color="#4D304C" />
+</linearGradient>
+<radialGradient id="a27-paint34_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.4742 13.0891) rotate(130.778) scale(1.11731 0.49738)">
+<stop stop-color="#3B2435" />
+<stop offset="1" stop-color="#3B2435" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a27-paint35_radial_73_909" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.0164 13.9799) rotate(115.88) scale(1.38891 0.618287)">
+<stop stop-color="#3B2435" />
+<stop offset="1" stop-color="#3B2435" stop-opacity="0" />
+</radialGradient>
+<path id="a27-stroke1_73_909" d="M27.3571 12.9579C27.1481 13.079 26.9556 13.2517 26.889 13.4839C26.2116 15.8468 24.0348 17.576 21.4542 17.576C18.332 17.576 15.801 15.045 15.801 11.9229C15.801 8.80077 18.332 6.26978 21.4542 6.26978C24.0348 6.26978 26.2116 7.99896 26.889 10.3619C26.9556 10.5941 27.1481 10.7668 27.3571 10.8879C27.7141 11.0946 27.9542 11.4807 27.9542 11.9229C27.9542 12.3651 27.7141 12.7512 27.3571 12.9579ZM25.9073 11.9229C25.9073 14.3823 23.9135 16.376 21.4542 16.376C18.9948 16.376 17.001 14.3823 17.001 11.9229C17.001 9.46351 18.9948 7.46978 21.4542 7.46978C23.9135 7.46978 25.9073 9.46351 25.9073 11.9229Z" fill-rule="evenodd" clip-rule="evenodd" />
+</defs><metadata>A27 · E031 Face with monocle.svg · SHA-256 694f3d3ec8019a723e0ec95b8f3820d8e01fd57ad0815de6b325f051d75b3b7b · camadas 6-7</metadata></svg>
