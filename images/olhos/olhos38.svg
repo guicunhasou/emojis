@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g clip-path="url(#o34-clip0_73_1491)"><path d="M11.0003 17C12.6572 17 14.0003 15.6569 14.0003 14C14.0003 13.7937 13.9795 13.5923 13.9399 13.3977L8.38965 15.479C8.90531 16.3873 9.88127 17 11.0003 17Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#o34-paint21_linear_73_1491)" />
+<path d="M21 17C22.6569 17 24 15.6569 24 14C24 13.4803 23.8679 12.9915 23.6353 12.5653L20.6095 11.7248C20.1505 11.5973 19.6636 11.5498 19.2042 11.5967C18.4731 12.1438 18 13.0166 18 14C18 15.6569 19.3431 17 21 17Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#o34-paint22_linear_73_1491)" />
+<use xlink:href="#o34-stroke2_73_1491" fill="url(#o34-paint23_radial_73_1491)" />
+<use xlink:href="#o34-stroke2_73_1491" fill="url(#o34-paint24_radial_73_1491)" />
+<path d="M12.9852 9.62126C13.0522 9.35337 12.8893 9.0819 12.6214 9.01492C12.3535 8.94795 12.082 9.11083 12.015 9.37873C11.6546 10.8206 10.851 11.5275 10.0151 11.8605C9.14997 12.2051 8.21043 12.1622 7.62139 12.0149C7.35349 11.948 7.08202 12.1108 7.01505 12.3787C6.94807 12.6466 7.11095 12.9181 7.37885 12.9851C8.12314 13.1711 9.2836 13.2283 10.3851 12.7895C11.5159 12.3391 12.5457 11.3794 12.9852 9.62126Z" fill="url(#o34-paint25_radial_73_1491)" />
+<path d="M25.2382 13.1091C25.4388 13.346 25.5068 13.6629 25.479 13.9722C25.2328 16.7067 22.8664 18.4734 20.5 18.0001C18.2003 17.5401 16.7468 15.3878 16.9178 13.0999C16.9473 12.7062 17.1397 12.3365 17.4711 12.1219C19.5857 10.7529 23.8834 11.5092 25.2382 13.1091Z" fill="white" />
+<path d="M7 15.0001C7.16667 16.1667 8.17157 18.0001 11 18.0001C15.5 18.0001 15 12.0001 15 12.0001L7 15.0001Z" fill="white" />
+<path d="M21 15.0001C22.1046 15.0001 23 14.1046 23 13.0001C23 12.488 22.8076 12.0209 22.4911 11.6671C21.6117 11.452 20.652 11.3625 19.7555 11.4343C19.2951 11.8007 19 12.3659 19 13.0001C19 14.1046 19.8954 15.0001 21 15.0001ZM11 16.0001C12.1046 16.0001 13 15.1046 13 14.0001C13 13.5846 12.8733 13.1987 12.6564 12.8789L9.01479 14.2445C9.13533 15.2338 9.97818 16.0001 11 16.0001Z" fill-rule="evenodd" clip-rule="evenodd" fill="#402A32" />
+</g><defs><linearGradient id="o34-paint21_linear_73_1491" x1="11.3703" y1="12.7973" x2="10.3806" y2="16.8437" gradientUnits="userSpaceOnUse">
+<stop stop-color="#553B3E" />
+<stop offset="1" stop-color="#3D2432" />
+</linearGradient>
+<linearGradient id="o34-paint22_linear_73_1491" x1="21.1875" y1="10.6755" x2="19.2015" y2="16.4455" gradientUnits="userSpaceOnUse">
+<stop stop-color="#553B3E" />
+<stop offset="1" stop-color="#3D2432" />
+</linearGradient>
+<radialGradient id="o34-paint23_radial_73_1491" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.3235 10.0002) rotate(-39.8653) scale(4.09662 5.46543)">
+<stop offset="0.610013" stop-color="#2F1F2A" />
+<stop offset="0.731961" stop-color="#51394C" />
+<stop offset="0.795324" stop-color="#51394C" />
+<stop offset="0.850632" stop-color="#50394C" />
+<stop offset="0.911481" stop-color="#442E3E" />
+</radialGradient>
+<radialGradient id="o34-paint24_radial_73_1491" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.6529 9.03632) rotate(-55.8147) scale(4.00456 3.62163)">
+<stop offset="0.645531" stop-color="#362530" stop-opacity="0" />
+<stop offset="1" stop-color="#342330" />
+</radialGradient>
+<radialGradient id="o34-paint25_radial_73_1491" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.31944 9.85207) rotate(58.8164) scale(3.54604 4.51372)">
+<stop offset="0.688117" stop-color="#4A2F37" />
+<stop offset="0.776383" stop-color="#563E48" />
+<stop offset="0.819175" stop-color="#5C4156" />
+<stop offset="0.897658" stop-color="#4D3635" />
+</radialGradient>
+<clipPath id="o34-clip0_73_1491">
+<rect width="32" height="32" fill="white" />
+</clipPath>
+<path id="o34-stroke2_73_1491" d="M19.5622 6.99624C21.3848 6.76839 22.4798 7.44434 23.1328 8.15172C23.4668 8.5136 23.6913 8.89174 23.832 9.18024C23.9021 9.32385 23.9504 9.44332 23.9806 9.52466C23.9957 9.56527 24.0062 9.59618 24.0125 9.61562L24.0189 9.63588L24.0199 9.63904C24.0964 9.90359 24.3725 10.0566 24.6375 9.98087C24.9031 9.90501 25.0568 9.62827 24.9809 9.36275L24.9806 9.36156L24.9802 9.36004L24.979 9.35605L24.9755 9.34428C24.9726 9.33479 24.9686 9.32203 24.9634 9.30623C24.9532 9.27464 24.9382 9.23084 24.9182 9.17672C24.878 9.0686 24.817 8.91854 24.7308 8.74183C24.559 8.3897 24.2835 7.92408 23.8676 7.47345C23.0205 6.55581 21.6155 5.73176 19.4381 6.00397C19.1641 6.03822 18.9698 6.28812 19.004 6.56213C19.0383 6.83614 19.2882 7.0305 19.5622 6.99624Z" />
+</defs><metadata>O34 · E104 Woozy face.svg · SHA-256 f3c5c91ae457a9ba14cc5a2d27cb495477fd33c5d642ff9ef523502158a563c1 · camadas 2-8</metadata></svg>
