@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M28.25 5C28.6642 5 29 5.33579 29 5.75C29 7.94812 27.168 9.5 25.25 9.5C24.8358 9.5 24.5 9.16421 24.5 8.75C24.5 8.33579 24.8358 8 25.25 8C26.409 8 27.5 7.05188 27.5 5.75C27.5 5.33579 27.8358 5 28.25 5Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#a09-paint21_radial_73_761)" />
+<path d="M10.25 24C10.6642 24 11 24.3358 11 24.75C11 26.9481 9.16796 28.5 7.25 28.5C6.83579 28.5 6.5 28.1642 6.5 27.75C6.5 27.3358 6.83579 27 7.25 27C8.40902 27 9.5 26.0519 9.5 24.75C9.5 24.3358 9.83579 24 10.25 24Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#a09-paint22_radial_73_761)" />
+<circle cx="26.5" cy="28" r="1" fill="url(#a09-paint23_radial_73_761)" />
+<circle cx="9.5" cy="20" r="1" fill="url(#a09-paint24_radial_73_761)" />
+<circle cx="24.5" cy="3" r="1" fill="url(#a09-paint25_radial_73_761)" />
+<defs><radialGradient id="a09-paint21_radial_73_761" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(28.3906 8.91406) rotate(-129.912) scale(3.23894 13.7191)">
+<stop offset="0.359375" stop-color="#FF42B1" />
+<stop offset="0.854167" stop-color="#F70A8D" />
+<stop offset="1" stop-color="#CE336E" />
+</radialGradient>
+<radialGradient id="a09-paint22_radial_73_761" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10.3906 27.9141) rotate(-129.912) scale(3.23894 13.7191)">
+<stop offset="0.359375" stop-color="#FF42B1" />
+<stop offset="0.854167" stop-color="#F70A8D" />
+<stop offset="1" stop-color="#CE336E" />
+</radialGradient>
+<radialGradient id="a09-paint23_radial_73_761" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27 27.5) rotate(135) scale(1.41421)">
+<stop stop-color="#45C9FF" />
+<stop offset="1" stop-color="#3E80FF" />
+</radialGradient>
+<radialGradient id="a09-paint24_radial_73_761" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10 19.5) rotate(135) scale(1.41421)">
+<stop stop-color="#45C9FF" />
+<stop offset="1" stop-color="#3E80FF" />
+</radialGradient>
+<radialGradient id="a09-paint25_radial_73_761" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25 2.5) rotate(135) scale(1.41421)">
+<stop stop-color="#45C9FF" />
+<stop offset="1" stop-color="#3E80FF" />
+</radialGradient>
+</defs><metadata>A09 · E070 Partying face.svg · SHA-256 727d61f92a4eb9f091e7022758aa6b558f9123c1880193e1a0be5ddd5e9c459e · camadas 4-8</metadata></svg>

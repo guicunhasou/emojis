@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M12.998 25.0017C14.948 24.0617 15.5581 21.4717 15.5581 21.4717C15.7681 21.1917 16.1781 21.1917 16.3881 21.4717C16.3881 21.4717 16.998 23.9817 18.998 25.0017C19.318 25.1617 17.9481 25.9217 17.9481 25.9217H13.9681L12.998 25.0017Z" fill="url(#a37-paint12_linear_73_1672)" />
+<path d="M18.998 29C20.1026 29 20.998 28.1046 20.998 27C20.998 25.8954 20.1026 25 18.998 25C17.8935 25 16.998 25.8954 16.998 27C16.998 28.1046 17.8935 29 18.998 29Z" fill="url(#a37-paint13_radial_73_1672)" />
+<path d="M18.998 28.5C19.8265 28.5 20.498 27.8284 20.498 27C20.498 26.1716 19.8265 25.5 18.998 25.5C18.1696 25.5 17.498 26.1716 17.498 27C17.498 27.8284 18.1696 28.5 18.998 28.5ZM20.998 27C20.998 28.1046 20.1026 29 18.998 29C17.8935 29 16.998 28.1046 16.998 27C16.998 25.8954 17.8935 25 18.998 25C20.1026 25 20.998 25.8954 20.998 27Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#a37-paint14_radial_73_1672)" />
+<path d="M12.998 29C14.1026 29 14.998 28.1046 14.998 27C14.998 25.8954 14.1026 25 12.998 25C11.8935 25 10.998 25.8954 10.998 27C10.998 28.1046 11.8935 29 12.998 29Z" fill="url(#a37-paint15_radial_73_1672)" />
+<path d="M12.998 28.5C13.8265 28.5 14.498 27.8284 14.498 27C14.498 26.1716 13.8265 25.5 12.998 25.5C12.1696 25.5 11.498 26.1716 11.498 27C11.498 27.8284 12.1696 28.5 12.998 28.5ZM14.998 27C14.998 28.1046 14.1026 29 12.998 29C11.8935 29 10.998 28.1046 10.998 27C10.998 25.8954 11.8935 25 12.998 25C14.1026 25 14.998 25.8954 14.998 27Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#a37-paint16_radial_73_1672)" />
+<use xlink:href="#a37-stroke1_73_1672" fill="url(#a37-paint17_radial_73_1672)" />
+<use xlink:href="#a37-stroke1_73_1672" fill="url(#a37-paint18_radial_73_1672)" />
+<defs><linearGradient id="a37-paint12_linear_73_1672" x1="17.498" y1="24.5017" x2="14.498" y2="24.5017" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAEEF9" />
+<stop offset="1" stop-color="#DCBAD5" />
+</linearGradient>
+<radialGradient id="a37-paint13_radial_73_1672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19.6647 26) rotate(119.055) scale(3.43188)">
+<stop stop-color="#ECE1F5" />
+<stop offset="0.623683" stop-color="#EAC6FF" />
+<stop offset="1" stop-color="#F595FF" />
+</radialGradient>
+<radialGradient id="a37-paint14_radial_73_1672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20.6647 26) rotate(153.435) scale(2.23607 1.49192)">
+<stop stop-color="#FEF7FF" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a37-paint15_radial_73_1672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(13.6647 26) rotate(119.055) scale(3.43188)">
+<stop stop-color="#ECE1F5" />
+<stop offset="0.623683" stop-color="#EAC6FF" />
+<stop offset="1" stop-color="#F595FF" />
+</radialGradient>
+<radialGradient id="a37-paint16_radial_73_1672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(14.6647 26) rotate(153.435) scale(2.23607 1.49192)">
+<stop stop-color="#FEF7FF" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a37-paint17_radial_73_1672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.998 26.5) rotate(119.055) scale(5.14781)">
+<stop stop-color="#ECE1F5" />
+<stop offset="0.623683" stop-color="#EAC6FF" />
+<stop offset="1" stop-color="#F595FF" />
+</radialGradient>
+<radialGradient id="a37-paint18_radial_73_1672" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.1875 27.0625) rotate(110.556) scale(2.136)">
+<stop stop-color="white" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<path id="a37-stroke1_73_1672" d="M15.998 31C17.6549 31 18.998 29.6569 18.998 28C18.998 26.3431 17.6549 25 15.998 25C14.3412 25 12.998 26.3431 12.998 28C12.998 29.6569 14.3412 31 15.998 31Z" />
+</defs><metadata>A37 · E021 Face exhaling.svg · SHA-256 972530b3d3904e06fdd5d1014cbcf6a54643d15be9a0e0a68bfcd55080f7cbe7 · camadas 4-9</metadata></svg>

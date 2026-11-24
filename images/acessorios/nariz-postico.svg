@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#a30-stroke4_73_896" fill="url(#a30-paint27_radial_73_896)" />
+<use xlink:href="#a30-stroke4_73_896" fill="url(#a30-paint28_linear_73_896)" />
+<use xlink:href="#a30-stroke4_73_896" fill="url(#a30-paint29_radial_73_896)" />
+<use xlink:href="#a30-stroke4_73_896" fill="url(#a30-paint30_radial_73_896)" />
+<defs><radialGradient id="a30-paint27_radial_73_896" cx="0" cy="0" r="1" gradientTransform="matrix(2.37085 16.38 -17.8984 3.36145 16.4255 13)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC42E" />
+<stop offset="0.451939" stop-color="#FFB02E" />
+<stop offset="1" stop-color="#F70A8D" />
+</radialGradient>
+<linearGradient id="a30-paint28_linear_73_896" x1="16" y1="13" x2="16" y2="17.1925" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A84D29" />
+<stop offset="1" stop-color="#9C634D" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="a30-paint29_radial_73_896" cx="0" cy="0" r="1" gradientTransform="matrix(2.91797 1.52343 -3.9616 9.84578 12.5349 16.0153)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#682E17" />
+<stop offset="0.157838" stop-color="#A84D29" />
+<stop offset="1" stop-color="#9C634D" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a30-paint30_radial_73_896" cx="0" cy="0" r="1" gradientTransform="matrix(-2.53102 3.47073 -3.47464 -3.30012 19.8014 14.5151)" gradientUnits="userSpaceOnUse">
+<stop offset="0.62697" stop-color="#984509" />
+<stop offset="1" stop-color="#FFBA30" stop-opacity="0" />
+</radialGradient>
+<path id="a30-stroke4_73_896" d="M17.9179 22.9715H14.083C12.656 22.9715 11.625 21.284 12.5469 19.8811C12.5469 19.8811 14.8281 17.159 14.9847 13H17.0459C16.9529 16.4868 18.8248 19.0545 19.3594 19.7146C19.4515 19.8284 19.5399 19.9443 19.6007 20.0775C20.238 21.475 19.2713 22.9715 17.9179 22.9715Z" />
+</defs><metadata>A30 · E015 Disguised face.svg · SHA-256 6598c2a2ccae01d00bdeba905aecbead86d6d704fa03d1c1e3c6828e6259dcf3 · camadas 4</metadata></svg>

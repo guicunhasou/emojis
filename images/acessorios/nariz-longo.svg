@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(-1.25 0)"><rect x="13" y="15" width="19" height="5" rx="2.5" fill="url(#a28-paint12_linear_73_1702)" />
+<rect x="13" y="15" width="19" height="5" rx="2.5" fill="url(#a28-paint13_radial_73_1702)" />
+</g><defs><linearGradient id="a28-paint12_linear_73_1702" x1="22.4968" y1="15.3237" x2="22.4968" y2="19.9857" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F2BD4B" />
+<stop offset="0.419411" stop-color="#FFAE4B" />
+<stop offset="0.800773" stop-color="#FF9B60" />
+<stop offset="1" stop-color="#F57C6C" />
+</linearGradient>
+<radialGradient id="a28-paint13_radial_73_1702" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30.3125 16.625) rotate(119.055) scale(1.93043 2.50956)">
+<stop stop-color="#FFD462" />
+<stop offset="1" stop-color="#FED663" stop-opacity="0" />
+</radialGradient>
+</defs><metadata>A28 · E063 Lying face.svg · SHA-256 a0295e7e35f34e55749e8f6a45abb61593f64d4c23afa4471f6787fedbc97ba7 · camadas 5</metadata></svg>

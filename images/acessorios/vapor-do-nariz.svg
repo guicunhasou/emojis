@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g clip-path="url(#a39-clip0_73_663)"><use xlink:href="#a39-stroke1_73_663" fill="url(#a39-paint27_radial_73_663)" />
+<use xlink:href="#a39-stroke1_73_663" fill="url(#a39-paint28_radial_73_663)" />
+<use xlink:href="#a39-stroke1_73_663" fill="url(#a39-paint29_radial_73_663)" />
+<use xlink:href="#a39-stroke1_73_663" fill="url(#a39-paint30_radial_73_663)" />
+<path d="M5.5 24C7.15685 24 8.5 22.6569 8.5 21C8.5 19.3431 7.15685 18 5.5 18C3.84315 18 2.5 19.3431 2.5 21C2.5 22.6569 3.84315 24 5.5 24Z" fill="url(#a39-paint31_radial_73_663)" />
+<path d="M10.5 29C12.1569 29 13.5 27.6569 13.5 26C13.5 24.3431 12.1569 23 10.5 23C8.84315 23 7.5 24.3431 7.5 26C7.5 27.6569 8.84315 29 10.5 29Z" fill="url(#a39-paint32_radial_73_663)" />
+<use xlink:href="#a39-stroke2_73_663" fill="url(#a39-paint33_radial_73_663)" />
+<use xlink:href="#a39-stroke2_73_663" fill="url(#a39-paint34_radial_73_663)" />
+<use xlink:href="#a39-stroke2_73_663" fill="url(#a39-paint35_radial_73_663)" />
+<path d="M27.5005 24C29.1573 24 30.5005 22.6569 30.5005 21C30.5005 19.3432 29.1573 18 27.5005 18C26.4254 18 25.4824 18.5655 24.9528 19.4153L19.6486 16.1159C19.042 15.7386 18.3014 16.3426 18.549 17.0127L20.9262 23.4458C20.0706 23.9743 19.5005 24.9206 19.5005 26C19.5005 27.6569 20.8436 29 22.5005 29C24.1573 29 25.5005 27.6569 25.5005 26C25.5005 25.6494 25.4403 25.3128 25.3298 25.0001H27.5005L27.5005 24Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#a39-paint36_linear_73_663)" />
+<path d="M27.5005 24C29.1573 24 30.5005 22.6569 30.5005 21C30.5005 19.3431 29.1573 18 27.5005 18C25.8436 18 24.5005 19.3431 24.5005 21C24.5005 22.6569 25.8436 24 27.5005 24Z" fill="url(#a39-paint37_radial_73_663)" />
+<path d="M22.5005 29C24.1573 29 25.5005 27.6569 25.5005 26C25.5005 24.3431 24.1573 23 22.5005 23C20.8436 23 19.5005 24.3431 19.5005 26C19.5005 27.6569 20.8436 29 22.5005 29Z" fill="url(#a39-paint38_radial_73_663)" />
+<use xlink:href="#a39-stroke3_73_663" fill="url(#a39-paint39_radial_73_663)" />
+<use xlink:href="#a39-stroke3_73_663" fill="url(#a39-paint40_radial_73_663)" />
+<use xlink:href="#a39-stroke3_73_663" fill="url(#a39-paint41_radial_73_663)" />
+</g><defs><radialGradient id="a39-paint27_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.68312 22.0001) rotate(56.3916) scale(9.60569 18.9147)">
+<stop offset="0.336345" stop-color="#FEF4FF" />
+<stop offset="1" stop-color="#F8B1FF" />
+</radialGradient>
+<radialGradient id="a39-paint28_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10.569 17.4999) rotate(53.5307) scale(1.83431 5.34168)">
+<stop offset="0.131229" stop-color="#C8BEC3" stop-opacity="0.93" />
+<stop offset="0.658446" stop-color="#C8BEC3" stop-opacity="0.239583" />
+<stop offset="0.796875" stop-color="#C8BEC3" stop-opacity="0.0876813" />
+<stop offset="1" stop-color="#C8BEC3" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a39-paint29_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(13.236 16.0695) rotate(86.0842) scale(2.2694 5.28484)">
+<stop stop-color="#C8BEC3" stop-opacity="0.87" />
+<stop offset="0.718696" stop-color="#C8BEC3" stop-opacity="0.239583" />
+<stop offset="1" stop-color="#C8BEC3" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a39-paint30_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(6.79187 18.2699) rotate(118.686) scale(0.904317 2.7464)">
+<stop stop-color="#C8BEC3" />
+<stop offset="0.662069" stop-color="#C8BEC3" stop-opacity="0.239583" />
+<stop offset="1" stop-color="#C8BEC3" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a39-paint31_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.5 19.5) rotate(139.399) scale(4.60977)">
+<stop stop-color="#EEEAF9" stop-opacity="0" />
+<stop offset="0.910262" stop-color="#C39ED9" />
+</radialGradient>
+<radialGradient id="a39-paint32_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12.5 24.5) rotate(95.1944) scale(5.52268)">
+<stop stop-color="#FAE8FF" stop-opacity="0" />
+<stop offset="0.910262" stop-color="#EC94FF" />
+</radialGradient>
+<radialGradient id="a39-paint33_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10 22) rotate(135) scale(11.3137)">
+<stop offset="0.15664" stop-color="#FFF6FF" />
+<stop offset="0.741349" stop-color="#E88DFF" />
+</radialGradient>
+<radialGradient id="a39-paint34_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.4998 24.6438) rotate(-178.196) scale(9.08641 6.85716)">
+<stop offset="0.356643" stop-color="#BFA2E0" stop-opacity="0" />
+<stop offset="0.689714" stop-color="#BFA2E0" stop-opacity="0.2" />
+<stop offset="0.81985" stop-color="#BFA2E0" stop-opacity="0.41" />
+<stop offset="1" stop-color="#BFA2E0" />
+</radialGradient>
+<radialGradient id="a39-paint35_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.45034 27.8662) rotate(-107.571) scale(8.64749 6.52593)">
+<stop offset="0.624338" stop-color="#BFA2E0" stop-opacity="0" />
+<stop offset="0.754395" stop-color="#BFA2E0" stop-opacity="0.2" />
+<stop offset="0.833746" stop-color="#BFA2E0" stop-opacity="0.41" />
+<stop offset="1" stop-color="#BFA2E0" />
+</radialGradient>
+<linearGradient id="a39-paint36_linear_73_663" x1="27" y1="19.0001" x2="22" y2="25.0001" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF8FF" />
+<stop offset="0.455337" stop-color="#D0C1DB" />
+<stop offset="0.873798" stop-color="#C28EEC" />
+</linearGradient>
+<radialGradient id="a39-paint37_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(29.5005 19.5) rotate(135.003) scale(5.6572)">
+<stop stop-color="#EEEAF9" stop-opacity="0" />
+<stop offset="0.910262" stop-color="#C39ED9" />
+</radialGradient>
+<radialGradient id="a39-paint38_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.5 23.5) rotate(108.435) scale(6.32456)">
+<stop stop-color="#C38EEC" />
+<stop offset="0.910262" stop-color="#EC94FF" />
+</radialGradient>
+<radialGradient id="a39-paint39_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(29.0005 22) rotate(135) scale(11.3137)">
+<stop offset="0.15664" stop-color="#FFF6FF" />
+<stop offset="0.741349" stop-color="#E88DFF" />
+</radialGradient>
+<radialGradient id="a39-paint40_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(30.1107 24.6253) rotate(-177.546) scale(8.7475 9.2841)">
+<stop offset="0.395181" stop-color="#BFA2E0" stop-opacity="0" />
+<stop offset="0.656796" stop-color="#BFA2E0" stop-opacity="0.112447" />
+<stop offset="0.790884" stop-color="#BFA2E0" stop-opacity="0.367954" />
+<stop offset="1" stop-color="#BFA2E0" stop-opacity="0.8" />
+</radialGradient>
+<radialGradient id="a39-paint41_radial_73_663" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.4475 28.1649) rotate(-105.689) scale(8.99197 9.54357)">
+<stop offset="0.524535" stop-color="#BFA2E0" stop-opacity="0" />
+<stop offset="0.702451" stop-color="#BFA2E0" stop-opacity="0.112447" />
+<stop offset="0.836533" stop-color="#BFA2E0" stop-opacity="0.367954" />
+<stop offset="1" stop-color="#BFA2E0" stop-opacity="0.8" />
+</radialGradient>
+<clipPath id="a39-clip0_73_663">
+<rect width="32" height="32" fill="white" />
+</clipPath>
+<path id="a39-stroke1_73_663" d="M5.5 24C3.84315 24 2.5 22.6569 2.5 21C2.5 19.3432 3.84315 18 5.5 18C6.57506 18 7.51804 18.5655 8.04773 19.4153L13.3519 16.1159C13.9584 15.7386 14.6991 16.3426 14.4515 17.0127L12.0743 23.4458C12.9299 23.9743 13.5 24.9206 13.5 26C13.5 27.6569 12.1569 29 10.5 29C8.84315 29 7.5 27.6569 7.5 26C7.5 25.6494 7.56015 25.3128 7.6707 25.0001H5.5L5.5 24Z" fill-rule="evenodd" clip-rule="evenodd" />
+<path id="a39-stroke2_73_663" d="M7 29C9.48528 29 11.5 26.9853 11.5 24.5C11.5 22.0147 9.48528 20 7 20C4.51472 20 2.5 22.0147 2.5 24.5C2.5 26.9853 4.51472 29 7 29Z" />
+<path id="a39-stroke3_73_663" d="M26.0005 29C28.4858 29 30.5005 26.9853 30.5005 24.5C30.5005 22.0147 28.4858 20 26.0005 20C23.5152 20 21.5005 22.0147 21.5005 24.5C21.5005 26.9853 23.5152 29 26.0005 29Z" />
+</defs><metadata>A39 · E038 Face with steam from nose.svg · SHA-256 97628eee7405db4036b0232352792c210c212a2730adae71b9e221ef10c96fab · camadas 6-13</metadata></svg>
