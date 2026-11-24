@@ -1,163 +1,284 @@
-// Posições em unidades do canvas original 32 × 32, independentes por categoria.
-const ajuste = { passo: 0.5, limite: 3 };
+const { lado, analisar, centro, contem } = geometriaEdicao;
+const ajuste = { passo: 0.5, limite: 5 };
+const novaTransformacao = () => ({ x: 0, y: 0, espelhoX: false, espelhoY: false });
+
+// Valores em unidades do SVG. O catálogo e os arquivos permanecem independentes.
 const grupos = Object.fromEntries([
-  ['olhos', 'Olhos', 'previaOlhos'],
-  ['boca', 'Boca', 'previaBoca'],
-  ['acessorio', 'Acessório', 'previaAcessorio']
-].map(([id, rotulo, idPrevia]) => {
-  const opcoes = catalogoComponentes[id];
-  return [id, {
-    atual: 1,
-    total: opcoes.length,
-    posicao: 0,
-    rotulo,
-    imagem: document.getElementById(id),
-    previa: document.getElementById(idPrevia),
-    opcoes
-  }];
-}));
-grupos.acessorio.ativo = false;
+  ['olhos', 'Olhos'],
+  ['boca', 'Boca'],
+  ['acessorio', 'Acessório']
+].map(([id, rotulo]) => [id, {
+  atual: 0,
+  rotulo,
+  imagem: document.getElementById(id),
+  opcoes: catalogoComponentes[id],
+  transformacao: novaTransformacao()
+}]));
 
-const escolhasAjuste = document.querySelector('.partes-ajuste');
-const previaPosicao = document.getElementById('previaPosicao');
-const parteSelecionada = () => escolhasAjuste.querySelector('input:checked').value;
-const opcaoAcessorio = document.getElementById('opcaoAcessorio');
-const painelAjustes = document.getElementById('painelAjustes');
-const abrirAjustes = document.getElementById('abrirAjustes');
+let acessorioAtivo = false;
+let emEdicao = false;
+let parteSelecionada = 'olhos';
+let ultimoToque = null;
 
-function descreverPosicao(posicao) {
-  if (!posicao) return 'posição original';
-  const passos = Math.abs(posicao / ajuste.passo);
-  return `${passos} ${passos === 1 ? 'passo' : 'passos'} ${posicao < 0 ? 'acima' : 'abaixo'}`;
-}
+const botoes = {
+  acessorios: document.getElementById('trocarAcessorio'),
+  sorteio: document.getElementById('aleatorio'),
+  ajustes: document.getElementById('abrirAjustes'),
+  seletor: document.getElementById('selecionarParte'),
+  espelhoX: document.getElementById('espelharHorizontal'),
+  espelhoY: document.getElementById('espelharVertical'),
+  restaurar: document.getElementById('restaurar')
+};
+const composicao = document.getElementById('composicao');
+const contorno = document.getElementById('contornoEdicao');
+const barras = document.getElementById('barrasEdicao');
+const expressao = document.getElementById('expressao');
+const selecao = document.getElementById('selecao');
+const formatar = new Intl.NumberFormat('pt-BR');
 
-function atualizarPainel() {
-  const disponivel = grupos.acessorio.ativo;
-  opcaoAcessorio.hidden = !disponivel;
-  opcaoAcessorio.querySelector('input').disabled = !disponivel;
-  if (!disponivel && parteSelecionada() === 'acessorio') {
-    escolhasAjuste.querySelector('[value="olhos"]').checked = true;
-  }
-  const parte = parteSelecionada();
-  const grupo = grupos[parte];
-  previaPosicao.dataset.parte = parte;
-  previaPosicao.style.setProperty('--guia-deslocamento', `${grupo.posicao * 0.84 / 32 * 100}cqw`);
-  document.getElementById('posicaoAtual').textContent = descreverPosicao(grupo.posicao);
-  for (const [id, verbo] of [['subir', 'Subir'], ['descer', 'Descer'], ['restaurar', 'Restaurar posição de']]) {
-    document.getElementById(id).setAttribute('aria-label', `${verbo} ${grupo.rotulo.toLowerCase()}`);
-  }
-  document.getElementById('subir').disabled = grupo.posicao <= -ajuste.limite;
-  document.getElementById('descer').disabled = grupo.posicao >= ajuste.limite;
-  document.getElementById('restaurar').disabled = grupo.posicao === 0;
-}
-
-function atualizarSelecao() {
-  const acessorio = grupos.acessorio;
-  const descricao = Object.values(grupos).map(grupo => {
-    if (grupo === acessorio && !grupo.ativo) return 'Acessórios desativados';
-    const opcao = grupo.opcoes[grupo.atual - 1];
-    const numero = `${grupo.atual} de ${grupo.total}`;
-    const parte = `${grupo.rotulo} ${numero}${opcao.rotulo ? `: ${opcao.rotulo}` : ''}`;
-    return grupo.posicao ? `${parte}, ${descreverPosicao(grupo.posicao)}` : parte;
-  }).join(' · ');
-  document.getElementById('selecao').textContent = descricao;
-  document.getElementById('expressao').setAttribute('aria-label', `Emoji: ${descricao}`);
-  const botao = document.getElementById('trocarAcessorio');
-  botao.setAttribute('aria-pressed', String(acessorio.ativo));
-  botao.title = acessorio.ativo ? 'Desativar acessórios' : 'Ativar acessórios';
-  for (const id of ['anteriorAcessorio', 'proximoAcessorio']) {
-    const seta = document.getElementById(id);
-    seta.hidden = !acessorio.ativo;
-    seta.disabled = !acessorio.ativo || acessorio.total < 2;
-    seta.title = acessorio.total < 2 ? 'Apenas um acessório disponível' : seta.getAttribute('aria-label');
-  }
-  atualizarPainel();
-}
-
-function atualizarImagem(grupo) {
-  const { caminho } = grupo.opcoes[grupo.atual - 1];
-  for (const camada of [grupo.imagem, grupo.previa]) {
-    if (camada.getAttribute('src') !== caminho) camada.src = caminho;
-    camada.hidden = grupo === grupos.acessorio && !grupo.ativo;
-    // A porcentagem se refere à altura da camada, nas duas escalas da composição.
-    camada.style.setProperty('--deslocamento-y', `${grupo.posicao * 100 / 32}%`);
-  }
-}
-
-function trocarParte(nome, passo) {
-  const grupo = grupos[nome];
-  if (grupo.total < 2 || (grupo === grupos.acessorio && !grupo.ativo)) return;
-  grupo.atual = (grupo.atual - 1 + passo + grupo.total) % grupo.total + 1;
-  atualizarImagem(grupo);
-  atualizarSelecao();
-}
-
-const controles = {
+const navegacao = {
   anteriorOlhos: ['olhos', -1], proximoOlhos: ['olhos', 1],
   anteriorBoca: ['boca', -1], proximoBoca: ['boca', 1],
   anteriorAcessorio: ['acessorio', -1], proximoAcessorio: ['acessorio', 1]
 };
-Object.entries(controles).forEach(([id, acao]) => {
+const movimentos = [
+  { id: 'subir', eixo: 'y', sentido: -1, nome: 'cima', oposto: 'descer' },
+  { id: 'moverDireita', eixo: 'x', sentido: 1, nome: 'direita', oposto: 'moverEsquerda' },
+  { id: 'descer', eixo: 'y', sentido: 1, nome: 'baixo', oposto: 'subir' },
+  { id: 'moverEsquerda', eixo: 'x', sentido: -1, nome: 'esquerda', oposto: 'moverDireita' }
+];
+const disponiveis = () => acessorioAtivo ? ['olhos', 'boca', 'acessorio'] : ['olhos', 'boca'];
+const porcentagem = valor => `${valor * 100 / lado}%`;
+
+function atualizarTransformacao(grupo) {
+  const { x, y, espelhoX, espelhoY } = grupo.transformacao;
+  const espelhado = espelhoX || espelhoY;
+  const geometria = espelhado ? analisar(grupo.imagem) : null;
+  const pivo = centro(geometria?.limites);
+  const estilo = grupo.imagem.style;
+  estilo.setProperty('--deslocamento-x', porcentagem(x));
+  estilo.setProperty('--deslocamento-y', porcentagem(y));
+  estilo.setProperty('--espelho-x', espelhoX ? -1 : 1);
+  estilo.setProperty('--espelho-y', espelhoY ? -1 : 1);
+  estilo.setProperty('--pivo-x', porcentagem(pivo.x));
+  estilo.setProperty('--pivo-y', porcentagem(pivo.y));
+}
+
+function atualizarContorno() {
+  const grupo = grupos[parteSelecionada];
+  const limites = emEdicao ? analisar(grupo.imagem)?.limites : null;
+  contorno.hidden = !limites;
+  if (!limites) return;
+
+  // A reflexão no centro visual preserva os limites da parte.
+  const { x, y } = grupo.transformacao;
+  contorno.style.left = porcentagem(limites.x + x);
+  contorno.style.top = porcentagem(limites.y + y);
+  contorno.style.width = porcentagem(limites.largura);
+  contorno.style.height = porcentagem(limites.altura);
+}
+
+function atualizarImagem(id) {
+  const grupo = grupos[id];
+  grupo.imagem.hidden = id === 'acessorio' && !acessorioAtivo;
+  if (grupo.imagem.hidden) return;
+
+  const { caminho } = grupo.opcoes[grupo.atual];
+  if (grupo.imagem.getAttribute('src') !== caminho) grupo.imagem.src = caminho;
+  atualizarTransformacao(grupo);
+}
+
+function descricaoDaParte(id) {
+  if (id === 'acessorio' && !acessorioAtivo) return 'Acessórios desativados';
+  const grupo = grupos[id];
+  const opcao = grupo.opcoes[grupo.atual];
+  const base = `${grupo.rotulo} ${grupo.atual + 1} de ${grupo.opcoes.length}`;
+  return opcao.rotulo ? `${base}: ${opcao.rotulo}` : base;
+}
+
+function descricaoDoAjuste(transformacao) {
+  const { x, y, espelhoX, espelhoY } = transformacao;
+  const detalhes = [];
+  if (x) detalhes.push(`${formatar.format(Math.abs(x))} para a ${x < 0 ? 'esquerda' : 'direita'}`);
+  if (y) detalhes.push(`${formatar.format(Math.abs(y))} para ${y < 0 ? 'cima' : 'baixo'}`);
+  if (espelhoX) detalhes.push('espelho horizontal');
+  if (espelhoY) detalhes.push('espelho vertical');
+  return detalhes.join(', ') || 'posição e orientação originais';
+}
+
+function atualizarEdicao() {
+  const { rotulo, transformacao } = grupos[parteSelecionada];
+  const parte = rotulo.toLowerCase();
+
+  for (const { id, eixo, sentido, nome } of movimentos) {
+    const botao = document.getElementById(id);
+    botao.disabled = transformacao[eixo] * sentido >= ajuste.limite;
+    botao.setAttribute('aria-label', `Mover ${parte} para ${nome}`);
+  }
+  for (const [eixo, rotuloEspelho] of [['espelhoX', 'horizontalmente'], ['espelhoY', 'verticalmente']]) {
+    botoes[eixo].setAttribute('aria-pressed', String(transformacao[eixo]));
+    botoes[eixo].setAttribute('aria-label', `Espelhar ${parte} ${rotuloEspelho}`);
+  }
+  botoes.restaurar.disabled = !Object.values(transformacao).some(Boolean);
+  botoes.restaurar.setAttribute('aria-label', `Restaurar ${parte}`);
+  atualizarContorno();
+}
+
+function atualizarSelecao() {
+  const descricao = Object.keys(grupos).map(descricaoDaParte).join(' · ');
+  expressao.setAttribute('aria-label', `Emoji: ${descricao}`);
+  selecao.textContent = emEdicao
+    ? `Editando ${descricaoDaParte(parteSelecionada)} · ${descricaoDoAjuste(grupos[parteSelecionada].transformacao)}.`
+    : descricao;
+  if (emEdicao) atualizarEdicao();
+}
+
+function trocarParte(id, passo) {
+  if (id === 'acessorio' && !acessorioAtivo) return;
+  const grupo = grupos[id];
+  const total = grupo.opcoes.length;
+  grupo.atual = (grupo.atual + passo + total) % total;
+  ultimoToque = null;
+  atualizarImagem(id);
+  atualizarSelecao();
+}
+
+for (const [id, acao] of Object.entries(navegacao)) {
   document.getElementById(id).addEventListener('click', () => trocarParte(...acao));
+}
+
+const atalhos = {
+  i: navegacao.anteriorOlhos, o: navegacao.proximoOlhos,
+  v: navegacao.anteriorBoca, b: navegacao.proximoBoca
+};
+document.querySelector('.navegacao').addEventListener('keydown', event => {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
+  const acao = atalhos[event.key.toLowerCase()];
+  if (!acao) return;
+  event.preventDefault();
+  trocarParte(...acao);
 });
 
-document.getElementById('trocarAcessorio').addEventListener('click', () => {
-  grupos.acessorio.ativo = !grupos.acessorio.ativo;
-  atualizarImagem(grupos.acessorio);
+botoes.acessorios.addEventListener('click', () => {
+  acessorioAtivo = !acessorioAtivo;
+  ultimoToque = null;
+  if (!acessorioAtivo && parteSelecionada === 'acessorio') parteSelecionada = 'olhos';
+  botoes.acessorios.setAttribute('aria-pressed', String(acessorioAtivo));
+  for (const id of ['anteriorAcessorio', 'proximoAcessorio']) {
+    const seta = document.getElementById(id);
+    seta.hidden = !acessorioAtivo;
+    seta.disabled = !acessorioAtivo || grupos.acessorio.opcoes.length < 2;
+  }
+  atualizarImagem('acessorio');
   atualizarSelecao();
 });
 
 let retornoSorteio;
-document.getElementById('aleatorio').addEventListener('click', function() {
-  Object.values(grupos).forEach(grupo => {
-    if (grupo === grupos.acessorio && !grupo.ativo) return;
-    grupo.atual = Math.floor(Math.random() * grupo.total) + 1;
-    atualizarImagem(grupo);
-  });
+botoes.sorteio.addEventListener('click', () => {
+  ultimoToque = null;
+  for (const id of disponiveis()) {
+    const grupo = grupos[id];
+    grupo.atual = Math.floor(Math.random() * grupo.opcoes.length);
+    atualizarImagem(id);
+  }
   atualizarSelecao();
   clearTimeout(retornoSorteio);
-  this.classList.add('sorteando');
-  retornoSorteio = setTimeout(() => this.classList.remove('sorteando'), 500);
+  botoes.sorteio.classList.add('sorteando');
+  retornoSorteio = setTimeout(() => botoes.sorteio.classList.remove('sorteando'), 500);
 });
 
-const atalhos = { i: controles.anteriorOlhos, o: controles.proximoOlhos,
-  v: controles.anteriorBoca, b: controles.proximoBoca };
-document.querySelector('.navegacao').addEventListener('keydown', function(event) {
-  if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
-  const acao = atalhos[event.key.toLowerCase()];
-  if (acao) { event.preventDefault(); trocarParte(...acao); }
-});
-
-function ajustarPosicao(passo, destinoSeDesabilitado) {
-  const controleAtivo = document.activeElement;
-  const grupo = grupos[parteSelecionada()];
-  grupo.posicao = passo === 0
-    ? 0
-    : Math.max(-ajuste.limite, Math.min(ajuste.limite, grupo.posicao + passo));
-  atualizarImagem(grupo);
+function alternarEdicao(aberto) {
+  emEdicao = aberto;
+  ultimoToque = null;
+  botoes.ajustes.setAttribute('aria-expanded', String(aberto));
+  botoes.ajustes.setAttribute('aria-label', aberto ? 'Fechar ajustes' : 'Abrir ajustes');
+  barras.inert = !aberto;
+  barras.setAttribute('aria-hidden', String(!aberto));
+  botoes.seletor.hidden = !aberto;
+  contorno.hidden = !aberto;
   atualizarSelecao();
-  if (controleAtivo?.disabled) document.getElementById(destinoSeDesabilitado).focus();
 }
-escolhasAjuste.addEventListener('change', atualizarPainel);
-document.getElementById('subir').addEventListener('click', () => ajustarPosicao(-ajuste.passo, 'descer'));
-document.getElementById('descer').addEventListener('click', () => ajustarPosicao(ajuste.passo, 'subir'));
-document.getElementById('restaurar').addEventListener('click', () => ajustarPosicao(0, 'subir'));
-function alternarPainel(aberto) {
-  painelAjustes.hidden = !aberto;
-  abrirAjustes.setAttribute('aria-expanded', String(aberto));
-}
-abrirAjustes.addEventListener('click', () => alternarPainel(painelAjustes.hidden));
-function fecharPainel() {
-  alternarPainel(false);
-  abrirAjustes.focus();
-}
-document.getElementById('fecharAjustes').addEventListener('click', fecharPainel);
+
+botoes.ajustes.addEventListener('click', () => alternarEdicao(!emEdicao));
 document.querySelector('.area-editor').addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !painelAjustes.hidden) {
-    event.preventDefault();
-    fecharPainel();
-  }
+  if (event.key !== 'Escape' || !emEdicao) return;
+  event.preventDefault();
+  alternarEdicao(false);
+  botoes.ajustes.focus();
 });
 
-Object.values(grupos).forEach(atualizarImagem);
+botoes.seletor.addEventListener('click', event => {
+  if (!emEdicao) return;
+
+  if (event.detail === 0) {
+    const opcoes = disponiveis();
+    parteSelecionada = opcoes[(opcoes.indexOf(parteSelecionada) + 1) % opcoes.length];
+    ultimoToque = null;
+    atualizarSelecao();
+    return;
+  }
+
+  const area = composicao.getBoundingClientRect();
+  const { clientX, clientY } = event;
+  const ponto = {
+    x: (clientX - area.left) * lado / area.width,
+    y: (clientY - area.top) * lado / area.height
+  };
+  const partes = disponiveis().reverse().filter(id => {
+    const grupo = grupos[id];
+    return contem(analisar(grupo.imagem), ponto, grupo.transformacao);
+  });
+
+  if (!partes.length) {
+    ultimoToque = null;
+    return;
+  }
+
+  const pilha = partes.join(',');
+  // Cliques próximos na mesma pilha alternam frente e fundo.
+  const repetido = ultimoToque?.pilha === pilha &&
+    Math.hypot(clientX - ultimoToque.x, clientY - ultimoToque.y) <= 12;
+  parteSelecionada = partes[repetido ? (partes.indexOf(parteSelecionada) + 1) % partes.length : 0];
+  ultimoToque = { pilha, x: clientX, y: clientY };
+  atualizarSelecao();
+});
+
+function aplicarEdicao(destinoDeFoco) {
+  const foco = document.activeElement;
+  ultimoToque = null;
+  atualizarTransformacao(grupos[parteSelecionada]);
+  atualizarSelecao();
+  if (foco?.disabled) destinoDeFoco?.focus();
+}
+
+for (const { id, eixo, sentido, oposto } of movimentos) {
+  document.getElementById(id).addEventListener('click', () => {
+    if (!emEdicao) return;
+    const transformacao = grupos[parteSelecionada].transformacao;
+    const proxima = transformacao[eixo] + ajuste.passo * sentido;
+    transformacao[eixo] = Math.max(-ajuste.limite, Math.min(ajuste.limite, proxima));
+    aplicarEdicao(document.getElementById(oposto));
+  });
+}
+for (const eixo of ['espelhoX', 'espelhoY']) {
+  botoes[eixo].addEventListener('click', () => {
+    if (!emEdicao) return;
+    const transformacao = grupos[parteSelecionada].transformacao;
+    transformacao[eixo] = !transformacao[eixo];
+    aplicarEdicao();
+  });
+}
+botoes.restaurar.addEventListener('click', () => {
+  if (!emEdicao) return;
+  grupos[parteSelecionada].transformacao = novaTransformacao();
+  aplicarEdicao(document.getElementById('subir'));
+});
+
+for (const [id, grupo] of Object.entries(grupos)) {
+  grupo.imagem.addEventListener('load', () => {
+    if (grupo.transformacao.espelhoX || grupo.transformacao.espelhoY) atualizarTransformacao(grupo);
+    if (emEdicao && id === parteSelecionada) atualizarContorno();
+  });
+}
+
 atualizarSelecao();
