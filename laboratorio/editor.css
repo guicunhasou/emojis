@@ -22,6 +22,7 @@ body { margin: 0; }
 .editor {
   display: grid;
   grid-template-areas: "palco" "seletores" "ferramentas";
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   justify-items: center;
   gap: var(--grupos);
@@ -256,6 +257,8 @@ body { margin: 0; }
 .ferramentas {
   grid-area: ferramentas;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
   justify-items: center;
   row-gap: calc(var(--grupos) / 2);
   max-width: 100%;
@@ -371,6 +374,7 @@ body { margin: 0; }
     --quadro: clamp(220px, calc(min(610px, (100svh - 224px) / 1.16) * var(--fator-quadro)), 610px);
     grid-template-columns: 1fr;
     grid-template-areas: "palco" "seletores" "ferramentas";
+  grid-template-columns: minmax(0, 1fr);
   }
   [data-desktop="E"] .seletores {
     grid-template-columns: repeat(4, max-content);

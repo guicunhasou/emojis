@@ -16,7 +16,7 @@ function lerPreferencias() {
   return dados;
 }
 
-function atualizar() {
+function atualizar(aplicarNoEditor = true) {
   const dados = lerPreferencias();
   const { tela, ...opcoes } = dados;
   const [largura, altura] = tela === 'auto' ? [] : tela.split('x');
@@ -30,7 +30,9 @@ function atualizar() {
   const url = new URL('editor.html', location.href);
   url.search = new URLSearchParams(opcoes);
   janela.href = url.href;
-  previa.contentDocument?.dispatchEvent(new CustomEvent('configurar-editor', { detail: opcoes }));
+  if (aplicarNoEditor) {
+    previa.contentDocument?.dispatchEvent(new CustomEvent('configurar-editor', { detail: opcoes }));
+  }
   if (!parametros.hidden) parametros.value = JSON.stringify(dados, null, 2);
 }
 
@@ -38,7 +40,7 @@ previa.addEventListener('load', () => {
   previa.contentDocument.addEventListener('preferencias-editor', ({ detail }) => {
     campo('edicao').checked = detail.edicao;
     campo('acessorios').checked = detail.acessorios;
-    atualizar();
+    atualizar(false);
   });
   atualizar();
 });
