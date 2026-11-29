@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint0_radial_73_1035)" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint1_radial_73_1035)" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint2_radial_73_1035)" fill-opacity="0.6" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint3_radial_73_1035)" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint4_radial_73_1035)" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint5_radial_73_1035)" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint6_radial_73_1035)" />
+<use xlink:href="#base-e066-stroke0_73_1035" fill="url(#base-e066-paint7_radial_73_1035)" />
+<defs><radialGradient id="base-e066-paint0_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19 7) rotate(100.923) scale(29.0258)">
+<stop stop-color="#72FFA9" />
+<stop offset="0.493469" stop-color="#00D26A" />
+<stop offset="1" stop-color="#8D65C5" />
+</radialGradient>
+<radialGradient id="base-e066-paint1_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16 12.5) rotate(90) scale(19.5)">
+<stop offset="0.81119" stop-color="#A7A1F6" stop-opacity="0" />
+<stop offset="0.972655" stop-color="#A092FF" />
+</radialGradient>
+<radialGradient id="base-e066-paint2_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18 14) rotate(135) scale(41.0122)">
+<stop offset="0.314853" stop-opacity="0" />
+<stop offset="1" />
+</radialGradient>
+<radialGradient id="base-e066-paint3_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.1186 11.2449) rotate(80.0297) scale(16.6293)">
+<stop stop-color="#71FFA9" />
+<stop offset="1" stop-color="#6EFFA6" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="base-e066-paint4_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(8.14134 12.1949) rotate(50.3431) scale(7.1037)">
+<stop stop-color="#35BE6B" />
+<stop offset="1" stop-color="#35BE6B" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="base-e066-paint5_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.5703 8.26806) rotate(127.694) scale(1.47367 3.34437)">
+<stop stop-color="#2AB962" />
+<stop offset="1" stop-color="#2AB663" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="base-e066-paint6_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.72446 15.5051) rotate(43.0564) scale(5.85143)">
+<stop offset="0.426875" stop-color="#298C6B" />
+<stop offset="1" stop-color="#359877" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="base-e066-paint7_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.0942 14.9294) rotate(125.256) scale(5.11122)">
+<stop offset="0.426875" stop-color="#298C6B" />
+<stop offset="1" stop-color="#359877" stop-opacity="0" />
+</radialGradient>
+<path id="base-e066-stroke0_73_1035" d="M15.9989 29.9978C25.3333 29.9978 29.9978 23.7303 29.9978 15.9989C29.9978 8.26751 25.3333 2 15.9989 2C6.66443 2 2 8.26751 2 15.9989C2 23.7303 6.66443 29.9978 15.9989 29.9978Z" />
+</defs><metadata>Nauseated face.svg · E066 · SHA-256 4d1030edea98219f746e2070d4c666da3d29496001c38171719fcddd9736ef40</metadata></svg>
