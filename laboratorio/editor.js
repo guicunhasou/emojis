@@ -360,3 +360,27 @@ document.addEventListener('configurar-editor', ({ detail }) => {
   if (detail.acessorios !== undefined) definirAcessorios(detail.acessorios);
   if (detail.edicao !== undefined) alternarEdicao(detail.edicao);
 });
+
+const consulta = new URLSearchParams(location.search);
+if (consulta.size) {
+  const opcoes = {};
+  for (const [chave, validos] of Object.entries({
+    desktop: ['A', 'B', 'C', 'D', 'E'],
+    mobile: ['A', 'B', 'C', 'D'],
+    alinhamento: ['topo', 'centro', 'baixo'],
+    marcas: ['simbolos', 'cores', 'divisoes']
+  })) {
+    if (validos.includes(consulta.get(chave))) opcoes[chave] = consulta.get(chave);
+  }
+  for (const [chave, [minimo, maximo]] of Object.entries({
+    traco: [4.5, 8.5], borda: [1, 6], contorno: [2, 6], botao: [32, 58],
+    espaco: [2, 12], grupos: [6, 26], quadro: [74, 100]
+  })) {
+    const valor = Number(consulta.get(chave));
+    if (valor >= minimo && valor <= maximo) opcoes[chave] = valor;
+  }
+  for (const chave of ['edicao', 'acessorios']) {
+    if (consulta.has(chave)) opcoes[chave] = consulta.get(chave) === 'true';
+  }
+  document.dispatchEvent(new CustomEvent('configurar-editor', { detail: opcoes }));
+}
