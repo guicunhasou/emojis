@@ -7,7 +7,8 @@
   --espaco: 5px;
   --grupos: 14px;
   --fator-quadro: 0.94;
-  --coluna-lateral: calc(3 * var(--toque) + 20px);
+  --coluna-lateral: calc(3 * var(--toque) + 2 * var(--espaco) + 12px);
+  --largura-dupla: calc(2 * var(--toque) + max(var(--espaco), 5px) + 8px);
   --fundo-pagina: linear-gradient(252deg, #F6CDFE 32.63%, #E9A1F7 112.03%);
   background: var(--fundo-pagina);
   overflow-y: scroll;
@@ -303,14 +304,21 @@ body { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .barra-edicao { animation: none; } }
 
 @media (width < 860px) {
+  .seletores {
+    width: 100%;
+    max-width: min(100%, calc(2 * var(--largura-dupla) + var(--grupos) / 2));
+    grid-template-columns: repeat(auto-fit, var(--largura-dupla));
+  }
   [data-mobile="C"] .seletores { grid-template-columns: max-content; }
   [data-mobile="C"] .dupla { grid-auto-flow: column; column-gap: 6px; }
   [data-mobile="D"] .seletores {
+    max-width: 100%;
     display: flex;
     flex-wrap: wrap;
   }
   [data-mobile="A"] .seletores {
-    grid-template-columns: repeat(var(--colunas-mobile, 2), max-content);
+    max-width: 100%;
+    grid-template-columns: repeat(auto-fit, var(--largura-dupla));
   }
 }
 
@@ -329,8 +337,6 @@ body { margin: 0; }
   }
 
   [data-desktop="B"] .editor { grid-template-areas: "ferramentas palco seletores"; }
-  [data-desktop="C"] .editor { grid-template-areas: "lateral palco ."; }
-  [data-desktop="D"] .editor { grid-template-areas: ". palco lateral"; }
 
   .seletores, .ferramentas { align-self: center; }
   .seletores { grid-template-columns: max-content; }

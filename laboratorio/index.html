@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emojis! · Laboratório da Etapa 6</title>
+  <link rel="stylesheet" href="laboratorio.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Laboratório Emojis!</h1>
+        <p>Compare os controles e layouts sem perder a composição.</p>
+      </div>
+      <nav aria-label="Recursos">
+        <a href="catalogo.html">Catálogo de bases</a>
+        <a href="../">Editor de referência</a>
+      </nav>
+    </header>
+
+    <details id="configuracao" open>
+      <summary>Parâmetros de comparação</summary>
+      <form id="preferencias">
+        <fieldset>
+          <legend>Layout</legend>
+          <label>Desktop
+            <select name="desktop">
+              <option value="A">A · Seletores à esquerda</option>
+              <option value="B">B · Seletores à direita</option>
+              <option value="C">C · Tudo à esquerda</option>
+              <option value="D">D · Tudo à direita</option>
+              <option value="E">E · Tudo abaixo</option>
+            </select>
+          </label>
+          <label>Mobile
+            <select name="mobile">
+              <option value="A">A · Uma linha quando couber</option>
+              <option value="B">B · Duas colunas</option>
+              <option value="C">C · Uma coluna</option>
+              <option value="D" selected>D · Adaptável</option>
+            </select>
+          </label>
+          <label>Alinhamento lateral
+            <select name="alinhamento">
+              <option value="topo">Topo</option>
+              <option value="centro" selected>Centro</option>
+              <option value="baixo">Base</option>
+            </select>
+          </label>
+          <label>Identificação das categorias
+            <select name="marcas">
+              <option value="simbolos">Símbolos e cor</option>
+              <option value="cores">Cores</option>
+              <option value="divisoes">Divisórias</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Traços</legend>
+          <label>Espessura dos símbolos
+            <select name="traco">
+              <option value="4.5">4,5</option>
+              <option value="5.5">5,5</option>
+              <option value="6.5" selected>6,5</option>
+              <option value="7.5">7,5</option>
+              <option value="8.5">8,5</option>
+            </select>
+          </label>
+          <label>Borda do botão <output for="borda">3 px</output>
+            <input name="borda" id="borda" type="range" min="1" max="6" step=".25" value="3">
+          </label>
+          <label>Tracejado da seleção <output for="contorno">3 px</output>
+            <input name="contorno" id="contorno" type="range" min="2" max="6" step=".5" value="3">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Proporções</legend>
+          <label>Diâmetro visual <output for="botao">47 px</output>
+            <input name="botao" id="botao" type="range" min="32" max="58" value="47">
+          </label>
+          <label>Entre botões <output for="espaco">5 px</output>
+            <input name="espaco" id="espaco" type="range" min="2" max="12" value="5">
+          </label>
+          <label>Entre grupos <output for="grupos">14 px</output>
+            <input name="grupos" id="grupos" type="range" min="6" max="26" value="14">
+          </label>
+          <label>Proporção do quadro <output for="quadro">94%</output>
+            <input name="quadro" id="quadro" type="range" min="74" max="100" value="94">
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Prévia</legend>
+          <label>Área de visualização
+            <select name="tela">
+              <option value="auto">Janela atual</option>
+              <option value="1440x900">Desktop · 1440 × 900</option>
+              <option value="1024x768">Janela · 1024 × 768</option>
+              <option value="390x844">Mobile · 390 × 844</option>
+              <option value="320x568">Mobile estreito · 320 × 568</option>
+              <option value="844x390">Paisagem · 844 × 390</option>
+              <option value="320x180">Reflow · 320 × 180</option>
+            </select>
+          </label>
+          <label class="caixa"><input name="edicao" type="checkbox"> Modo de ajustes</label>
+          <label class="caixa"><input name="acessorios" type="checkbox"> Acessórios ativos</label>
+        </fieldset>
+        <div class="acoes">
+          <button id="copiar" type="button">Copiar parâmetros</button>
+          <button id="exportar" type="button">Exportar JSON</button>
+          <a id="janela" href="editor.html" target="_blank" rel="noopener">Abrir editor isolado</a>
+          <span id="resultado" role="status"></span>
+          <textarea id="parametros" aria-label="Parâmetros para copiar" rows="7" readonly hidden></textarea>
+        </div>
+      </form>
+    </details>
+
+    <iframe id="previa" src="editor.html" title="Editor experimental de emojis"></iframe>
+  </main>
+  <script src="laboratorio.js"></script>
+</body>
+</html>
