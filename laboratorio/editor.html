@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR" data-desktop="A" data-mobile="D" data-alinhamento="centro" data-marcas="simbolos">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emojis! · Editor experimental</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <svg width="0" height="0" class="definicoes" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="ico-acessorios" viewBox="0 0 64 64"><rect xmlns="http://www.w3.org/2000/svg" x="5" y="22" width="23" height="21" rx="9" /><rect xmlns="http://www.w3.org/2000/svg" x="36" y="22" width="23" height="21" rx="9" /><path xmlns="http://www.w3.org/2000/svg" d="M28 29 Q32 25 36 29" />
+</symbol>
+      <symbol id="ico-ajustes" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M8 15 H20 M34 15 H56 M8 32 H35 M49 32 H56 M8 49 H15 M29 49 H56" /><circle xmlns="http://www.w3.org/2000/svg" cx="27" cy="15" r="7" /><circle xmlns="http://www.w3.org/2000/svg" cx="42" cy="32" r="7" /><circle xmlns="http://www.w3.org/2000/svg" cx="22" cy="49" r="7" />
+</symbol>
+      <symbol id="ico-espelhamento" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M32 9 V55" /><path xmlns="http://www.w3.org/2000/svg" d="M22 17 L7 32 L22 47 Z M42 17 L57 32 L42 47 Z" />
+</symbol>
+      <symbol id="ico-fechar" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M17 17 L47 47 M47 17 L17 47" />
+</symbol>
+      <symbol id="ico-movimento" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M32 53 V11 M15 28 L32 11 L49 28" />
+</symbol>
+      <symbol id="ico-navegacao" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M25 14 L43 32 L25 50" />
+</symbol>
+      <symbol id="ico-restaurar" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M12 24 A22 22 0 1 1 10 36 M12 9 V24 H27" />
+</symbol>
+      <symbol id="ico-sorteio" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M8 17 H16 Q23 17 28 25 M37 39 Q42 47 49 47 H55 M46 38 L55 47 L46 56 M8 47 H16 C32 47 32 17 49 17 H55 M46 8 L55 17 L46 26" />
+</symbol>
+      <symbol id="ico-camada" viewBox="0 0 64 64"><path xmlns="http://www.w3.org/2000/svg" d="M17 42 9 47 32 58 55 47 47 42 M17 33 9 38 32 49 55 38 47 33 M32 31V7 M20 19 32 7 44 19" />
+</symbol>
+      <symbol id="ico-base" viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/></symbol>
+      <symbol id="ico-olhos" viewBox="0 0 64 64"><circle cx="19" cy="32" r="8"/><circle cx="45" cy="32" r="8"/></symbol>
+      <symbol id="ico-boca" viewBox="0 0 64 64"><path d="M12 27Q32 49 52 27"/></symbol>
+    </defs>
+  </svg>
+  <main class="editor" aria-label="Criar uma expressão">
+    <div class="palco">
+      <div class="fundo">
+        <h1><img class="logo" src="../images/logo.svg" alt="emojis!"></h1>
+        <div class="emoji" id="expressao" role="img" aria-label="Emoji">
+          <div class="composicao" id="composicao">
+            <img class="elemento" id="base" src="../images/bases/base01.png" alt="">
+            <img class="elemento" id="olhos" src="../images/olhos/olhos01.svg" alt="">
+            <img class="elemento" id="boca" src="../images/bocas/boca01.svg" alt="">
+            <img class="elemento" id="acessorio" alt="" hidden>
+            <span id="contornoEdicao" class="contorno-edicao" aria-hidden="true" hidden></span>
+          </div>
+        </div>
+        <button type="button" class="selecionar-parte" id="selecionarParte" aria-label="Alternar elemento em edição" aria-describedby="instrucoesEdicao" hidden></button>
+      </div>
+    </div>
+    <div class="seletores" role="group" aria-label="Trocar elementos" aria-describedby="instrucoes">
+          <div class="dupla tema-base" id="dupla-base" role="group" aria-label="Bases">
+            <span class="marca-categoria"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-base"/></svg></span>
+            <div class="par">
+              <button type="button" class="botao giro-180" id="anteriorBase" aria-label="Base anterior"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+              <button type="button" class="botao " id="proximaBase" aria-label="Próxima base"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+            </div>
+          </div>
+          <div class="dupla tema-rosa" id="dupla-olhos" role="group" aria-label="Olhos">
+            <span class="marca-categoria"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-olhos"/></svg></span>
+            <div class="par">
+              <button type="button" class="botao giro-180" id="anteriorOlhos" aria-label="Olhos anteriores"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+              <button type="button" class="botao " id="proximoOlhos" aria-label="Próximos olhos"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+            </div>
+          </div>
+          <div class="dupla tema-rosa" id="dupla-boca" role="group" aria-label="Bocas">
+            <span class="marca-categoria"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-boca"/></svg></span>
+            <div class="par">
+              <button type="button" class="botao giro-180" id="anteriorBoca" aria-label="Boca anterior"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+              <button type="button" class="botao " id="proximaBoca" aria-label="Próxima boca"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+            </div>
+          </div>
+          <div class="dupla tema-lilas" id="dupla-acessorio" role="group" aria-label="Acessórios" hidden>
+            <span class="marca-categoria"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-acessorios"/></svg></span>
+            <div class="par">
+              <button type="button" class="botao giro-180" id="anteriorAcessorio" aria-label="Acessório anterior"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+              <button type="button" class="botao " id="proximoAcessorio" aria-label="Próximo acessório"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></span></button>
+            </div>
+          </div>
+    </div>
+    <div class="ferramentas">
+      <div class="barra-principal" role="group" aria-label="Personalizar expressão">
+        <button type="button" class="botao tema-lilas" id="trocarAcessorio" aria-label="Acessórios" aria-pressed="false" aria-controls="dupla-acessorio expressao"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-acessorios"/></svg></span></button>
+        <button type="button" class="botao tema-amarelo" id="aleatorio" aria-label="Gerar combinação aleatória"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-sorteio"/></svg></span></button>
+        <button type="button" class="botao tema-azul" id="abrirAjustes" aria-label="Abrir ajustes" aria-expanded="false" aria-controls="barrasEdicao" aria-describedby="instrucoesEdicao"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-ajustes"/></svg></span></button>
+      </div>
+      <div class="barra-edicao tema-azul" id="barrasEdicao" role="group" aria-label="Transformar elemento selecionado" hidden>
+        <div class="direcoes" role="group" aria-label="Movimento">
+          <button type="button" class="botao cima" id="subir" aria-label="Mover para cima"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></span></button>
+          <button type="button" class="botao esquerda giro-270" id="moverEsquerda" aria-label="Mover para a esquerda"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></span></button>
+          <button type="button" class="botao baixo giro-180" id="descer" aria-label="Mover para baixo"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></span></button>
+          <button type="button" class="botao direita giro-90" id="moverDireita" aria-label="Mover para a direita"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></span></button>
+        </div>
+        <div class="operacoes">
+          <div class="coluna" role="group" aria-label="Espelhamento">
+            <button type="button" class="botao " id="espelharHorizontal" aria-label="Espelhar horizontalmente" aria-pressed="false"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></span></button>
+            <button type="button" class="botao giro-90" id="espelharVertical" aria-label="Espelhar verticalmente" aria-pressed="false"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></span></button>
+          </div>
+          <div class="coluna" role="group" aria-label="Ordenação">
+            <button type="button" class="botao " id="avancarCamada" aria-label="Avançar camada"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></span></button>
+            <button type="button" class="botao giro-180" id="recuarCamada" aria-label="Recuar camada"><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></span></button>
+          </div>
+          <button type="button" class="botao restaurar" id="restaurar" aria-label="Restaurar elemento selecionado" disabled><span class="rosto-botao"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-restaurar"/></svg></span></button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <p id="instrucoes" class="somente-leitura">Use Tab e Enter ou Espaço para ativar. Com foco nos seletores, I e O trocam olhos, V e B trocam boca. A ordem original de trás para a frente é base, olhos, boca e acessório.</p>
+  <p id="instrucoesEdicao" class="somente-leitura">Clique ou toque na parte pintada. Repita no mesmo ponto para alternar entre peças sobrepostas, da frente para trás. Por teclado, pressione Enter ou Espaço em Alternar elemento em edição. Esc fecha os ajustes.</p>
+  <p id="selecao" class="somente-leitura" role="status" aria-atomic="true"></p>
+
+  <script src="../catalogo.js"></script>
+  <script src="bases/catalogo.js"></script>
+  <script src="../geometria-edicao.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>
