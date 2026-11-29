@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g clip-path="url(#base-e025-clip0_73_1768)"><use xlink:href="#base-e025-stroke0_73_1768" fill="url(#base-e025-paint0_radial_73_1768)" />
+<use xlink:href="#base-e025-stroke0_73_1768" fill="url(#base-e025-paint1_radial_73_1768)" />
+<use xlink:href="#base-e025-stroke0_73_1768" fill="url(#base-e025-paint2_radial_73_1768)" fill-opacity="0.6" />
+</g><defs><radialGradient id="base-e025-paint0_radial_73_1768" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25.6656 9) rotate(132.839) scale(37.5033)">
+<stop stop-color="#FFF478" />
+<stop offset="0.474827" stop-color="#FFB02E" />
+<stop offset="1" stop-color="#F70A8D" />
+</radialGradient>
+<radialGradient id="base-e025-paint1_radial_73_1768" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.1657 49) rotate(-90) scale(51 64.9968)">
+<stop offset="0.670495" stop-color="#BFB2DD" stop-opacity="0" />
+<stop offset="0.747649" stop-color="#A4AEEB" />
+<stop offset="0.811631" stop-color="#379EFF" />
+<stop offset="0.964059" stop-color="#1345B7" />
+</radialGradient>
+<radialGradient id="base-e025-paint2_radial_73_1768" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18.1657 14) rotate(135) scale(41.0122)">
+<stop offset="0.314853" stop-opacity="0" />
+<stop offset="1" />
+</radialGradient>
+<clipPath id="base-e025-clip0_73_1768">
+<rect width="32" height="32" fill="white" />
+</clipPath>
+<path id="base-e025-stroke0_73_1768" d="M16.1645 29.9978C25.499 29.9978 30.1634 23.7303 30.1634 15.9989C30.1634 8.26751 25.499 2 16.1645 2C6.83008 2 2.16565 8.26751 2.16565 15.9989C2.16565 23.7303 6.83008 29.9978 16.1645 29.9978Z" />
+</defs><metadata>Face screaming in fear.svg · E025 · SHA-256 58e74c2cc709bd9f4903f1882a3f5d2f9bcb27729c17dd636f3107531daa4bd4</metadata></svg>

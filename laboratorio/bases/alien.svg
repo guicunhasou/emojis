@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#base-e001-stroke0_73_1232" fill="url(#base-e001-paint0_radial_73_1232)" />
+<use xlink:href="#base-e001-stroke0_73_1232" fill="url(#base-e001-paint1_radial_73_1232)" />
+<use xlink:href="#base-e001-stroke0_73_1232" fill="url(#base-e001-paint4_radial_73_1232)" />
+<defs><radialGradient id="base-e001-paint0_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.455 29.1251) rotate(-124.672) scale(29.3341 85.8278)">
+<stop offset="0.393454" stop-color="#92E65B" />
+<stop offset="1" stop-color="#4AF492" />
+<stop offset="1" stop-color="#6BD179" />
+</radialGradient>
+<radialGradient id="base-e001-paint1_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18.1425 17.8126) rotate(-153.522) scale(18.5035 22.2682)">
+<stop offset="0.553104" stop-color="#67B077" stop-opacity="0" />
+<stop offset="1" stop-color="#67B077" />
+</radialGradient>
+<radialGradient id="base-e001-paint4_radial_73_1232" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23.4062 10.1564) rotate(126.649) scale(4.86879 9.10251)">
+<stop stop-color="#9EFCA0" />
+<stop offset="1" stop-color="#9EFCA0" stop-opacity="0" />
+</radialGradient>
+<path id="base-e001-stroke0_73_1232" d="M30.42 15.9201C30.42 23.6101 19.5 30.0001 16.5 30.0001C13.5 30.0001 2.57999 23.6101 2.57999 15.9201C2.57999 8.23012 8.80999 2.00012 16.5 2.00012C24.19 2.00012 30.42 8.23012 30.42 15.9201Z" />
+</defs><metadata>Alien.svg · E001 · SHA-256 f59682f8b01c6d5e12384aea058fd2e73c5b45a45c97cd9c4c6c69bf8b29488e</metadata></svg>

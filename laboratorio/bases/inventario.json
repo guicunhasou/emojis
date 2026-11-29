@@ -1,0 +1,230 @@
+[
+  {
+    "id": "amarela",
+    "rotulo": "Amarela original",
+    "status": "aprovada",
+    "origem": "Grinning face.svg",
+    "fonte": "E053",
+    "sha256": "76d6b276af065760c339813698234a9b874021e7520cc602b86794b98e7cfa01",
+    "grupos": [],
+    "tracosOmitidos": [],
+    "frequencia": 90,
+    "nota": "PNG já validado no Safari e mantido nas dimensões do editor. Os SVGs amarelos da coleção variam nas sombras de expressão.",
+    "caminho": "../images/bases/base01.png"
+  },
+  {
+    "id": "alien",
+    "rotulo": "Alienígena",
+    "status": "aprovada",
+    "origem": "Alien.svg",
+    "fonte": "E001",
+    "sha256": "f59682f8b01c6d5e12384aea058fd2e73c5b45a45c97cd9c4c6c69bf8b29488e",
+    "grupos": [
+      0
+    ],
+    "tracosOmitidos": [
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "frequencia": 1,
+    "nota": "Silhueta e três passes originais de volume. Foram separados dois gradientes localizados onde ficavam os olhos da fonte.",
+    "caminho": "bases/alien.svg"
+  },
+  {
+    "id": "azul_medonha",
+    "rotulo": "Amarela com topo azul",
+    "status": "aprovada",
+    "origem": "Face screaming in fear.svg",
+    "fonte": "E025",
+    "sha256": "58e74c2cc709bd9f4903f1882a3f5d2f9bcb27729c17dd636f3107531daa4bd4",
+    "grupos": [
+      0
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 3,
+    "nota": "Três passes íntegros da cabeça. Olhos brancos e mãos permanecem fora da base. As fontes E005 e E044 acrescentam sombras ligadas a suas expressões.",
+    "caminho": "bases/azul_medonha.svg"
+  },
+  {
+    "id": "vermelha",
+    "rotulo": "Vermelha",
+    "status": "aprovada",
+    "origem": "Face with symbols on mouth.svg",
+    "fonte": "E039",
+    "sha256": "13ed07b8cebbc456a8ee7918d16a6d38ba1b0f6619afd10e853807555be63545",
+    "grupos": [
+      0
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 3,
+    "nota": "Seis passes íntegros da cabeça. E055 e E075 foram comparadas como variações com rubor e sombras ligadas à expressão.",
+    "caminho": "bases/vermelha.svg"
+  },
+  {
+    "id": "fria",
+    "rotulo": "Gelada",
+    "status": "aprovada",
+    "origem": "Cold face.svg",
+    "fonte": "E009",
+    "sha256": "f33476464bc48b1c939f3ab6dd99f552803a617a9c9ad82a6e2f6a9565a6f1b1",
+    "grupos": [
+      0,
+      7
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Silhueta com pontas de gelo e realce linear superior. As sombras dos olhos e a boca são outras camadas.",
+    "caminho": "bases/fria.svg"
+  },
+  {
+    "id": "diabo_roxo",
+    "rotulo": "Roxa com chifres",
+    "status": "pendente",
+    "origem": "Angry face with horns.svg",
+    "fonte": "E002",
+    "sha256": "80c3c40bfbc7cb1b22df2c73ea5047617e0df0091d778775b17ddb9f66ba1eea",
+    "grupos": [
+      0,
+      4,
+      5
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 2,
+    "nota": "Os chifres são separáveis, mas o volume roxo carrega sombras de sobrancelhas e pupilas. Comparada também com E088.",
+    "caminho": null
+  },
+  {
+    "id": "palhaco",
+    "rotulo": "Palhaço",
+    "status": "pendente",
+    "origem": "Clown face.svg",
+    "fonte": "E008",
+    "sha256": "7a12d0cf784cf7ffa19f0f5f17a01d032f39b5dc9594518fec6620f97911f55f",
+    "grupos": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Peruca e cabeça usam sombras e maquiagem em passes sobrepostos. A base ainda conserva marcas fortes da expressão original.",
+    "caminho": null
+  },
+  {
+    "id": "cabeca_aberta",
+    "rotulo": "Cabeça aberta",
+    "status": "rejeitada",
+    "origem": "Exploding head.svg",
+    "fonte": "E018",
+    "sha256": "1a3ddb817127407777ef3a490fd5b43b9a8b67d0b04a5d959186c037ade5d656",
+    "grupos": [
+      0,
+      1
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "A abertura ocupa a zona dos olhos genéricos e a cabeça depende da montagem com a nuvem. Para esta etapa, misturar as peças exigiria alterar suas proporções.",
+    "caminho": null
+  },
+  {
+    "id": "fantasma",
+    "rotulo": "Fantasma",
+    "status": "pendente",
+    "origem": "Ghost.svg",
+    "fonte": "E048",
+    "sha256": "a3d4cb1652edb151d9824700dccf213a7328137b5d9107935313ce0914563c20",
+    "grupos": [
+      0,
+      1,
+      2
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Silhueta aproveitável. As sombras de olho e boca são intensas e pedem separação verificável dos passes.",
+    "caminho": null
+  },
+  {
+    "id": "derretida",
+    "rotulo": "Derretida",
+    "status": "pendente",
+    "origem": "Melting face.svg",
+    "fonte": "E064",
+    "sha256": "8761e34f18ab32a83a228914d613f331da4e951c99cb11650a31625bbff3a3ae",
+    "grupos": [
+      0
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Separe primeiro os passes orbitais e avalie a região útil mais alta do rosto.",
+    "caminho": null
+  },
+  {
+    "id": "verde",
+    "rotulo": "Verde enjoada",
+    "status": "pendente",
+    "origem": "Nauseated face.svg",
+    "fonte": "E066",
+    "sha256": "4d1030edea98219f746e2070d4c666da3d29496001c38171719fcddd9736ef40",
+    "grupos": [
+      0
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "A coloração é reaproveitável, mas a base conserva sombras profundas da expressão.",
+    "caminho": null
+  },
+  {
+    "id": "ogro",
+    "rotulo": "Ogro",
+    "status": "pendente",
+    "origem": "Ogre.svg",
+    "fonte": "E069",
+    "sha256": "795da19db8073f238e772d762b686525da740a7943d58bd7ac7eaf0c19fb6c4a",
+    "grupos": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Cabelo, face e chifres se sobrepõem. A posição dos olhos atuais esbarra na moldura e a face conserva sombras orbitais.",
+    "caminho": null
+  },
+  {
+    "id": "fezes",
+    "rotulo": "Marrom espiral",
+    "status": "pendente",
+    "origem": "Pile of poo.svg",
+    "fonte": "E073",
+    "sha256": "ea2adf127d6a65307a76adb8acbfe04ff6b94eacd3e099332246358095644edc",
+    "grupos": [
+      0,
+      1
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Silhueta separável com sombras orbitais escuras. As proporções do rosto são específicas da fonte.",
+    "caminho": null
+  },
+  {
+    "id": "amarela_inclinada",
+    "rotulo": "Amarela inclinada",
+    "status": "rejeitada",
+    "origem": "Rolling on the floor laughing.svg",
+    "fonte": "E077",
+    "sha256": "0ecfb01afa7ae4c4a4c02d5de26abcbb452ab8022779fea8f04284ea42243f5a",
+    "grupos": [
+      0
+    ],
+    "tracosOmitidos": [],
+    "frequencia": 1,
+    "nota": "Variante próxima da amarela, com marcas inclinadas da expressão. Pouco ganho visual para ocupar outra opção do seletor.",
+    "caminho": null
+  }
+]

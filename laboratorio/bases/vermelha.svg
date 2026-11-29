@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g clip-path="url(#base-e039-clip0_73_1051)"><use xlink:href="#base-e039-stroke0_73_1051" fill="url(#base-e039-paint0_radial_73_1051)" />
+<use xlink:href="#base-e039-stroke0_73_1051" fill="url(#base-e039-paint1_linear_73_1051)" />
+<use xlink:href="#base-e039-stroke0_73_1051" fill="url(#base-e039-paint2_radial_73_1051)" fill-opacity="0.6" />
+<use xlink:href="#base-e039-stroke0_73_1051" fill="url(#base-e039-paint3_radial_73_1051)" fill-opacity="0.5" />
+<use xlink:href="#base-e039-stroke0_73_1051" fill="url(#base-e039-paint4_radial_73_1051)" />
+<use xlink:href="#base-e039-stroke0_73_1051" fill="url(#base-e039-paint5_radial_73_1051)" />
+</g><defs><radialGradient id="base-e039-paint0_radial_73_1051" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22 10) rotate(94.5739) scale(25.0799)">
+<stop stop-color="#FF7961" />
+<stop offset="0.514303" stop-color="#F23E53" />
+<stop offset="0.71368" stop-color="#E33248" />
+<stop offset="0.888763" stop-color="#E72D5C" />
+</radialGradient>
+<linearGradient id="base-e039-paint1_linear_73_1051" x1="15" y1="1.5" x2="19.5" y2="17" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DA502D" />
+<stop offset="1" stop-color="#DA502D" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="base-e039-paint2_radial_73_1051" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18.5 14) rotate(135) scale(41.0122)">
+<stop offset="0.314853" stop-opacity="0" />
+<stop offset="1" />
+</radialGradient>
+<radialGradient id="base-e039-paint3_radial_73_1051" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23.5 11) rotate(52.125) scale(17.1026 13.4126)">
+<stop stop-color="#FF7961" />
+<stop offset="0.514303" stop-color="#FF7961" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="base-e039-paint4_radial_73_1051" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.5 12.5) rotate(90) scale(18)">
+<stop offset="0.88336" stop-color="#F70A8D" stop-opacity="0" />
+<stop offset="1" stop-color="#FF73CA" />
+</radialGradient>
+<radialGradient id="base-e039-paint5_radial_73_1051" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18 15) rotate(43.9708) scale(59.0529)">
+<stop offset="0.185425" stop-opacity="0" />
+<stop offset="1" stop-opacity="0.4" />
+</radialGradient>
+<clipPath id="base-e039-clip0_73_1051">
+<rect width="32" height="32" fill="white" />
+</clipPath>
+<path id="base-e039-stroke0_73_1051" d="M16.4989 29.9978C25.8333 29.9978 30.4978 23.7303 30.4978 15.9989C30.4978 8.26751 25.8333 2 16.4989 2C7.16443 2 2.5 8.26751 2.5 15.9989C2.5 23.7303 7.16443 29.9978 16.4989 29.9978Z" />
+</defs><metadata>Face with symbols on mouth.svg · E039 · SHA-256 13ed07b8cebbc456a8ee7918d16a6d38ba1b0f6619afd10e853807555be63545</metadata></svg>
