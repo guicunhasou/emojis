@@ -52,9 +52,9 @@ const navegacao = {
 };
 const movimentos = [
   { id: 'subir', eixo: 'y', sentido: -1, nome: 'cima', oposto: 'descer' },
-  { id: 'moverDireita', eixo: 'x', sentido: 1, nome: 'direita', oposto: 'moverEsquerda' },
+  { id: 'moverDireita', eixo: 'x', sentido: 1, nome: 'a direita', oposto: 'moverEsquerda' },
   { id: 'descer', eixo: 'y', sentido: 1, nome: 'baixo', oposto: 'subir' },
-  { id: 'moverEsquerda', eixo: 'x', sentido: -1, nome: 'esquerda', oposto: 'moverDireita' }
+  { id: 'moverEsquerda', eixo: 'x', sentido: -1, nome: 'a esquerda', oposto: 'moverDireita' }
 ];
 const ativo = id => id !== 'acessorio' || estado.acessorioAtivo;
 const disponiveis = () => ordemOriginal.filter(ativo);
@@ -170,11 +170,17 @@ function atualizarEdicao() {
 function atualizarSelecao() {
   const descricao = Object.keys(grupos).map(descricaoDaParte).join(' · ');
   expressao.setAttribute('aria-label', `Emoji: ${descricao}`);
-  const camada = ordemAtiva().indexOf(estado.parteSelecionada) + 1;
-  selecao.textContent = estado.emEdicao
-    ? `Editando ${descricaoDaParte(estado.parteSelecionada)} · ${descricaoDoAjuste(grupos[estado.parteSelecionada].transformacao)} · camada ${camada} de ${ordemAtiva().length}.`
-    : descricao;
-  if (estado.emEdicao) atualizarEdicao();
+  if (!estado.emEdicao) {
+    selecao.textContent = descricao;
+    return;
+  }
+
+  const visiveis = ordemAtiva();
+  const id = estado.parteSelecionada;
+  const camada = visiveis.indexOf(id) + 1;
+  const ajuste = descricaoDoAjuste(grupos[id].transformacao);
+  selecao.textContent = `Editando ${descricaoDaParte(id)} · ${ajuste} · camada ${camada} de ${visiveis.length}.`;
+  atualizarEdicao();
 }
 
 function trocarParte(id, passo) {

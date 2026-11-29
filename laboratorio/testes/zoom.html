@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emojis! · Zoom da Etapa 6</title>
+<style>body{margin:0;font:16px system-ui}p{margin:4px}iframe{width:100%;height:86vh;border:0}</style>
+<p id="medida" role="status"></p>
+<iframe src="../editor.html?edicao=true&amp;acessorios=true" title="Editor para avaliação de zoom"></iframe>
+<script>
+function medir() {
+  document.getElementById('medida').textContent = 'Área CSS ' + innerWidth + ' × ' + innerHeight + ' · DPR ' + devicePixelRatio;
+}
+addEventListener('resize', medir);
+medir();
+</script>
+</html>
