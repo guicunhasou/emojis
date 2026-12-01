@@ -166,12 +166,18 @@ async function testar() {
     matriz.viewport.push({largura,altura,passo:Number(passo.toFixed(2))});
   }
 
+  el('aleatorio').classList.remove('sorteando');
+  const estiloReset = w.getComputedStyle(el('restaurar'));
+  const estiloSorteio = w.getComputedStyle(el('aleatorio'));
+  afirmar(['color','backgroundColor','borderTopColor'].every(prop => estiloReset[prop] === estiloSorteio[prop]),
+    'Reset e sorteio usam a mesma paleta');
+
   for (const traco of ['7.5','8.5','9.5','10.5']) {
     d.documentElement.dataset.traco=traco;
-    const setas = Number(traco), ferramentas = setas - 2;
+    const setas = Number(traco), ferramentas = setas - 2, acoes = ferramentas - 1;
     afirmar([...d.querySelectorAll('button svg')].every(x => parseFloat(w.getComputedStyle(x).strokeWidth) ===
-      (x.closest('.seta') ? setas : ferramentas)), 'Traços da navegação e das ferramentas em '+traco);
-    matriz.tracos.push({setas,ferramentas});
+      (x.closest('.seta') ? setas : x.closest('.acoes') ? acoes : ferramentas)), 'Traços da navegação e das ferramentas em '+traco);
+    matriz.tracos.push({setas,ferramentas,acoes});
   }
 
   const emitidos = [];
