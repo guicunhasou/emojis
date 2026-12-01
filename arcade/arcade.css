@@ -8,20 +8,23 @@
   --amarelo: #805508;
   --amarelo-borda: #93620C;
   --amarelo-fundo: #FFF1C4;
-  --traco: 8.5;
+  --traco-seta: 8.5;
+  --traco-ferramenta: 6.5;
   --contorno: 3.5px;
-  --borda-acao: 4px;
+  --borda-acao: 3px;
   --botao: clamp(44px, 5.2vw, 64px);
   --seta: clamp(44px, 5.7vw, 70px);
   --borda-seta: clamp(3.5px, .55vw, 8px);
   --quadro: clamp(max(280px, calc(4.62 * var(--seta) + 12px)), min(52vw, 69svh), 620px);
-  --folga: clamp(10px, 2vw, 28px);
+  --lateral: calc(3 * var(--botao) + 14px);
+  --folga: clamp(10px, 2vw, 24px);
+  --reserva-logo: calc(var(--quadro) * .145 + 8px);
   background: linear-gradient(252deg, #F6CDFE 32.63%, #E9A1F7 112.03%);
 }
 
-:root[data-traco="7.5"] { --traco:7.5; --contorno:3px; --borda-acao:3.5px; }
-:root[data-traco="9.5"] { --traco:9.5; --contorno:4px; --borda-acao:4.5px; }
-:root[data-traco="10.5"] { --traco:10.5; --contorno:4.5px; --borda-acao:5px; }
+:root[data-traco="7.5"] { --traco-seta:7.5; --traco-ferramenta:5.5; --contorno:3px; --borda-acao:2.5px; }
+:root[data-traco="9.5"] { --traco-seta:9.5; --traco-ferramenta:7.5; --contorno:4px; --borda-acao:3.5px; }
+:root[data-traco="10.5"] { --traco-seta:10.5; --traco-ferramenta:8.5; --contorno:4.5px; --borda-acao:4px; }
 
 * { box-sizing:border-box; }
 [hidden] { display:none !important; }
@@ -31,15 +34,16 @@ body { margin:0; min-height:100svh; display:grid; place-items:center; }
 .arcade {
   display:grid;
   width:min(100%, 1440px);
-  grid-template-columns:minmax(calc(3 * var(--botao)), 1fr) auto minmax(calc(3 * var(--botao)), 1fr);
-  grid-template-areas:"cruz palco acoes" ". centro .";
+  grid-template-columns:var(--lateral) auto var(--lateral);
+  grid-template-areas:"cruz palco ferramentas";
   align-items:center;
   justify-items:center;
+  justify-content:center;
   gap:clamp(12px, 2vw, 26px) var(--folga);
   padding:14px 10px 20px;
 }
 
-.palco { grid-area:palco; padding:calc(var(--quadro) * .145 + 8px) calc(var(--seta) / 2) 0; }
+.palco { grid-area:palco; padding:var(--reserva-logo) calc(var(--seta) / 2) 0; }
 .quadro {
   --borda:8px;
   position:relative;
@@ -119,7 +123,7 @@ button svg {
   aspect-ratio:1;
   fill:none;
   stroke:currentColor;
-  stroke-width:var(--traco);
+  stroke-width:var(--traco-ferramenta);
   stroke-linecap:round;
   stroke-linejoin:round;
   transform:rotate(var(--giro,0deg));
@@ -148,7 +152,7 @@ button svg {
   transform:translate(-50%,-50%);
   pointer-events:auto;
 }
-.seta svg { width:88%; }
+.seta svg { width:88%; stroke-width:var(--traco-seta); }
 .seta.anterior { left:0; }
 .seta.proximo { left:100%; }
 .linha-1 { --linha:17.5%; }
@@ -194,7 +198,18 @@ button svg {
 .cruz .esquerda { grid-area:esquerda; }
 .cruz .direita { grid-area:direita; }
 
-.centro { grid-area:centro; display:flex; gap:10px; align-items:center; }
+.ferramentas {
+  grid-area:ferramentas;
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+@media (min-width:901px) {
+  .cruz, .ferramentas { margin-block-start:var(--reserva-logo); }
+}
+
+.centro { grid-area:centro; display:flex; flex-direction:column; gap:6px; align-items:center; }
 .acoes { grid-area:acoes; display:grid; grid-template-columns:repeat(2,var(--botao)); gap:6px; }
 .redondo {
   width:var(--botao);
@@ -212,10 +227,10 @@ button svg {
 @media (hover:hover) {
   .seta:hover { border-color:var(--rosa-tinta); }
   .redondo:not(:disabled):hover { border-color:currentColor; }
-  .cruz button:not(:disabled):hover { background:#BCDDF5; }
+  .cruz button:not(:disabled):hover { color:#183E63; }
 }
 .seta:active { background:#F8ACD0; }
-.cruz button:active:not(:disabled) { background:#A2CDEA; }
+.cruz button:active:not(:disabled) svg { opacity:.65; }
 .redondo:active:not(:disabled) { color:white; background:var(--azul); }
 .sorteio:active { background:var(--amarelo) !important; }
 
@@ -229,7 +244,8 @@ button svg {
     gap:16px 8px;
   }
   .quadro { --borda:5px; }
-  .centro { flex-direction:column; gap:8px; }
+  .ferramentas { display:contents; }
+  .centro { gap:8px; }
   .acoes { gap:5px; }
   .linha-1 { --linha:12.5%; }
   .linha-2 { --linha:37.5%; }

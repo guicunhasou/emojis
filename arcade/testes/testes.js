@@ -126,7 +126,7 @@ async function testar() {
   click('restaurar');
   afirmar(pos('base')===antes && ordem()===camadas, 'Reset sem seleção é inerte');
 
-  for (const [largura,altura] of [[1440,900],[1280,720],[1024,540],[901,425],[844,390],[390,844],[320,568],[320,180],[256,220]]) {
+  for (const [largura,altura] of [[3440,1440],[2560,1080],[1440,900],[1280,720],[1024,540],[901,425],[844,390],[390,844],[320,568],[320,180],[256,220]]) {
     frame.style.width = largura+'px'; frame.style.height=altura+'px';
     await new Promise(resolve=>requestAnimationFrame(resolve));
     const quadro = d.querySelector('.quadro').getBoundingClientRect();
@@ -149,19 +149,29 @@ async function testar() {
         'Alvos sem sobreposição em '+largura);
     }
     afirmar(d.documentElement.scrollWidth<=w.innerWidth+.25,'Sem transbordamento horizontal em '+largura);
-    const cruz=d.querySelector('.cruz').getBoundingClientRect(), acoes=d.querySelector('.acoes').getBoundingClientRect();
+    const cruz=d.querySelector('.cruz').getBoundingClientRect();
+    const acoes=d.querySelector('.acoes').getBoundingClientRect();
+    const centro=d.querySelector('.centro').getBoundingClientRect();
     if (w.matchMedia('(max-width:900px)').matches) {
-      afirmar(cruz.top>=quadro.bottom && acoes.top>=quadro.bottom && acoes.left>cruz.right,'Grupos mobile abaixo e lado a lado');
+      afirmar(cruz.top>=quadro.bottom && acoes.top>=quadro.bottom && acoes.left>cruz.right,
+        'Grupos mobile abaixo e lado a lado');
+      if (largura > 310) afirmar(cruz.right < centro.left && centro.right < acoes.left, 'Sorteio e reset entre os grupos no mobile');
     } else {
-      afirmar(cruz.right<quadro.left && acoes.left>quadro.right,'Grupos desktop nas laterais em '+largura);
+      afirmar(cruz.right<quadro.left && centro.left>quadro.right && centro.right<acoes.left &&
+        Math.abs(centro.top-acoes.top)<.15 && Math.abs(centro.bottom-acoes.bottom)<.15,
+        'Seis botões juntos à direita em '+largura);
+      afirmar(centro.left-quadro.right<95 && Math.abs(cy(cruz)-cy(quadro))<.15,
+        'Controles próximos e alinhados ao quadro em '+largura);
     }
     matriz.viewport.push({largura,altura,passo:Number(passo.toFixed(2))});
   }
 
   for (const traco of ['7.5','8.5','9.5','10.5']) {
     d.documentElement.dataset.traco=traco;
-    afirmar([...d.querySelectorAll('button svg')].every(x=>parseFloat(w.getComputedStyle(x).strokeWidth)===+traco),'Traço uniforme '+traco);
-    matriz.tracos.push(traco);
+    const setas = Number(traco), ferramentas = setas - 2;
+    afirmar([...d.querySelectorAll('button svg')].every(x => parseFloat(w.getComputedStyle(x).strokeWidth) ===
+      (x.closest('.seta') ? setas : ferramentas)), 'Traços da navegação e das ferramentas em '+traco);
+    matriz.tracos.push({setas,ferramentas});
   }
 
   const emitidos = [];
