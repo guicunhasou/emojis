@@ -1,3 +1,5 @@
+import { conectarExportacao } from './exportacao.js';
+
 const { lado, analisar, centro, contem } = geometriaEdicao;
 const ajuste = { passo: 0.5, limite: 5 };
 const novaTransformacao = () => ({ x: 0, y: 0, espelhoX: false, espelhoY: false });
@@ -346,3 +348,8 @@ document.addEventListener('comando-arcade', ({ detail: comando }) => {
     if (Object.hasOwn(controles, comando)) document.getElementById(controles[comando]).click();
   }
 });
+
+conectarExportacao(() => ordemAtiva().map(id => {
+  const grupo = grupos[id];
+  return { fonte: grupo.imagem.src, ...grupo.transformacao };
+}), geometriaEdicao);

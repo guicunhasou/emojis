@@ -41,7 +41,7 @@ body { margin:0; min-height:100svh; display:grid; place-items:center; }
   justify-items:center;
   justify-content:center;
   gap:clamp(12px, 2vw, 26px) var(--folga);
-  padding:14px 10px 20px;
+  padding:14px 10px max(20px, calc(var(--seta) / 2 + 8px));
 }
 
 .palco { grid-area:palco; padding:var(--reserva-logo) calc(var(--seta) / 2) 0; }
@@ -161,6 +161,45 @@ button svg {
 .linha-3 { --linha:60.833333%; }
 .linha-4 { --linha:82.5%; }
 
+.exportacao {
+  position:absolute;
+  inset-block-end:calc(var(--borda) / -2);
+  left:50%;
+  transform:translate(-50%,50%);
+  z-index:4;
+  display:flex;
+  gap:clamp(8px, 1.4vw, 16px);
+}
+
+.exportacao button {
+  width:var(--seta);
+  height:var(--seta);
+  border:clamp(3px, .45vw, 6px) solid #659D78;
+  border-radius:50%;
+  color:#326B46;
+  background:#DDF3E2;
+}
+
+.exportacao button svg { stroke-width:6.5; }
+.exportacao button[aria-busy="true"] { cursor:progress; }
+
+@media (hover:hover) {
+  .exportacao button:hover { border-color:currentColor; }
+}
+
+.exportacao button:active,
+.exportacao button[data-resultado="sucesso"] {
+  color:#FFF;
+  background:#326B46;
+  border-color:#326B46;
+}
+
+.exportacao button[data-resultado="falha"] {
+  color:#8A303B;
+  background:#FCE4E6;
+  border-color:#8A303B;
+}
+
 .cruz {
   grid-area:cruz;
   width:calc(3 * var(--botao));
@@ -245,6 +284,7 @@ button svg {
     justify-content:center;
     gap:16px 8px;
   }
+  .palco { padding-block-end:calc(var(--seta) / 2); }
   .quadro { --borda:5px; }
   .ferramentas { display:contents; }
   .centro { gap:8px; }
