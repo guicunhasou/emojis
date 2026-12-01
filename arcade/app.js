@@ -232,7 +232,7 @@ botoes.sorteio.addEventListener('click', () => {
 const setasTeclado = {
   ArrowUp: 'subir', ArrowDown: 'descer', ArrowLeft: 'moverEsquerda', ArrowRight: 'moverDireita'
 };
-document.querySelector('.arcade').addEventListener('keydown', event => {
+document.addEventListener('keydown', event => {
   if (!estado.parteSelecionada || event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.key === 'Escape') {
     const foco = document.activeElement;
