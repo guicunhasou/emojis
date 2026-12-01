@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emojis! · Arcade</title>
-  <link rel="stylesheet" href="arcade.css?v=7.1">
+  <link rel="stylesheet" href="arcade.css?v=7.3">
   <link rel="icon" href="../images/icone.svg">
 </head>
 <body>
@@ -54,15 +54,17 @@
       <button type="button" id="descer" class="baixo giro-180" aria-label="Descer componente" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></button>
       <button type="button" id="moverDireita" class="direita giro-90" aria-label="Mover para a direita" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></button>
     </div>
-    <div class="centro" data-controles role="group" aria-label="Sorteio e restauração">
-      <button type="button" id="aleatorio" class="redondo sorteio" aria-label="Sortear combinação"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-sorteio"/></svg></button>
-      <button type="button" id="restaurar" class="redondo" aria-label="Restaurar elemento selecionado" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-restaurar"/></svg></button>
-    </div>
-    <div class="acoes" data-controles role="group" aria-label="Espelhamento e camadas">
-      <button type="button" id="espelharHorizontal" class="redondo" aria-label="Espelhar horizontalmente" disabled aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></button>
-      <button type="button" id="avancarCamada" class="redondo" aria-label="Avançar uma camada" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></button>
-      <button type="button" id="espelharVertical" class="redondo giro-90" aria-label="Espelhar verticalmente" disabled aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></button>
-      <button type="button" id="recuarCamada" class="redondo giro-180" aria-label="Recuar uma camada" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></button>
+    <div class="ferramentas" data-controles>
+      <div class="centro" data-controles role="group" aria-label="Sorteio e restauração">
+        <button type="button" id="aleatorio" class="redondo sorteio" aria-label="Sortear combinação"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-sorteio"/></svg></button>
+        <button type="button" id="restaurar" class="redondo" aria-label="Restaurar elemento selecionado" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-restaurar"/></svg></button>
+      </div>
+      <div class="acoes" data-controles role="group" aria-label="Espelhamento e camadas">
+        <button type="button" id="espelharHorizontal" class="redondo" aria-label="Espelhar horizontalmente" disabled aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></button>
+        <button type="button" id="avancarCamada" class="redondo" aria-label="Avançar uma camada" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></button>
+        <button type="button" id="espelharVertical" class="redondo giro-90" aria-label="Espelhar verticalmente" disabled aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></button>
+        <button type="button" id="recuarCamada" class="redondo giro-180" aria-label="Recuar uma camada" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></button>
+      </div>
     </div>
   </main>
   <p id="instrucoes" class="leitura">Clique ou toque na peça. Repita no mesmo local para alternar entre camadas. Com foco no quadro, use Enter ou Espaço para percorrer componentes. Escape limpa a seleção. Com uma peça selecionada, as setas do teclado movem a peça.</p>
