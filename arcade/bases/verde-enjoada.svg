@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#arcade-verde-enjoada-stroke0_73_1035" fill="url(#arcade-verde-enjoada-paint0_radial_73_1035)" />
+<use xlink:href="#arcade-verde-enjoada-stroke0_73_1035" fill="url(#arcade-verde-enjoada-paint1_radial_73_1035)" />
+<use xlink:href="#arcade-verde-enjoada-stroke0_73_1035" fill="url(#arcade-verde-enjoada-paint2_radial_73_1035)" fill-opacity="0.6" />
+<use xlink:href="#arcade-verde-enjoada-stroke0_73_1035" fill="url(#arcade-verde-enjoada-paint3_radial_73_1035)" />
+<defs><radialGradient id="arcade-verde-enjoada-paint0_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19 7) rotate(100.923) scale(29.0258)">
+<stop stop-color="#72FFA9" />
+<stop offset="0.493469" stop-color="#00D26A" />
+<stop offset="1" stop-color="#8D65C5" />
+</radialGradient>
+<radialGradient id="arcade-verde-enjoada-paint1_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16 12.5) rotate(90) scale(19.5)">
+<stop offset="0.81119" stop-color="#A7A1F6" stop-opacity="0" />
+<stop offset="0.972655" stop-color="#A092FF" />
+</radialGradient>
+<radialGradient id="arcade-verde-enjoada-paint2_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(18 14) rotate(135) scale(41.0122)">
+<stop offset="0.314853" stop-opacity="0" />
+<stop offset="1" />
+</radialGradient>
+<radialGradient id="arcade-verde-enjoada-paint3_radial_73_1035" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.1186 11.2449) rotate(80.0297) scale(16.6293)">
+<stop stop-color="#71FFA9" />
+<stop offset="1" stop-color="#6EFFA6" stop-opacity="0" />
+</radialGradient>
+<path id="arcade-verde-enjoada-stroke0_73_1035" d="M15.9989 29.9978C25.3333 29.9978 29.9978 23.7303 29.9978 15.9989C29.9978 8.26751 25.3333 2 15.9989 2C6.66443 2 2 8.26751 2 15.9989C2 23.7303 6.66443 29.9978 15.9989 29.9978Z" />
+</defs><metadata>Nauseated face.svg · SHA-256 4d1030edea98219f746e2070d4c666da3d29496001c38171719fcddd9736ef40 · passes omitidos [4, 5, 6, 7]</metadata></svg>
