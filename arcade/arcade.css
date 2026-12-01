@@ -10,6 +10,7 @@
   --amarelo-fundo: #FFF1C4;
   --traco-seta: 8.5;
   --traco-ferramenta: 6.5;
+  --traco-acoes: 5.5;
   --contorno: 3.5px;
   --borda-acao: 3px;
   --botao: clamp(44px, 5.2vw, 64px);
@@ -22,9 +23,9 @@
   background: linear-gradient(252deg, #F6CDFE 32.63%, #E9A1F7 112.03%);
 }
 
-:root[data-traco="7.5"] { --traco-seta:7.5; --traco-ferramenta:5.5; --contorno:3px; --borda-acao:2.5px; }
-:root[data-traco="9.5"] { --traco-seta:9.5; --traco-ferramenta:7.5; --contorno:4px; --borda-acao:3.5px; }
-:root[data-traco="10.5"] { --traco-seta:10.5; --traco-ferramenta:8.5; --contorno:4.5px; --borda-acao:4px; }
+:root[data-traco="7.5"] { --traco-seta:7.5; --traco-ferramenta:5.5; --traco-acoes:4.5; --contorno:3px; --borda-acao:2.5px; }
+:root[data-traco="9.5"] { --traco-seta:9.5; --traco-ferramenta:7.5; --traco-acoes:6.5; --contorno:4px; --borda-acao:3.5px; }
+:root[data-traco="10.5"] { --traco-seta:10.5; --traco-ferramenta:8.5; --traco-acoes:7.5; --contorno:4.5px; --borda-acao:4px; }
 
 * { box-sizing:border-box; }
 [hidden] { display:none !important; }
@@ -211,6 +212,7 @@ button svg {
 
 .centro { grid-area:centro; display:flex; flex-direction:column; gap:6px; align-items:center; }
 .acoes { grid-area:acoes; display:grid; grid-template-columns:repeat(2,var(--botao)); gap:6px; }
+.acoes svg { stroke-width:var(--traco-acoes); }
 .redondo {
   width:var(--botao);
   height:var(--botao);
@@ -221,8 +223,7 @@ button svg {
 }
 .redondo:disabled { opacity:.48; }
 .redondo[aria-pressed="true"] { color:white; background:var(--azul); border-color:var(--azul); }
-.sorteio { color:var(--amarelo); background:var(--amarelo-fundo); border-color:var(--amarelo-borda); }
-.sorteio.sorteando { color:white; background:var(--amarelo); }
+.amarelo { color:var(--amarelo); background:var(--amarelo-fundo); border-color:var(--amarelo-borda); }
 
 @media (hover:hover) {
   .seta:hover { border-color:var(--rosa-tinta); }
@@ -232,7 +233,8 @@ button svg {
 .seta:active { background:#F8ACD0; }
 .cruz button:active:not(:disabled) svg { opacity:.65; }
 .redondo:active:not(:disabled) { color:white; background:var(--azul); }
-.sorteio:active { background:var(--amarelo) !important; }
+.redondo.amarelo:active:not(:disabled),
+.amarelo.sorteando { color:white; background:var(--amarelo); }
 
 @media (max-width:900px) {
   :root { --botao:clamp(44px, 9.7vw, 58px); --seta:clamp(44px, 9.7vw, 60px); --quadro:clamp(calc(4 * var(--seta) + 10px), min(78vw, 59svh, calc(100vw - var(--seta) - 22px)), 570px); }
