@@ -135,6 +135,12 @@ async function testar() {
     const cx = rect=>rect.left+rect.width/2;
     const cy = rect=>rect.top+rect.height/2;
     const margem = [quadro.left+borda/2,quadro.right-borda/2];
+    const baixar = el('baixarEmoji').getBoundingClientRect();
+    const copiar = el('copiarEmoji').getBoundingClientRect();
+    afirmar(Math.abs(cy(baixar) - (quadro.bottom-borda/2)) < .15 &&
+      Math.abs(cy(baixar) - cy(copiar)) < .15 &&
+      Math.abs((cx(baixar) + cx(copiar))/2 - cx(quadro)) < .15 && cx(baixar) < cx(copiar),
+      'Exportação centrada na borda inferior em '+largura);
     const passo = cy(nav[2])-cy(nav[0]);
     for (let i=0;i<8;i+=2) {
       afirmar(Math.abs(cx(nav[i])-margem[0])<.15 && Math.abs(cx(nav[i+1])-margem[1])<.15 &&
@@ -155,7 +161,11 @@ async function testar() {
     if (w.matchMedia('(max-width:900px)').matches) {
       afirmar(cruz.top>=quadro.bottom && acoes.top>=quadro.bottom && acoes.left>cruz.right,
         'Grupos mobile abaixo e lado a lado');
-      if (largura > 310) afirmar(cruz.right < centro.left && centro.right < acoes.left, 'Sorteio e reset entre os grupos no mobile');
+      if (!w.matchMedia('(max-width:310px)').matches) afirmar(
+        cruz.right < centro.left && centro.right < acoes.left,
+        'Sorteio e reset entre os grupos no mobile em ' + largura + ' × ' + altura +
+          ': ' + [w.innerWidth, d.documentElement.clientWidth, cruz.right, centro.left, centro.right, acoes.left].join(', ')
+      );
     } else {
       afirmar(cruz.right<quadro.left && centro.left>quadro.right && centro.right<acoes.left &&
         Math.abs(centro.top-acoes.top)<.15 && Math.abs(centro.bottom-acoes.bottom)<.15,
@@ -176,7 +186,7 @@ async function testar() {
     d.documentElement.dataset.traco=traco;
     const setas = Number(traco), ferramentas = setas - 2, acoes = ferramentas - 1;
     afirmar([...d.querySelectorAll('button svg')].every(x => parseFloat(w.getComputedStyle(x).strokeWidth) ===
-      (x.closest('.seta') ? setas : x.closest('.acoes') ? acoes : ferramentas)), 'Traços da navegação e das ferramentas em '+traco);
+      (x.closest('.exportacao') ? 6.5 : x.closest('.seta') ? setas : x.closest('.acoes') ? acoes : ferramentas)), 'Traços da navegação e das ferramentas em '+traco);
     matriz.tracos.push({setas,ferramentas,acoes});
   }
 
@@ -245,7 +255,14 @@ async function medir() {
 async function executar(acao) {
   status.textContent='Executando…';
   saida.textContent='';
-  try { saida.textContent=JSON.stringify(await acao(),null,2); status.textContent='Concluído.'; }
+  try {
+    const resultado = await acao();
+    saida.textContent = JSON.stringify(resultado, null, 2);
+    const resumo = resultado.viewport
+      ? ` ${resultado.viewport.length} tamanhos, ${Object.values(resultado.catalogo).reduce((a,b)=>a+b,0)} opções e ${resultado.comandos.length} comandos de gamepad simulados.`
+      : '';
+    status.textContent = 'Concluído.' + resumo;
+  }
   catch(e){ saida.textContent=e.message; status.textContent='Falha. '+e.message; }
 }
 document.getElementById('testar').addEventListener('click',()=>executar(testar));

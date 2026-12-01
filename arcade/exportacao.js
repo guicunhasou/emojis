@@ -141,8 +141,8 @@ export function conectarExportacao(capturarComposicao, geometria) {
       botao.setAttribute('aria-busy', 'true');
       aviso.textContent = '';
       const data = new Date();
-      const camadas = capturarComposicao();
       try {
+        const camadas = capturarComposicao();
         await executar(() => renderizarPNG(camadas, geometria), grupo, data);
         botao.dataset.resultado = 'sucesso';
         icone.setAttribute('href', '#ico-exportacao-sucesso');
