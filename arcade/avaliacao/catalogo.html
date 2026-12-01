@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emojis! Arcade · Catálogo</title>
+<link rel="stylesheet" href="../../laboratorio/laboratorio.css">
+<style>
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:12px 0 24px}
+article{padding:14px;border:1px solid #e3cade;background:white;border-radius:14px}
+figure{margin:0;min-width:0;text-align:center}
+.pares{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+img{display:block;width:100%;height:auto;aspect-ratio:1;background:#faf2f9;border-radius:10px}
+figcaption,small{font-size:.82rem}
+article h3{font-size:1.075rem}
+article p{margin-top:8px}
+</style>
+<main>
+  <header><h1>Catálogo Arcade</h1><a href="../">Abrir Arcade</a></header>
+  <p>12 bases, 38 olhos, 35 bocas, 35 acessórios e a opção sem acessório.</p>
+  <h2>Bases</h2>
+  <div id="bases" class="grade"></div>
+  <h2>Acessórios reavaliados</h2>
+  <div id="acessorios" class="grade"></div>
+</main>
+<script src="catalogo-visual.js"></script>
+</html>

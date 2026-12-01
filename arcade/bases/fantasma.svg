@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#arcade-fantasma-stroke0_73_1154" fill="url(#arcade-fantasma-paint0_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke0_73_1154" fill="url(#arcade-fantasma-paint1_linear_73_1154)" fill-opacity="0.75" style="mix-blend-mode:multiply" />
+<use xlink:href="#arcade-fantasma-stroke0_73_1154" fill="url(#arcade-fantasma-paint2_linear_73_1154)" fill-opacity="0.75" style="mix-blend-mode:multiply" />
+<use xlink:href="#arcade-fantasma-stroke0_73_1154" fill="url(#arcade-fantasma-paint3_radial_73_1154)" fill-opacity="0.75" style="mix-blend-mode:multiply" />
+<use xlink:href="#arcade-fantasma-stroke0_73_1154" fill="url(#arcade-fantasma-paint4_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke1_73_1154" fill="url(#arcade-fantasma-paint5_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke1_73_1154" fill="url(#arcade-fantasma-paint6_linear_73_1154)" fill-opacity="0.75" style="mix-blend-mode:multiply" />
+<use xlink:href="#arcade-fantasma-stroke1_73_1154" fill="url(#arcade-fantasma-paint7_linear_73_1154)" fill-opacity="0.75" style="mix-blend-mode:multiply" />
+<use xlink:href="#arcade-fantasma-stroke1_73_1154" fill="url(#arcade-fantasma-paint8_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint9_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint13_linear_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint14_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint15_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint16_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint17_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint18_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint19_radial_73_1154)" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint20_radial_73_1154)" fill-opacity="0.5" />
+<use xlink:href="#arcade-fantasma-stroke2_73_1154" fill="url(#arcade-fantasma-paint21_radial_73_1154)" fill-opacity="0.5" />
+<defs><radialGradient id="arcade-fantasma-paint0_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.68994 12.6148) rotate(103.951) scale(7.34157 8.88039)">
+<stop offset="0.212753" stop-color="#F2F0F4" />
+<stop offset="0.886631" stop-color="#D1BBE0" />
+</radialGradient>
+<linearGradient id="arcade-fantasma-paint1_linear_73_1154" x1="0.71032" y1="13.444" x2="5.04411" y2="14.9066" gradientUnits="userSpaceOnUse">
+<stop offset="0.391986" stop-color="#D4CDCC" stop-opacity="0" />
+<stop offset="0.984375" stop-color="#D4CDCC" />
+</linearGradient>
+<linearGradient id="arcade-fantasma-paint2_linear_73_1154" x1="4.25244" y1="16.4249" x2="4.25244" y2="12.4117" gradientUnits="userSpaceOnUse">
+<stop offset="0.385141" stop-color="#D4CDCC" stop-opacity="0" />
+<stop offset="0.703125" stop-color="#D4CDCC" stop-opacity="0.391916" />
+<stop offset="0.917421" stop-color="#D4CDCC" />
+</linearGradient>
+<radialGradient id="arcade-fantasma-paint3_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(2.62399 15.2472) rotate(48.9085) scale(4.19939 1.65851)">
+<stop offset="0.125" stop-color="#CCB1C9" />
+<stop offset="0.473958" stop-color="#CDB5CA" stop-opacity="0.440476" />
+<stop offset="0.697917" stop-color="#CEB7CB" stop-opacity="0.200613" />
+<stop offset="1" stop-color="#CEB9CB" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint4_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1.51995 12.3031) rotate(39.6476) scale(3.42701 1.4832)">
+<stop stop-color="#FFD099" />
+<stop offset="1" stop-color="#E5C9C5" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint5_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(31.0962 16.271) rotate(57.7788) scale(4.39571 11.2313)">
+<stop stop-color="#D1BBE0" />
+<stop offset="0.885417" stop-color="#F2F0F4" />
+</radialGradient>
+<linearGradient id="arcade-fantasma-paint6_linear_73_1154" x1="28.2212" y1="13.9273" x2="28.2618" y2="11.6141" gradientUnits="userSpaceOnUse">
+<stop offset="0.272567" stop-color="#D4CDCC" stop-opacity="0" />
+<stop offset="0.643601" stop-color="#D4CDCC" />
+</linearGradient>
+<linearGradient id="arcade-fantasma-paint7_linear_73_1154" x1="28.0962" y1="14.396" x2="29.9101" y2="16.2606" gradientUnits="userSpaceOnUse">
+<stop offset="0.245336" stop-color="#D4CDCC" stop-opacity="0" />
+<stop offset="0.643601" stop-color="#D4CDCC" />
+</linearGradient>
+<radialGradient id="arcade-fantasma-paint8_radial_73_1154" cx="0" cy="0" r="1" gradientTransform="matrix(-0.483238 0.278791 -0.412715 -0.492735 29.4885 13.6772)" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" />
+<stop offset="0.359375" stop-color="white" stop-opacity="0.484375" />
+<stop offset="0.625" stop-color="white" stop-opacity="0.185086" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint9_radial_73_1154" cx="0" cy="0" r="1" gradientTransform="matrix(-17.5 22.3728 -18.6612 -19.5566 23.1798 7.61478)" gradientUnits="userSpaceOnUse">
+<stop offset="0.212753" stop-color="#F2F0F4" />
+<stop offset="0.886631" stop-color="#D1BBE0" />
+</radialGradient>
+<linearGradient id="arcade-fantasma-paint13_linear_73_1154" x1="16" y1="17" x2="-0.699403" y2="12.5576" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E5C9C5" stop-opacity="0" />
+<stop offset="0.701116" stop-color="#C0BFC2" />
+</linearGradient>
+<radialGradient id="arcade-fantasma-paint14_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(13.7647 29.4939) rotate(96.2034) scale(6.87997 7.29932)">
+<stop offset="0.0572917" stop-color="#CB9DEB" />
+<stop offset="0.291667" stop-color="#CB9DEB" stop-opacity="0.211409" />
+<stop offset="0.75" stop-color="#CB9DEB" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint15_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.46 28.4531) rotate(97.8739) scale(7.05489 12.2328)">
+<stop offset="0.0572917" stop-color="#CB9DEB" />
+<stop offset="0.291667" stop-color="#CB9DEB" stop-opacity="0.211409" />
+<stop offset="0.75" stop-color="#CB9DEB" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint16_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20.8274 28.1557) rotate(92.3137) scale(7.3661 10.6999)">
+<stop offset="0.0572917" stop-color="#CB9DEB" />
+<stop offset="0.364583" stop-color="#CB9DEB" stop-opacity="0.211409" />
+<stop offset="0.755208" stop-color="#CB9DEB" stop-opacity="0.0895157" />
+<stop offset="1" stop-color="#CB9DEB" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint17_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.0242 29.2709) rotate(109.506) scale(6.47855 7.24974)">
+<stop stop-color="#CB99EE" />
+<stop offset="0.380208" stop-color="#CB9DEB" stop-opacity="0.211409" />
+<stop offset="0.65625" stop-color="#CB9DEB" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint18_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(25.8355 24.7788) rotate(-113.231) scale(8.49028 5.32523)">
+<stop stop-color="white" stop-opacity="0.77" />
+<stop offset="0.364583" stop-color="white" stop-opacity="0.489583" />
+<stop offset="0.651042" stop-color="white" stop-opacity="0.188647" />
+<stop offset="0.828125" stop-color="white" stop-opacity="0.0984244" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint19_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.1059 20.9515) rotate(-106.916) scale(7.46234 3.6064)">
+<stop offset="0.140625" stop-color="white" stop-opacity="0.53" />
+<stop offset="0.651042" stop-color="white" stop-opacity="0.188647" />
+<stop offset="0.828125" stop-color="white" stop-opacity="0.0984244" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint20_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.4076 26.2228) rotate(-95.7743) scale(6.65039 4.08668)">
+<stop stop-color="white" stop-opacity="0.62" />
+<stop offset="0.526042" stop-color="white" stop-opacity="0.260677" />
+<stop offset="0.661458" stop-color="white" stop-opacity="0.134939" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="arcade-fantasma-paint21_radial_73_1154" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.37108 27.0406) rotate(-50.7106) scale(3.1699 2.35616)">
+<stop stop-color="white" stop-opacity="0.3" />
+<stop offset="0.604167" stop-color="white" stop-opacity="0.17" />
+<stop offset="1" stop-color="white" stop-opacity="0" />
+</radialGradient>
+<path id="arcade-fantasma-stroke0_73_1154" d="M5.91991 17.9875L2.14991 14.2175C1.69991 13.7675 2.01991 12.9875 2.65991 12.9875H5.91991V17.9875V17.9875Z" />
+<path id="arcade-fantasma-stroke1_73_1154" d="M25.9299 17.9875L29.6999 14.2175C30.1499 13.7675 29.8299 12.9875 29.1899 12.9875H25.9299V17.9875V17.9875Z" />
+<path id="arcade-fantasma-stroke2_73_1154" d="M25.9767 10.4651C25.2683 5.60649 20.9871 1.98755 15.9358 1.98755C10.8845 1.98755 6.61354 5.60649 5.89486 10.4651L3.95444 27.5201C3.7799 28.6598 4.54991 29.8094 5.73059 29.9594C6.75727 30.0894 7.30481 30.0523 8.61557 28.9997C9.96052 27.6901 12.1473 27.6901 13.4923 28.9997C14.8372 30.3093 17.0241 30.3093 18.369 28.9997C19.714 27.6901 21.9008 27.6901 23.2458 28.9997C23.9644 29.6995 24.909 30.0194 25.8433 29.9794C27.1369 29.9194 28.0917 28.7497 27.9069 27.5001L25.9767 10.4651Z" />
+</defs><metadata>Ghost.svg · SHA-256 a3d4cb1652edb151d9824700dccf213a7328137b5d9107935313ce0914563c20 · passes omitidos [10, 11, 12, 22, 23, 24]</metadata></svg>
