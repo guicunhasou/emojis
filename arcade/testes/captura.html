@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emojis! Arcade · Captura</title>
+<style>body{margin:0}iframe{display:block;border:0}</style>
+<iframe id="tela" title="Arcade em área de teste"></iframe>
+<script>
+const q = new URLSearchParams(location.search);
+const tela = document.getElementById('tela');
+tela.width = q.get('w') || 1280;
+tela.height = q.get('h') || 800;
+tela.src = '../?traco=' + encodeURIComponent(q.get('traco') || '8.5');
+</script>
+</html>
