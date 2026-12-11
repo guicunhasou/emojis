@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><g clip-path="url(#base-e009-clip0_73_1379)"><g filter="url(#base-e009-filter0_i_73_1379)"><path d="M29.9978 15.9989C29.9978 19.8639 28.8321 23.363 26.5 25.8962V28.5L26 30H24.5L23.2741 28.3655C21.2888 29.4074 18.8638 29.9978 15.9989 29.9978C14.915 29.9978 13.8941 29.9133 12.9362 29.7518L12 31L10.5 31.5L10 31L9 30V28.5061C8.61906 28.3181 8.25368 28.1138 7.90385 27.8942L7.5 28.5L6 29L5 27.5V25.3192C2.99982 22.844 2 19.5783 2 15.9989C2 8.26751 6.66443 2 15.9989 2C25.3333 2 29.9978 8.26751 29.9978 15.9989Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#base-e009-paint0_radial_73_1379)" />
+</g><use xlink:href="#base-e009-stroke0_73_1379" fill="url(#base-e009-paint5_linear_73_1379)" />
+</g><defs><filter id="base-e009-filter0_i_73_1379" x="2" y="2" width="28.9978" height="31.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dx="1" dy="2" />
+<feGaussianBlur stdDeviation="1.25" />
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.16 0" />
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_73_1379" />
+</filter>
+<radialGradient id="base-e009-paint0_radial_73_1379" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26.5 10.5) rotate(136.548) scale(26.1725 40.9348)">
+<stop stop-color="#BCDFFF" />
+<stop offset="0.457009" stop-color="#BDB5FF" />
+<stop offset="1" stop-color="#AE89FF" />
+</radialGradient>
+<linearGradient id="base-e009-paint5_linear_73_1379" x1="15.9989" y1="2" x2="15.9989" y2="11" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5DA0FF" />
+<stop offset="1" stop-color="#5DA0FF" stop-opacity="0" />
+</linearGradient>
+<clipPath id="base-e009-clip0_73_1379">
+<rect width="32" height="32" fill="white" />
+</clipPath>
+<path id="base-e009-stroke0_73_1379" d="M15.9989 29.9978C25.3333 29.9978 29.9978 23.7303 29.9978 15.9989C29.9978 8.26751 25.3333 2 15.9989 2C6.66443 2 2 8.26751 2 15.9989C2 23.7303 6.66443 29.9978 15.9989 29.9978Z" />
+</defs><metadata>Cold face.svg · E009 · SHA-256 f33476464bc48b1c939f3ab6dd99f552803a617a9c9ad82a6e2f6a9565a6f1b1</metadata></svg>

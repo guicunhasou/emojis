@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emojis! Arcade · Controles físicos</title>
+<link rel="stylesheet" href="../../laboratorio/laboratorio.css">
+<style>
+table{border-collapse:collapse;width:100%;max-width:780px;margin:14px 0 24px}
+th,td{border-bottom:1px solid #e3cade;padding:7px;text-align:left}
+main p{margin-block:8px}
+</style>
+<main>
+  <header><h1>Controles físicos</h1><a href="../">Abrir Arcade</a></header>
+  <p>Conecte o controle, mantenha esta aba em foco e pressione e solte um botão para que o navegador possa identificá-lo.</p>
+  <p id="conexao" role="status">Aguardando controle.</p>
+  <p id="comando" aria-live="polite">Último comando: nenhum.</p>
+  <table>
+    <thead><tr><th>Xbox</th><th>PlayStation</th><th>Função</th></tr></thead>
+    <tbody>
+    <tr><td>Direcional ou analógico esquerdo</td><td>Direcional ou analógico esquerdo</td><td>Mover</td></tr>
+    <tr><td>LB / RB</td><td>L1 / R1</td><td>Selecionar categoria anterior / seguinte</td></tr>
+    <tr><td>LT / RT</td><td>L2 / R2</td><td>Trocar componente anterior / seguinte</td></tr>
+    <tr><td>X</td><td>Quadrado</td><td>Espelhar horizontalmente</td></tr>
+    <tr><td>B</td><td>Círculo</td><td>Espelhar verticalmente</td></tr>
+    <tr><td>Y</td><td>Triângulo</td><td>Avançar camada</td></tr>
+    <tr><td>A</td><td>Cruz</td><td>Recuar camada</td></tr>
+    <tr><td>View</td><td>Share / Create</td><td>Sortear</td></tr>
+    <tr><td>Menu</td><td>Options</td><td>Restaurar a peça selecionada</td></tr>
+    </tbody>
+  </table>
+  <p>O modo experimental depende do mapeamento padrão informado pelo navegador. O direcional mantido repete o movimento após 310 ms. Os demais comandos rodam uma vez por pressão. O comportamento de botões especiais depende do sistema, do navegador e do controle.</p>
+  <p><a href="https://w3c.github.io/gamepad/#remapping">Mapeamento padrão da Gamepad API no W3C</a></p>
+</main>
+<script type="module">
+import { iniciarGamepad } from '../gamepad.js';
+const estados = {
+  indisponivel: 'Gamepad API indisponível neste contexto.',
+  conectado: 'Controle com mapeamento padrão detectado.',
+  aguardando: 'Aguardando controle.',
+  'sem-mapeamento': 'Controle detectado. O navegador não informou mapeamento padrão.'
+};
+const nomes = {
+  subir:'Subir',descer:'Descer',esquerda:'Esquerda',direita:'Direita',
+  'categoria-anterior':'Categoria anterior','categoria-seguinte':'Categoria seguinte',
+  'parte-anterior':'Componente anterior','parte-seguinte':'Componente seguinte',
+  'espelho-h':'Espelho horizontal','espelho-v':'Espelho vertical',
+  avancar:'Avançar camada',recuar:'Recuar camada',sorteio:'Sortear',reset:'Reset'
+};
+iniciarGamepad(
+  nome => { document.getElementById('comando').textContent = 'Último comando: ' + nomes[nome] + '.'; },
+  estado => { document.getElementById('conexao').textContent = estados[estado]; }
+);
+</script>
+</html>

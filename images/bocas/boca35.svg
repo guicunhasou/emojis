@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#b29-stroke1_73_1773" fill="#4A2942" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint13_linear_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint14_linear_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint15_linear_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint16_linear_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint17_linear_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint18_linear_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint19_radial_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint20_radial_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint21_radial_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint22_radial_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint23_radial_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint24_radial_73_1773)" />
+<use xlink:href="#b29-stroke1_73_1773" fill="url(#b29-paint25_radial_73_1773)" />
+<defs><linearGradient id="b29-paint13_linear_73_1773" x1="9.45084" y1="22.3281" x2="8.16568" y2="23.8984" gradientUnits="userSpaceOnUse">
+<stop stop-color="#57434E" stop-opacity="0" />
+<stop offset="0.302083" stop-color="#57434E" />
+<stop offset="1" stop-color="#57434E" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b29-paint14_linear_73_1773" x1="15.1735" y1="22.2969" x2="13.8688" y2="23.8516" gradientUnits="userSpaceOnUse">
+<stop stop-color="#57434E" stop-opacity="0" />
+<stop offset="0.302083" stop-color="#57434E" />
+<stop offset="1" stop-color="#57434E" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b29-paint15_linear_73_1773" x1="20.8454" y1="22.2422" x2="19.5172" y2="23.7734" gradientUnits="userSpaceOnUse">
+<stop stop-color="#57434E" stop-opacity="0" />
+<stop offset="0.302083" stop-color="#57434E" />
+<stop offset="1" stop-color="#57434E" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b29-paint16_linear_73_1773" x1="22.8688" y1="22.3594" x2="24.2126" y2="23.8906" gradientUnits="userSpaceOnUse">
+<stop stop-color="#57434E" stop-opacity="0" />
+<stop offset="0.302083" stop-color="#57434E" />
+<stop offset="1" stop-color="#57434E" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b29-paint17_linear_73_1773" x1="17.1657" y1="22.1875" x2="18.5055" y2="23.9297" gradientUnits="userSpaceOnUse">
+<stop stop-color="#57434E" stop-opacity="0" />
+<stop offset="0.302083" stop-color="#57434E" />
+<stop offset="1" stop-color="#57434E" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b29-paint18_linear_73_1773" x1="11.4313" y1="22.2344" x2="12.7594" y2="23.8125" gradientUnits="userSpaceOnUse">
+<stop stop-color="#57434E" stop-opacity="0" />
+<stop offset="0.302083" stop-color="#57434E" />
+<stop offset="1" stop-color="#57434E" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="b29-paint19_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(21.0094 25.1875) rotate(133.716) scale(1.23222)">
+<stop stop-color="#4A2942" />
+<stop offset="1" stop-color="#4A2942" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="b29-paint20_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.8844 25.1875) rotate(40.4622) scale(1.04737)">
+<stop stop-color="#4A2942" />
+<stop offset="1" stop-color="#4A2942" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="b29-paint21_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.1657 25.1406) rotate(48.2981) scale(1.63236)">
+<stop stop-color="#4A2942" />
+<stop offset="1" stop-color="#4A2942" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="b29-paint22_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15.0311 25.017) rotate(135.405) scale(1.72904)">
+<stop stop-color="#4A2942" />
+<stop stop-color="#4A2942" stop-opacity="0.937649" />
+<stop offset="1" stop-color="#4A2942" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="b29-paint23_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.4001 25.0938) rotate(35.5679) scale(1.71919)">
+<stop stop-color="#4A2942" />
+<stop stop-color="#4A2942" stop-opacity="0.937649" />
+<stop offset="1" stop-color="#4A2942" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="b29-paint24_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(9.14224 24.9609) rotate(136.005) scale(1.57466)">
+<stop stop-color="#4A2942" />
+<stop stop-color="#4A2942" stop-opacity="0.937649" />
+<stop offset="1" stop-color="#4A2942" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="b29-paint25_radial_73_1773" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.1667 23.8438) rotate(90) scale(3.15625 10.6815)">
+<stop offset="0.745174" stop-color="#4A2942" stop-opacity="0" />
+<stop offset="1" stop-color="#4A2942" />
+</radialGradient>
+<path id="b29-stroke1_73_1773" d="M12.6494 21.2822C13.0208 20.9714 13.5615 20.9714 13.9329 21.2822L16.1667 23.1514L18.4005 21.2822C18.7719 20.9714 19.3127 20.9714 19.6841 21.2822L21.9179 23.1514L23.6724 21.6832C24.096 21.3288 24.7267 21.3848 25.0811 21.8084C25.4355 22.2319 25.3795 22.8626 24.9559 23.217L22.5596 25.2222C22.1882 25.533 21.6475 25.533 21.2761 25.2222L19.0423 23.353L16.8085 25.2222C16.4371 25.533 15.8964 25.533 15.525 25.2222L13.2912 23.353L11.0574 25.2222C10.686 25.533 10.1453 25.533 9.77386 25.2222L7.37756 23.217C6.95401 22.8626 6.89797 22.2319 7.2524 21.8084C7.60683 21.3848 8.23751 21.3288 8.66106 21.6832L10.4156 23.1514L12.6494 21.2822Z" fill-rule="evenodd" clip-rule="evenodd" />
+</defs><metadata>B29 · E010 Confounded face.svg · SHA-256 4af1ba817965c2287441bdf04ec62213e419751e6ceb6addbf8592bf30926b58 · camadas 1</metadata></svg>

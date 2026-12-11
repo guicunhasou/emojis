@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#b21-stroke2_73_939" fill="url(#b21-paint28_radial_73_939)" />
+<use xlink:href="#b21-stroke2_73_939" fill="url(#b21-paint29_linear_73_939)" />
+<use xlink:href="#b21-stroke2_73_939" fill="url(#b21-paint30_linear_73_939)" />
+<path d="M21.5 20H11.5C11.5 20 11.5 25 16.5 25C21.5 25 21.5 20 21.5 20Z" fill="url(#b21-paint43_radial_73_939)" />
+<use xlink:href="#b21-stroke5_73_939" fill="url(#b21-paint44_linear_73_939)" />
+<use xlink:href="#b21-stroke5_73_939" fill="url(#b21-paint45_linear_73_939)" />
+<use xlink:href="#b21-stroke5_73_939" fill="url(#b21-paint46_linear_73_939)" />
+<use xlink:href="#b21-stroke5_73_939" fill="url(#b21-paint47_linear_73_939)" />
+<path d="M14.5 23.8041V23.309C14.5 23.1384 14.6384 23 14.809 23C14.9261 23 15.0331 23.0661 15.0854 23.1708L15.3675 23.7351C15.4466 23.8933 15.4156 24.0844 15.2906 24.2094C15.1301 24.3699 14.8699 24.3699 14.7094 24.2094L14.6385 24.1385C14.5498 24.0498 14.5 23.9295 14.5 23.8041Z" fill="url(#b21-paint48_linear_73_939)" />
+<path d="M18.5 23.8041V23.309C18.5 23.1384 18.3616 23 18.191 23C18.0739 23 17.9669 23.0661 17.9146 23.1708L17.6325 23.7351C17.5534 23.8933 17.5844 24.0844 17.7094 24.2094C17.8699 24.3699 18.1301 24.3699 18.2906 24.2094L18.3615 24.1385C18.4502 24.0498 18.5 23.9295 18.5 23.8041Z" fill="url(#b21-paint49_linear_73_939)" />
+<defs><radialGradient id="b21-paint28_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.4432 20.1654) rotate(90) scale(5.27675 5.27675)">
+<stop offset="0.619792" stop-color="#9F2866" />
+<stop offset="0.958333" stop-color="#9F2866" />
+<stop offset="1" stop-color="#981652" stop-opacity="0" />
+</radialGradient>
+<linearGradient id="b21-paint29_linear_73_939" x1="15.0476" y1="16.8249" x2="15.1212" y2="21.8667" gradientUnits="userSpaceOnUse">
+<stop offset="0.619792" stop-color="#911642" />
+<stop offset="1" stop-color="#981652" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b21-paint30_linear_73_939" x1="21.4327" y1="18.3889" x2="18.8934" y2="20.7994" gradientUnits="userSpaceOnUse">
+<stop offset="0.619792" stop-color="#C4294F" />
+<stop offset="1" stop-color="#CE2C4F" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="b21-paint43_radial_73_939" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.5 24.5) rotate(-90) scale(3.96875 10.2882)">
+<stop stop-color="#5F1C9E" />
+<stop offset="1" stop-color="#4E038A" />
+</radialGradient>
+<linearGradient id="b21-paint44_linear_73_939" x1="22.0781" y1="19.7812" x2="12.854" y2="16.21" gradientUnits="userSpaceOnUse">
+<stop offset="0.130208" stop-color="#BAB6C2" />
+<stop offset="0.276042" stop-color="white" />
+<stop offset="0.604167" stop-color="white" />
+<stop offset="0.786458" stop-color="#BAB6C2" />
+</linearGradient>
+<linearGradient id="b21-paint45_linear_73_939" x1="15.4844" y1="18.8125" x2="15.859" y2="22.0104" gradientUnits="userSpaceOnUse">
+<stop stop-color="#BAB6C2" />
+<stop offset="0.666667" stop-color="#BAB6C2" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b21-paint46_linear_73_939" x1="12.8395" y1="20.3946" x2="13.9436" y2="20.321" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F038A" />
+<stop offset="1" stop-color="#4F038A" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b21-paint47_linear_73_939" x1="21.3775" y1="19.7322" x2="18.9118" y2="20" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4F038A" />
+<stop offset="1" stop-color="#4F038A" stop-opacity="0" />
+</linearGradient>
+<linearGradient id="b21-paint48_linear_73_939" x1="15.1875" y1="23.0937" x2="14.2969" y2="23.4687" gradientUnits="userSpaceOnUse">
+<stop offset="0.282353" stop-color="white" />
+<stop offset="0.848958" stop-color="#BAB6C2" />
+</linearGradient>
+<linearGradient id="b21-paint49_linear_73_939" x1="18.75" y1="23.1094" x2="17.375" y2="23.2969" gradientUnits="userSpaceOnUse">
+<stop offset="0.282353" stop-color="white" />
+<stop offset="0.848958" stop-color="#BAB6C2" />
+</linearGradient>
+<path id="b21-stroke2_73_939" d="M11.1013 19.9922V20.7421C11.1013 23.3379 13.2056 25.4421 15.8013 25.4421H17.3C19.8957 25.4421 22 23.3379 22 20.7421L22 19.9922H11.1013Z" fill-rule="evenodd" clip-rule="evenodd" />
+<path id="b21-stroke5_73_939" d="M13.5 21.8394V20H19.5V21.8394C19.5 22.0373 19.2434 22.115 19.1336 21.9504L18.5 21H14.5L13.8664 21.9504C13.7566 22.115 13.5 22.0373 13.5 21.8394Z" />
+</defs><metadata>B21 · E069 Ogre.svg · SHA-256 795da19db8073f238e772d762b686525da740a7943d58bd7ac7eaf0c19fb6c4a · camadas 3,10-13</metadata></svg>

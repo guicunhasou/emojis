@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="Aleatorio — claro">
+  <title>Aleatorio — claro</title>
+  <circle class="botao-fundo" cx="50" cy="50" r="44" fill="#FFE8F4" stroke="#F45DA9" stroke-width="4.6"/>
+  <g class="icone-simbolo" fill="none" stroke="#83204E" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 30 H30 C47 30 54 70 70 70 H79"/>
+      <path d="M22 70 H30 C47 70 54 30 70 30 H79"/>
+      <path d="M70 21 L79 30 L70 39"/>
+      <path d="M70 61 L79 70 L70 79"/>
+    </g>
+</svg>

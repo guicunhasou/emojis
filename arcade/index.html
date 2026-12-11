@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emojis!</title>
+  <link rel="stylesheet" href="arcade.css?v=11">
+  <link rel="icon" href="../images/icone.svg">
+</head>
+<body>
+  <svg class="definicoes" width="0" height="0" aria-hidden="true">
+    <defs>
+    <symbol id="ico-espelhamento" viewBox="0 0 64 64"><path d="M32 9 V55" /><path d="M22 17 L7 32 L22 47 Z M42 17 L57 32 L42 47 Z" /></symbol>
+    <symbol id="ico-movimento" viewBox="0 0 64 64"><path d="M32 53 V11 M15 28 L32 11 L49 28" /></symbol>
+    <symbol id="ico-navegacao" viewBox="0 0 64 64"><path d="M25 14 L43 32 L25 50" /></symbol>
+    <symbol id="ico-restaurar" viewBox="0 0 64 64"><path d="M12 24 A22 22 0 1 1 10 36 M12 9 V24 H27" /></symbol>
+    <symbol id="ico-sorteio" viewBox="0 0 64 64"><path d="M8 17 H16 Q23 17 28 25 M37 39 Q42 47 49 47 H55 M46 38 L55 47 L46 56 M8 47 H16 C32 47 32 17 49 17 H55 M46 8 L55 17 L46 26" /></symbol>
+    <symbol id="ico-desfazer" viewBox="0 0 64 64"><path d="M24 14 L10 28 L24 42 M10 28 H39 Q54 28 54 43 V50"/></symbol>
+    <symbol id="ico-remover" viewBox="0 0 64 64"><path d="M18 18 L46 46 M46 18 L18 46"/></symbol>
+    <symbol id="ico-camada" viewBox="0 0 64 64"><path d="M17 42 9 47 32 58 55 47 47 42 M17 33 9 38 32 49 55 38 47 33 M32 31V7 M20 19 32 7 44 19" /></symbol>
+    <symbol id="ico-baixar" viewBox="0 0 64 64"><path d="M32 10v28M21 27l11 11 11-11M12 41v10h40V41"/></symbol>
+    <symbol id="ico-copiar" viewBox="0 0 64 64"><rect x="22" y="22" width="31" height="31" rx="5"/><path d="M42 13v-2H11v31h2"/></symbol>
+    <symbol id="ico-exportacao-sucesso" viewBox="0 0 64 64"><path d="m14 34 12 12 24-27"/></symbol>
+    <symbol id="ico-exportacao-falha" viewBox="0 0 64 64"><path d="M32 13v24m0 10v2"/></symbol>
+    </defs>
+  </svg>
+  <main class="arcade" aria-label="Emojis!">
+    <div class="palco">
+      <section class="quadro" aria-label="Quadro do emoji">
+        <h1><img class="logo" src="../images/logo.svg" alt="Emojis!"></h1>
+        <div class="emoji" id="expressao" role="img" aria-label="Emoji">
+          <div class="composicao" id="composicao">
+            <img class="elemento" id="base" src="../images/bases/base01.png" alt="">
+            <img class="elemento" id="olhos" src="../images/olhos/olhos01.svg" alt="">
+            <img class="elemento" id="boca" src="../images/bocas/boca01.svg" alt="">
+            <img class="elemento" id="acessorio" alt="" hidden>
+          </div>
+        </div>
+        <button type="button" class="seletor" id="selecionarParte" aria-label="Alternar elemento selecionado" aria-describedby="instrucoes"></button>
+        <div class="camada-edicao" data-controles>
+          <div id="contornoEdicao" class="contorno" hidden>
+            <button type="button" id="removerParte" class="remover-peca" aria-label="Remover peça" title="Remover peça"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-remover"/></svg></button>
+          </div>
+        </div>
+        <div class="navegacao" data-controles role="group" aria-label="Trocar componentes">
+          <button type="button" id="anteriorBase" class="seta linha-1 anterior giro-180" aria-label="Base · anterior"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="proximaBase" class="seta linha-1 proximo" aria-label="Base · próximo"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="anteriorOlhos" class="seta linha-2 anterior giro-180" aria-label="Olhos · anterior"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="proximoOlhos" class="seta linha-2 proximo" aria-label="Olhos · próximo"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="anteriorAcessorio" class="seta linha-3 anterior giro-180" aria-label="Acessório · anterior"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="proximoAcessorio" class="seta linha-3 proximo" aria-label="Acessório · próximo"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="anteriorBoca" class="seta linha-4 anterior giro-180" aria-label="Boca · anterior"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+          <button type="button" id="proximoBoca" class="seta linha-4 proximo" aria-label="Boca · próximo"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-navegacao"/></svg></button>
+        </div>
+        <div class="exportacao" data-controles role="group" aria-label="Exportar emoji">
+          <button type="button" id="baixarEmoji" aria-label="Baixar emoji como PNG"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-baixar"/></svg></button>
+          <button type="button" id="copiarEmoji" aria-label="Copiar emoji como imagem PNG"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-copiar"/></svg></button>
+        </div>
+      </section>
+    </div>
+
+    <div class="cruz" data-controles role="group" aria-label="Movimentar componente selecionado">
+      <svg class="fundo-cruz" viewBox="0 0 150 150" aria-hidden="true">
+        <path d="M50 10Q50 3 57 3H93Q100 3 100 10V50H140Q147 50 147 57V93Q147 100 140 100H100V140Q100 147 93 147H57Q50 147 50 140V100H10Q3 100 3 93V57Q3 50 10 50H50Z"/>
+      </svg>
+      <button type="button" id="subir" class="cima" aria-label="Subir componente" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></button>
+      <button type="button" id="moverEsquerda" class="esquerda giro-270" aria-label="Mover para a esquerda" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></button>
+      <button type="button" id="descer" class="baixo giro-180" aria-label="Descer componente" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></button>
+      <button type="button" id="moverDireita" class="direita giro-90" aria-label="Mover para a direita" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-movimento"/></svg></button>
+    </div>
+    <div class="ferramentas" data-controles>
+      <div class="centro" data-controles role="group" aria-label="Sorteio, restauração e desfazer">
+        <button type="button" id="aleatorio" class="redondo amarelo" aria-label="Sortear combinação"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-sorteio"/></svg></button>
+        <button type="button" id="restaurar" class="redondo amarelo" aria-label="Restaurar elemento selecionado" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-restaurar"/></svg></button>
+        <button type="button" id="desfazerRemocao" class="redondo amarelo" aria-label="Desfazer remoção" title="Desfazer remoção" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-desfazer"/></svg></button>
+      </div>
+      <div class="acoes" data-controles role="group" aria-label="Espelhamento e camadas">
+        <button type="button" id="espelharHorizontal" class="redondo" aria-label="Espelhar horizontalmente" disabled aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></button>
+        <button type="button" id="avancarCamada" class="redondo" aria-label="Avançar uma camada" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></button>
+        <button type="button" id="espelharVertical" class="redondo giro-90" aria-label="Espelhar verticalmente" disabled aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-espelhamento"/></svg></button>
+        <button type="button" id="recuarCamada" class="redondo giro-180" aria-label="Recuar uma camada" disabled><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#ico-camada"/></svg></button>
+      </div>
+    </div>
+  </main>
+  <p id="instrucoes" class="leitura">Clique ou toque na peça. Repita no mesmo local para alternar entre camadas. Com foco no quadro, use Enter ou Espaço para percorrer componentes. Escape limpa a seleção. Com uma peça selecionada, as setas do teclado movem a peça.</p>
+  <p id="avisoExportacao" class="leitura" role="status" aria-atomic="true"></p>
+  <p id="selecao" class="leitura" role="status" aria-atomic="true"></p>
+  <script src="../catalogo.js"></script>
+  <script src="../laboratorio/bases/catalogo.js"></script>
+  <script src="catalogo-arcade.js?v=6"></script>
+  <script src="../geometria-edicao.js"></script>
+  <script type="module" src="app.js?v=6"></script>
+  <script type="module" src="controle-fisico.js"></script>
+</body>
+</html>

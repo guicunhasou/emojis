@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(0 3)"><path d="M12.0651 9.96619C11.8092 10.0941 11.498 9.99042 11.37 9.7345C11.2421 9.47859 11.3458 9.16741 11.6017 9.03945L12.7448 8.4679H14.4237C14.4233 8.66365 14.3125 8.84249 14.1373 8.93006L12.0651 9.96619Z" fill="url(#o16-paint32_linear_73_1154)" />
+<path d="M12.0651 6.96972C11.8092 6.84177 11.498 6.9455 11.37 7.20141C11.2421 7.45732 11.3458 7.76851 11.6017 7.89646L12.7448 8.46802H14.4237C14.4233 8.27226 14.3125 8.09343 14.1373 8.00585L12.0651 6.96972Z" fill="url(#o16-paint33_linear_73_1154)" />
+<path d="M19.4973 9.98197C20.3257 9.98197 20.9973 9.32039 20.9973 8.50429C20.9973 7.68819 20.3257 7.02661 19.4973 7.02661C18.6689 7.02661 17.9973 7.68819 17.9973 8.50429C17.9973 9.32039 18.6689 9.98197 19.4973 9.98197Z" fill="url(#o16-paint34_radial_73_1154)" />
+</g><defs><linearGradient id="o16-paint32_linear_73_1154" x1="12.651" y1="10.4025" x2="11.3152" y2="7.63414" gradientUnits="userSpaceOnUse">
+<stop offset="0.24955" stop-color="#482641" />
+<stop offset="0.406361" stop-color="#503A4A" />
+<stop offset="0.511203" stop-color="#482641" />
+</linearGradient>
+<linearGradient id="o16-paint33_linear_73_1154" x1="11.7605" y1="8.54087" x2="12.999" y2="6.11245" gradientUnits="userSpaceOnUse">
+<stop offset="0.24955" stop-color="#482641" />
+<stop offset="0.406361" stop-color="#503A4A" />
+<stop offset="0.511203" stop-color="#482641" />
+</linearGradient>
+<radialGradient id="o16-paint34_radial_73_1154" cx="0" cy="0" r="1" gradientTransform="matrix(-1.28125 1.50846 1.25 1.03035 19.9192 8.0755)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#664D5F" />
+<stop offset="0.690593" stop-color="#482641" />
+<stop offset="1" stop-color="#3E2338" />
+</radialGradient>
+</defs><metadata>O16 · E048 Ghost.svg · SHA-256 a3d4cb1652edb151d9824700dccf213a7328137b5d9107935313ce0914563c20 · camadas 5-7</metadata></svg>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32" fill="none"><use xlink:href="#a24-stroke3_73_814" fill="url(#a24-paint19_linear_73_814)" />
+<use xlink:href="#a24-stroke3_73_814" fill="url(#a24-paint20_radial_73_814)" />
+<use xlink:href="#a24-stroke4_73_814" fill="url(#a24-paint21_linear_73_814)" />
+<use xlink:href="#a24-stroke4_73_814" fill="url(#a24-paint22_radial_73_814)" />
+<use xlink:href="#a24-stroke7_73_814" fill="url(#a24-paint31_radial_73_814)" />
+<use xlink:href="#a24-stroke7_73_814" fill="url(#a24-paint32_radial_73_814)" />
+<use xlink:href="#a24-stroke7_73_814" fill="url(#a24-paint33_radial_73_814)" />
+<use xlink:href="#a24-stroke7_73_814" fill="url(#a24-paint34_radial_73_814)" />
+<use xlink:href="#a24-stroke7_73_814" fill="url(#a24-paint35_radial_73_814)" />
+<defs><linearGradient id="a24-paint19_linear_73_814" x1="24.0011" y1="7.93298" x2="20.0011" y2="17.433" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4095D9" />
+<stop offset="1" stop-color="#3E71C5" />
+</linearGradient>
+<radialGradient id="a24-paint20_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20.214 13.3331) rotate(73.9092) scale(4.02096)">
+<stop offset="0.66933" stop-color="#273F8A" />
+<stop offset="1" stop-color="#344FA2" stop-opacity="0" />
+</radialGradient>
+<linearGradient id="a24-paint21_linear_73_814" x1="12.0011" y1="7.93298" x2="8.0011" y2="17.433" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4095D9" />
+<stop offset="1" stop-color="#3E71C5" />
+</linearGradient>
+<radialGradient id="a24-paint22_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(10.9022 13.1944) rotate(109.134) scale(4.09286)">
+<stop offset="0.66933" stop-color="#273F8A" />
+<stop offset="1" stop-color="#344FA2" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a24-paint31_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(23.8019 20.4853) rotate(135) scale(3.20949)">
+<stop stop-color="#FF3C9C" />
+<stop offset="1" stop-color="#FF3C9C" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a24-paint32_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.0456 19.8846) rotate(129.367) scale(1.89795)">
+<stop stop-color="#FF57A5" />
+<stop offset="1" stop-color="#FF479C" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a24-paint33_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(8.44803 19.7742) rotate(48.2909) scale(3.59119)">
+<stop offset="0.172944" stop-color="#FF3770" />
+<stop offset="1" stop-color="#FF3670" stop-opacity="0" />
+</radialGradient>
+<radialGradient id="a24-paint34_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(17.5334 20.6722) rotate(82.1672) scale(14.3434 17.1759)">
+<stop offset="0.472484" stop-color="#E02451" stop-opacity="0" />
+<stop offset="0.658635" stop-color="#D11F4A" />
+</radialGradient>
+<radialGradient id="a24-paint35_radial_73_814" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(22.3128 18.683) rotate(63.6739) scale(1.61537 2.79859)">
+<stop stop-color="#DA4074" />
+<stop offset="1" stop-color="#DA4074" stop-opacity="0" />
+</radialGradient>
+<path id="a24-stroke3_73_814" d="M22.0011 17.933C24.7625 17.933 27.0011 15.6944 27.0011 12.933C27.0011 10.1716 24.7625 7.93298 22.0011 7.93298C19.2397 7.93298 17.0011 10.1716 17.0011 12.933C17.0011 15.6944 19.2397 17.933 22.0011 17.933Z" />
+<path id="a24-stroke4_73_814" d="M10.0011 17.933C12.7625 17.933 15.0011 15.6944 15.0011 12.933C15.0011 10.1716 12.7625 7.93298 10.0011 7.93298C7.23967 7.93298 5.0011 10.1716 5.0011 12.933C5.0011 15.6944 7.23967 17.933 10.0011 17.933Z" />
+<path id="a24-stroke7_73_814" d="M24.3637 18.8271C24.7742 19.0433 25.0311 19.4691 25.0311 19.933C25.0311 22.4352 23.9721 24.4752 22.2726 25.8655C20.5966 27.2365 18.3569 27.933 16.0011 27.933C13.645 27.933 11.4115 27.2363 9.74213 25.8634C8.04945 24.4714 7.0011 22.4314 7.0011 19.933C7.0011 19.4741 7.25249 19.0522 7.65599 18.8337C8.0595 18.6153 8.55025 18.6355 8.93445 18.8863C10.3096 19.7841 13.0782 20.6803 16.0023 20.683C18.959 20.6857 21.7002 19.8442 23.0742 18.9021C23.4568 18.6397 23.9533 18.6108 24.3637 18.8271ZM9.94194 22.1248C10.2599 22.8419 10.737 23.4448 11.3301 23.9325C12.4757 24.8747 14.1172 25.433 16.0011 25.433C17.8853 25.433 19.5356 24.8745 20.6896 23.9305C21.2769 23.4501 21.7509 22.8591 22.0709 22.1583C20.3133 22.7927 18.1658 23.185 15.9999 23.183C13.8268 23.181 11.6821 22.7553 9.94194 22.1248Z" fill-rule="evenodd" clip-rule="evenodd" />
+</defs><metadata>A24 · E008 Clown face.svg · SHA-256 7a12d0cf784cf7ffa19f0f5f17a01d032f39b5dc9594518fec6620f97911f55f · camadas 4-5,11</metadata></svg>

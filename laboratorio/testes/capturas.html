@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Emojis! · Capturas do laboratório</title>
+<style>body{margin:0}iframe{display:block;border:0}</style>
+<iframe id="tela" title="Editor da Etapa 6 em área fixa" src="../editor.html"></iframe>
+<script>
+const parametros = new URLSearchParams(location.search);
+const tela = document.getElementById('tela');
+const largura = Number(parametros.get('largura')) || 1280;
+const altura = Number(parametros.get('altura')) || 800;
+tela.width = Math.min(1440, Math.max(256, largura));
+tela.height = Math.min(1200, Math.max(180, altura));
+if (parametros.size) tela.src = '../editor.html?' + parametros;
+</script>
+</html>

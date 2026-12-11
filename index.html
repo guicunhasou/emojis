@@ -15,34 +15,64 @@
 
 <body>
 
-    <main class="fundo" aria-label="Criar uma expressão">
+    <main class="area-editor" aria-label="Criar uma expressão">
+      <div class="editor">
+        <div class="fundo">
+          <h1 class="header">
+            <img class="logo" src="images/logo.svg" alt="emojis!">
+          </h1>
 
-      <h1 class="header">
-        <img class="logo" src="images/logo.svg" alt="emojis!">
-      </h1>
+          <div class="navegacao" role="group" aria-label="Trocar elementos" aria-describedby="instrucoes">
+            <button type="button" class="botao seta cima esquerda tema-rosa icone-navegacao" id="anteriorOlhos" aria-label="Olhos anteriores"></button>
+            <button type="button" class="botao seta cima direita tema-rosa icone-navegacao" id="proximoOlhos" aria-label="Próximos olhos"></button>
+            <button type="button" class="botao seta meio esquerda tema-lilas icone-navegacao" id="anteriorAcessorio" aria-label="Acessório anterior" disabled hidden></button>
+            <button type="button" class="botao seta meio direita tema-lilas icone-navegacao" id="proximoAcessorio" aria-label="Próximo acessório" disabled hidden></button>
+            <button type="button" class="botao seta baixo esquerda tema-rosa icone-navegacao" id="anteriorBoca" aria-label="Boca anterior"></button>
+            <button type="button" class="botao seta baixo direita tema-rosa icone-navegacao" id="proximoBoca" aria-label="Próxima boca"></button>
+          </div>
 
-      <div class="navegacao" role="group" aria-label="Escolher olhos e boca" aria-describedby="instrucoes">
-        <button type="button" class="seta cima esquerda" id="anteriorOlhos" aria-label="Olhos anteriores"><img src="images/seta-esq.svg" alt=""></button>
-        <button type="button" class="seta cima direita" id="proximoOlhos" aria-label="Próximos olhos"><img src="images/seta-dir.svg" alt=""></button>
-        <button type="button" class="seta baixo esquerda" id="anteriorBoca" aria-label="Boca anterior"><img src="images/seta-esq.svg" alt=""></button>
-        <button type="button" class="seta baixo direita" id="proximoBoca" aria-label="Próxima boca"><img src="images/seta-dir.svg" alt=""></button>
+          <div class="emoji" id="expressao" role="img" aria-label="Emoji com olhos e boca">
+            <div class="composicao" id="composicao">
+              <img class="elemento base" src="images/bases/base01.png" alt="">
+              <img class="elemento olhos" id="olhos" src="images/olhos/olhos01.svg" alt="">
+              <img class="elemento boca" id="boca" src="images/bocas/boca01.svg" alt="">
+              <img class="elemento acessorio" id="acessorio" alt="" hidden>
+              <span id="contornoEdicao" class="contorno-edicao" aria-hidden="true" hidden></span>
+            </div>
+          </div>
+          <button type="button" class="selecionar-parte" id="selecionarParte" aria-label="Alternar elemento em edição" aria-describedby="instrucoesEdicao" hidden></button>
+        </div>
+
+        <div class="barra barra-principal" role="group" aria-label="Personalizar expressão" aria-describedby="instrucoes">
+          <button type="button" class="botao tema-lilas icone-acessorios" id="trocarAcessorio" aria-controls="expressao anteriorAcessorio proximoAcessorio" aria-pressed="false" aria-label="Acessórios"></button>
+          <button type="button" class="botao tema-amarelo icone-sorteio" id="aleatorio" aria-label="Gerar combinação aleatória"></button>
+          <button type="button" class="botao tema-azul icone-ajustes" id="abrirAjustes" aria-controls="barrasEdicao" aria-expanded="false" aria-label="Abrir ajustes" aria-describedby="instrucoesEdicao"></button>
+        </div>
+
+        <div class="barras-edicao" id="barrasEdicao" inert aria-hidden="true">
+          <div class="barras-edicao-interior">
+            <div class="barra barra-edicao tema-azul" role="group" aria-label="Movimentar elemento selecionado">
+              <button type="button" class="botao icone-movimento" id="subir" aria-label="Mover para cima"></button>
+              <button type="button" class="botao icone-movimento giro-90" id="moverDireita" aria-label="Mover para a direita"></button>
+              <button type="button" class="botao icone-movimento giro-180" id="descer" aria-label="Mover para baixo"></button>
+              <button type="button" class="botao icone-movimento giro-270" id="moverEsquerda" aria-label="Mover para a esquerda"></button>
+            </div>
+            <div class="barra barra-edicao tema-azul" role="group" aria-label="Espelhar ou restaurar elemento selecionado">
+              <button type="button" class="botao icone-espelhamento" id="espelharHorizontal" aria-label="Espelhar horizontalmente" aria-pressed="false"></button>
+              <button type="button" class="botao icone-espelhamento giro-90" id="espelharVertical" aria-label="Espelhar verticalmente" aria-pressed="false"></button>
+              <button type="button" class="botao icone-restaurar" id="restaurar" aria-label="Restaurar elemento selecionado" disabled></button>
+            </div>
+          </div>
+        </div>
       </div>
-
-      <div class="emoji" role="img" aria-label="Emoji com olhos 1 de 30 e boca 1 de 28">
-        <img class="elemento base" src="images/bases/base01.png" alt="">
-        <img class="elemento olhos" id="olhos" src="images/olhos/olhos01.svg" alt="">
-        <img class="elemento boca" id="boca" src="images/bocas/boca01.svg" alt="">
-      </div>
-
     </main>
 
-    <button type="button" class="aleatorio" id="aleatorio" aria-label="Gerar combinação aleatória" title="Gerar combinação aleatória">
-      <span class="dado" aria-hidden="true"></span>
-    </button>
+    <p id="instrucoes" class="somente-leitura">Use Tab e Enter ou Espaço para navegar e ativar. As setas rosas de cima trocam os olhos e as de baixo trocam a boca. Com foco nas setas, I e O trocam olhos, V e B trocam boca. O botão de acessórios ativa as setas lilás centrais. O sorteio troca apenas as categorias ativas e mantém as transformações.</p>
+    <p id="instrucoesEdicao" class="somente-leitura">Nos ajustes, clique ou toque na parte pintada do emoji. Toque de novo no mesmo ponto para alternar entre elementos sobrepostos. Por teclado, use Tab até Alternar elemento em edição e pressione Enter ou Espaço para percorrer olhos, boca e acessório ativo. Escape fecha os ajustes.</p>
+    <p id="selecao" class="somente-leitura" role="status" aria-atomic="true">Acessórios desativados</p>
 
-    <p id="instrucoes" class="somente-leitura">As setas de cima trocam os olhos; as de baixo trocam a boca. Use Tab para escolher um botão e Enter ou Espaço para ativar. Com foco nas setas, use I/O para olhos anteriores/próximos e V/B para boca anterior/próxima. O botão de dado sorteia olhos e boca.</p>
-    <p id="selecao" class="somente-leitura" role="status" aria-atomic="true">Olhos 1 de 30 · Boca 1 de 28</p>
-
+    <script src="catalogo.js"></script>
+    <script src="geometria-edicao.js"></script>
     <script src="script.js"></script>
     
 </body>

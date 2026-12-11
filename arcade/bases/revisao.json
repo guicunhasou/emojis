@@ -1,0 +1,115 @@
+[
+  {
+    "rotulo": "Roxa com chifres",
+    "caminho": "bases/roxa-chifres.svg",
+    "fonte": "E002",
+    "origem": "Angry face with horns.svg",
+    "sha256": "80c3c40bfbc7cb1b22df2c73ea5047617e0df0091d778775b17ddb9f66ba1eea",
+    "grupos": [
+      0,
+      4,
+      5
+    ],
+    "passesOmitidos": [
+      2,
+      3,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "nota": "Chifres e volume da cabeça preservados. Retirados passes orbitais e de sobrancelhas."
+  },
+  {
+    "rotulo": "Palhaço",
+    "caminho": "bases/palhaco.svg",
+    "fonte": "E008",
+    "origem": "Clown face.svg",
+    "sha256": "7a12d0cf784cf7ffa19f0f5f17a01d032f39b5dc9594518fec6620f97911f55f",
+    "grupos": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "passesOmitidos": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "nota": "Cabeça branca e peruca na ordem original. Sombras localizadas de olhos e boca ficam fora da base."
+  },
+  {
+    "rotulo": "Fantasma",
+    "caminho": "bases/fantasma.svg",
+    "fonte": "E048",
+    "origem": "Ghost.svg",
+    "sha256": "a3d4cb1652edb151d9824700dccf213a7328137b5d9107935313ce0914563c20",
+    "grupos": [
+      0,
+      1,
+      2
+    ],
+    "passesOmitidos": [
+      10,
+      11,
+      12,
+      22,
+      23,
+      24
+    ],
+    "nota": "Inclui os braços da silhueta. O volume do corpo e da barra inferior permanece; sombras da expressão foram retiradas."
+  },
+  {
+    "rotulo": "Derretida",
+    "caminho": "bases/derretida.svg",
+    "fonte": "E064",
+    "origem": "Melting face.svg",
+    "sha256": "8761e34f18ab32a83a228914d613f331da4e951c99cb11650a31625bbff3a3ae",
+    "grupos": [
+      0
+    ],
+    "passesOmitidos": [
+      43,
+      44
+    ],
+    "nota": "Contorno e reflexos da parte derretida preservados. Removidos dois passes orbitais."
+  },
+  {
+    "rotulo": "Verde enjoada",
+    "caminho": "bases/verde-enjoada.svg",
+    "fonte": "E066",
+    "origem": "Nauseated face.svg",
+    "sha256": "4d1030edea98219f746e2070d4c666da3d29496001c38171719fcddd9736ef40",
+    "grupos": [
+      0
+    ],
+    "passesOmitidos": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "nota": "Degradê verde e roxo da cabeça preservado. Retiradas sombras localizadas dos olhos e sobrancelhas."
+  },
+  {
+    "rotulo": "Marrom espiral",
+    "caminho": "bases/marrom-espiral.svg",
+    "fonte": "E073",
+    "origem": "Pile of poo.svg",
+    "sha256": "ea2adf127d6a65307a76adb8acbfe04ff6b94eacd3e099332246358095644edc",
+    "grupos": [
+      0,
+      1
+    ],
+    "passesOmitidos": [
+      7,
+      8
+    ],
+    "nota": "Silhueta e realces em espiral preservados. Removidas as duas manchas orbitais."
+  }
+]
