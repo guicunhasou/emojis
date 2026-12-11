@@ -8,7 +8,6 @@ const catalogoArcade = {
     {"rotulo": "Fantasma", "caminho": "bases/fantasma.svg"},
     {"rotulo": "Derretida", "caminho": "bases/derretida.svg"},
     {"rotulo": "Verde enjoada", "caminho": "bases/verde-enjoada.svg"},
-    {"rotulo": "Ogro", "caminho": "bases/ogro.svg"},
     {"rotulo": "Marrom espiral", "caminho": "bases/marrom-espiral.svg"}
   ],
   olhos: ativosArcade(catalogoComponentes.olhos),

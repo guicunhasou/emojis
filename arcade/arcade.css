@@ -66,8 +66,7 @@ body { margin:0; min-height:100svh; display:grid; place-items:center; }
 }
 
 .emoji { position:absolute; inset:0; }
-.composicao {
-  isolation:isolate;
+.composicao, .camada-edicao {
   position:absolute;
   top:50%;
   left:50%;
@@ -75,6 +74,9 @@ body { margin:0; min-height:100svh; display:grid; place-items:center; }
   aspect-ratio:1;
   transform:translate(-50%,-50%);
 }
+
+.composicao { isolation:isolate; }
+.camada-edicao { z-index:3; pointer-events:none; }
 
 .elemento {
   position:absolute;
@@ -90,7 +92,6 @@ body { margin:0; min-height:100svh; display:grid; place-items:center; }
 
 .contorno {
   position:absolute;
-  z-index:5;
   outline:var(--contorno) dashed var(--azul);
   outline-offset:2px;
   border-radius:6px;
@@ -108,6 +109,29 @@ button {
 
 button:disabled { cursor:default; }
 button:focus-visible { outline:3px solid #54203F; outline-offset:3px; }
+.remover-peca {
+  --recuo-remocao:0px;
+  position:absolute;
+  top:-2px;
+  right:calc(-2px + var(--recuo-remocao));
+  width:44px;
+  height:44px;
+  transform:translate(50%,-50%);
+  border:0;
+  border-radius:50%;
+  color:var(--azul);
+  background:transparent;
+  pointer-events:auto;
+}
+.remover-peca svg {
+  width:24px;
+  translate:min(var(--recuo-remocao), 10px) 0;
+  border:2px solid var(--azul-borda);
+  border-radius:50%;
+  background:var(--azul-fundo);
+}
+.remover-peca:active svg { color:white; background:var(--azul); }
+
 .seletor {
   position:absolute;
   inset:0;
@@ -181,10 +205,11 @@ button svg {
 }
 
 .exportacao button svg { stroke-width:6.5; }
+.exportacao button:disabled { opacity:.48; }
 .exportacao button[aria-busy="true"] { cursor:progress; }
 
 @media (hover:hover) {
-  .exportacao button:hover { border-color:currentColor; }
+  .exportacao button:not(:disabled):hover { border-color:currentColor; }
 }
 
 .exportacao button:active,
