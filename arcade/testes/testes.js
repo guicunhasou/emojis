@@ -6,7 +6,7 @@ const montagem = document.getElementById('montagem');
 const direcao = ['subir','moverDireita','descer','moverEsquerda'];
 const categoria = ['base','olhos','boca','acessorio'];
 const troca = ['proximaBase','proximoOlhos','proximoBoca','proximoAcessorio'];
-const total = [12,38,35,36];
+const total = [11,38,35,36];
 
 function afirmar(ok, descricao) {
   if (!ok) throw new Error(descricao);
@@ -24,7 +24,7 @@ function montar(url, largura = 1280, altura = 800) {
 }
 
 async function testar() {
-  const frame = await montar('../');
+  const frame = await montar('../?v=11');
   const w = frame.contentWindow, d = frame.contentDocument;
   const el = id => d.getElementById(id);
   const click = id => el(id).click();
@@ -43,10 +43,69 @@ async function testar() {
   afirmar(semSelecao() && el('contornoEdicao').hidden && el('restaurar').disabled, 'Seleção e reset seguros na abertura');
   afirmar([...direcao,'espelharHorizontal','espelharVertical','avancarCamada','recuarCamada'].every(id=>el(id).disabled),
     'Ferramentas dependentes desabilitadas');
+  afirmar(el('desfazerRemocao').disabled, 'Desfazer começa desabilitado');
   click('proximoAcessorio'); await esperar('acessorio');
-  afirmar(!el('acessorio').hidden && lerStatus().startsWith('Editando Acessório'), 'Acessório fica selecionado');
+  afirmar(!el('contornoEdicao').hidden && el('removerParte').ariaLabel === 'Remover acessório',
+    'Acessório selecionado oferece remoção no contorno');
+  click('moverDireita'); click('espelharHorizontal'); click('recuarCamada');
+  const fonteAcessorio = el('acessorio').src;
+  const ajusteAcessorio = pos('acessorio');
+  const camadasAcessorio = ordem();
+  el('removerParte').focus();
+  click('removerParte');
+  afirmar(el('acessorio').hidden && semSelecao() && el('contornoEdicao').hidden
+    && !el('desfazerRemocao').disabled && d.activeElement === el('desfazerRemocao'),
+    'X retira a peça selecionada e leva o foco para Desfazer');
+
+  click('desfazerRemocao'); await esperar('acessorio');
+  afirmar(!el('acessorio').hidden && lerStatus().startsWith('Editando Acessório')
+    && el('acessorio').src === fonteAcessorio && pos('acessorio') === ajusteAcessorio
+    && ordem() === camadasAcessorio && el('desfazerRemocao').disabled
+    && d.activeElement === el('selecionarParte'),
+    'Desfazer restaura peça, deslocamento, espelhamento, camada e foco');
+  click('restaurar');
+  click('removerParte');
+  click('proximoBoca'); await esperar('boca');
+  click('moverDireita');
+  const posicaoBoca = pos('boca');
+  click('desfazerRemocao');
+  afirmar(!el('acessorio').hidden && lerStatus().startsWith('Editando Boca')
+    && pos('boca') === posicaoBoca, 'Desfazer preserva a seleção e o ajuste da boca');
+  click('restaurar');
+  click('anteriorBoca'); await esperar('boca');
+
+  click('proximoAcessorio'); await esperar('acessorio');
+  click('removerParte');
+  click('proximoAcessorio'); await esperar('acessorio');
+  afirmar(el('desfazerRemocao').disabled && !el('contornoEdicao').hidden,
+    'Escolher outro acessório encerra a remoção pendente');
   click('anteriorAcessorio');
   afirmar(el('acessorio').hidden && semSelecao(), 'Volta a sem acessório');
+
+  for (const id of ['base', 'olhos', 'boca']) {
+    click('selecionarParte'); await esperar(id);
+    const fonte = el(id).src;
+    afirmar(el('removerParte').ariaLabel === 'Remover ' + id && !el('contornoEdicao').hidden,
+      'X identifica a peça selecionada: ' + id);
+    click('removerParte');
+    afirmar(el(id).hidden && el('contornoEdicao').hidden && !el('desfazerRemocao').disabled,
+      'X remove ' + id);
+    click('desfazerRemocao'); await esperar(id);
+    afirmar(!el(id).hidden && el(id).src === fonte && !el('contornoEdicao').hidden,
+      'Desfazer restaura ' + id);
+    click('removerParte');
+  }
+  afirmar(categoria.every(id => el(id).hidden) && el('baixarEmoji').disabled && el('copiarEmoji').disabled,
+    'Sem peças, a exportação fica indisponível');
+  click('desfazerRemocao'); await esperar('boca');
+  afirmar(!el('boca').hidden && !el('baixarEmoji').disabled && !el('copiarEmoji').disabled,
+    'Desfazer a última remoção reativa a exportação');
+  click('anteriorBase'); await esperar('base');
+  afirmar(el('base').src.endsWith('/marrom-espiral.svg'), 'Anterior recupera a última base após remoção');
+  click('proximaBase'); await esperar('base');
+  click('proximoOlhos'); await esperar('olhos');
+  afirmar(el('olhos').src.endsWith('/olhos01.svg'), 'Próximo recupera os primeiros olhos após remoção');
+  d.querySelector('main').click();
 
   await Promise.all(['base','olhos'].map(esperar));
   function alpha(img) {
@@ -147,7 +206,7 @@ async function testar() {
         Math.abs(cy(nav[i])-cy(nav[i+1]))<.15 && Math.abs(cy(nav[i])-cy(nav[0])-i/2*passo)<.15,
       'Centros simétricos na borda e intervalos iguais em '+largura);
     }
-    const botoes = [...d.querySelectorAll('button:not(.seletor)')].map(b=>b.getBoundingClientRect());
+    const botoes = [...d.querySelectorAll('button:not(.seletor, .remover-peca)')].map(b=>b.getBoundingClientRect());
     for (const [i,a] of botoes.entries()) {
       afirmar(a.width>=44 && a.height>=44 && a.x>=-.1 && a.right<=d.documentElement.clientWidth+.25,
         'Alvos no viewport e com pelo menos 44 px em '+largura);
@@ -163,15 +222,49 @@ async function testar() {
         'Grupos mobile abaixo e lado a lado');
       if (!w.matchMedia('(max-width:310px)').matches) afirmar(
         cruz.right < centro.left && centro.right < acoes.left,
-        'Sorteio e reset entre os grupos no mobile em ' + largura + ' × ' + altura +
+        'Botões amarelos entre os grupos no mobile em ' + largura + ' × ' + altura +
           ': ' + [w.innerWidth, d.documentElement.clientWidth, cruz.right, centro.left, centro.right, acoes.left].join(', ')
       );
     } else {
       afirmar(cruz.right<quadro.left && centro.left>quadro.right && centro.right<acoes.left &&
-        Math.abs(centro.top-acoes.top)<.15 && Math.abs(centro.bottom-acoes.bottom)<.15,
-        'Seis botões juntos à direita em '+largura);
+        Math.abs(cy(centro)-cy(acoes))<.15,
+        'Controles agrupados à direita em '+largura);
       afirmar(centro.left-quadro.right<95 && Math.abs(cy(cruz)-cy(quadro))<.15,
         'Controles próximos e alinhados ao quadro em '+largura);
+    }
+    if (largura === 844 || largura === 390 || (largura === 320 && altura === 568)) {
+      click('proximoAcessorio'); await esperar('acessorio');
+      const remover = el('removerParte');
+
+      function verificarRemocaoAoLadoDasSetas() {
+        remover.scrollIntoView({block:'nearest', inline:'nearest'});
+        const contorno = el('contornoEdicao').getBoundingClientRect();
+        const alvo = remover.getBoundingClientRect();
+        const icone = remover.querySelector('svg').getBoundingClientRect();
+        afirmar(Math.abs(cy(icone) - contorno.top + 2) < .25 && cx(icone) <= contorno.right + 2.25,
+          'X segue a borda superior do mesmo canto em ' + largura);
+        afirmar(alvo.width >= 44 && alvo.height >= 44
+          && remover.contains(d.elementFromPoint(cx(icone), cy(icone))),
+          'X acessível ao toque em ' + largura);
+        for (const seta of d.querySelectorAll('.navegacao .proximo')) {
+          const limite = seta.getBoundingClientRect();
+          afirmar(alvo.right <= limite.left || alvo.left >= limite.right
+            || alvo.bottom <= limite.top || alvo.top >= limite.bottom,
+          'Área de clique do X separada das setas em ' + largura);
+          if (cy(limite) >= 0 && cy(limite) < w.innerHeight) {
+            afirmar(seta.contains(d.elementFromPoint(cx(limite), cy(limite))),
+              'Seta acessível ao toque em ' + largura);
+          }
+        }
+      }
+
+      verificarRemocaoAoLadoDasSetas();
+      for (let passo = 0; passo < 10; passo++) { click('moverDireita'); click('subir'); }
+      verificarRemocaoAoLadoDasSetas();
+      afirmar(parseFloat(remover.style.getPropertyValue('--recuo-remocao')) > 0,
+        'O X recua quando se aproxima da seta em ' + largura);
+      click('restaurar');
+      click('anteriorAcessorio');
     }
     matriz.viewport.push({largura,altura,passo:Number(passo.toFixed(2))});
   }
@@ -182,6 +275,7 @@ async function testar() {
   afirmar(['color','backgroundColor','borderTopColor'].every(prop => estiloReset[prop] === estiloSorteio[prop]),
     'Reset e sorteio usam a mesma paleta');
 
+  click('proximoAcessorio'); await esperar('acessorio');
   for (const traco of ['7.5','8.5','9.5','10.5']) {
     d.documentElement.dataset.traco=traco;
     const setas = Number(traco), ferramentas = setas - 2, acoes = ferramentas - 1;
@@ -189,6 +283,7 @@ async function testar() {
       (x.closest('.exportacao') ? 6.5 : x.closest('.seta') ? setas : x.closest('.acoes') ? acoes : ferramentas)), 'Traços da navegação e das ferramentas em '+traco);
     matriz.tracos.push({setas,ferramentas,acoes});
   }
+  click('anteriorAcessorio');
 
   const emitidos = [];
   const simulado = { connected:true, index:0, mapping:'standard', id:'Simulado', axes:[0,0],

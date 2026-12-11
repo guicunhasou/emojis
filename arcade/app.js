@@ -26,6 +26,8 @@ const estado = {
   parteSelecionada: null
 };
 let ultimoToque = null;
+let remocaoPendente = null;
+let prazoDesfazer;
 
 const botoes = {
   sorteio: document.getElementById('aleatorio'),
@@ -34,10 +36,15 @@ const botoes = {
   espelhoY: document.getElementById('espelharVertical'),
   avancar: document.getElementById('avancarCamada'),
   recuar: document.getElementById('recuarCamada'),
-  restaurar: document.getElementById('restaurar')
+  restaurar: document.getElementById('restaurar'),
+  removerParte: document.getElementById('removerParte'),
+  desfazerRemocao: document.getElementById('desfazerRemocao'),
+  baixar: document.getElementById('baixarEmoji'),
+  copiar: document.getElementById('copiarEmoji')
 };
 const composicao = document.getElementById('composicao');
 const contorno = document.getElementById('contornoEdicao');
+const setasDireitas = document.querySelectorAll('.navegacao .proximo');
 const expressao = document.getElementById('expressao');
 const selecao = document.getElementById('selecao');
 const formatar = new Intl.NumberFormat('pt-BR');
@@ -65,6 +72,7 @@ function selecionar(id) {
 
 function selecionarVizinho(sentido) {
   const opcoes = ordemNavegacao.filter(visivel);
+  if (!opcoes.length) return;
   const atual = opcoes.indexOf(estado.parteSelecionada);
   selecionar(opcoes[((atual === -1 && sentido < 0 ? 0 : atual) + sentido + opcoes.length) % opcoes.length]);
 }
@@ -77,6 +85,12 @@ function atualizarCamadas() {
   for (const [posicao, id] of estado.ordem.entries()) {
     grupos[id].imagem.style.zIndex = posicao + 1;
   }
+}
+
+function posicionarCamada(id, posicao) {
+  estado.ordem.splice(estado.ordem.indexOf(id), 1);
+  estado.ordem.splice(posicao, 0, id);
+  atualizarCamadas();
 }
 
 function mudarCamada(sentido) {
@@ -109,6 +123,30 @@ function atualizarTransformacao(grupo) {
   estilo.setProperty('--pivo-y', porcentagem(pivo.y));
 }
 
+function posicionarRemover() {
+  if (contorno.hidden) return;
+
+  const remover = botoes.removerParte;
+  const alvo = remover.getBoundingClientRect();
+  const recuoAtual = Number.parseFloat(remover.style.getPropertyValue('--recuo-remocao')) || 0;
+  const cantoEsquerdo = alvo.left + recuoAtual;
+  const cantoDireito = alvo.right + recuoAtual;
+  const folga = 2;
+  let recuo = 0;
+
+  // Recoloca a área de clique na parte interna do canto quando ela alcança uma seta.
+  for (const seta of setasDireitas) {
+    const limite = seta.getBoundingClientRect();
+    const mesmaAltura = alvo.top < limite.bottom + folga && alvo.bottom > limite.top - folga;
+    if (mesmaAltura && cantoEsquerdo < limite.right) {
+      recuo = Math.max(recuo, cantoDireito - limite.left + folga);
+    }
+  }
+  remover.style.setProperty('--recuo-remocao', `${recuo}px`);
+}
+
+window.addEventListener('resize', posicionarRemover);
+
 function atualizarContorno() {
   const grupo = grupos[estado.parteSelecionada];
   const limites = grupo ? analisar(grupo.imagem)?.limites : null;
@@ -121,11 +159,12 @@ function atualizarContorno() {
   contorno.style.top = porcentagem(limites.y + y);
   contorno.style.width = porcentagem(limites.largura);
   contorno.style.height = porcentagem(limites.altura);
+  posicionarRemover();
 }
 
 function atualizarImagem(id) {
   const grupo = grupos[id];
-  const { caminho } = grupo.opcoes[grupo.atual];
+  const caminho = grupo.opcoes[grupo.atual]?.caminho;
   grupo.imagem.hidden = !caminho;
   if (!caminho) return;
   if (grupo.imagem.getAttribute('src') !== caminho) grupo.imagem.src = caminho;
@@ -133,8 +172,8 @@ function atualizarImagem(id) {
 }
 
 function descricaoDaParte(id) {
-  if (!visivel(id)) return 'Sem acessório';
   const grupo = grupos[id];
+  if (!visivel(id)) return `Sem ${grupo.rotulo.toLowerCase()}`;
   const opcao = grupo.opcoes[grupo.atual];
   const base = `${grupo.rotulo} ${grupo.atual + 1} de ${grupo.opcoes.length}`;
   return opcao.rotulo ? `${base}: ${opcao.rotulo}` : base;
@@ -148,6 +187,13 @@ function descricaoDoAjuste(transformacao) {
   if (espelhoX) detalhes.push('espelho horizontal');
   if (espelhoY) detalhes.push('espelho vertical');
   return detalhes.join(', ') || 'posição e orientação originais';
+}
+
+function atualizarDesfazer() {
+  const botao = botoes.desfazerRemocao;
+  const tinhaFoco = document.activeElement === botao;
+  botao.disabled = !remocaoPendente;
+  if (botao.disabled && tinhaFoco) botoes.seletor.focus();
 }
 
 function atualizarEdicao() {
@@ -170,39 +216,90 @@ function atualizarEdicao() {
   botoes.restaurar.disabled = !id || (!Object.values(transformacao).some(Boolean)
     && estado.ordem.indexOf(id) === ordemOriginal.indexOf(id));
   botoes.restaurar.setAttribute('aria-label', `Restaurar ${parte}`);
+  const rotuloRemocao = `Remover ${parte}`;
+  botoes.removerParte.setAttribute('aria-label', rotuloRemocao);
+  botoes.removerParte.title = rotuloRemocao;
+  atualizarDesfazer();
   atualizarContorno();
 }
 
 function atualizarSelecao() {
   const descricao = Object.keys(grupos).map(descricaoDaParte).join(' · ');
   expressao.setAttribute('aria-label', `Emoji: ${descricao}`);
+  const visiveis = ordemAtiva();
+  botoes.baixar.disabled = botoes.copiar.disabled = visiveis.length === 0;
   atualizarEdicao();
   if (!estado.parteSelecionada) {
     selecao.textContent = `Nenhum elemento selecionado. ${descricao}`;
     return;
   }
 
-  const visiveis = ordemAtiva();
   const id = estado.parteSelecionada;
   const camada = visiveis.indexOf(id) + 1;
   const ajuste = descricaoDoAjuste(grupos[id].transformacao);
   selecao.textContent = `Editando ${descricaoDaParte(id)} · ${ajuste} · camada ${camada} de ${visiveis.length}.`;
 }
 
+function definirParte(id, indice, selecionarParte = true) {
+  grupos[id].atual = indice;
+  ultimoToque = null;
+  atualizarImagem(id);
+  const temParte = visivel(id);
+  if (temParte && selecionarParte) selecionar(id);
+  else if (!temParte && estado.parteSelecionada === id) selecionar(null);
+  else atualizarSelecao();
+}
+
 function trocarParte(id, passo) {
   const grupo = grupos[id];
   const total = grupo.opcoes.length;
-  grupo.atual = (grupo.atual + passo + total) % total;
-  ultimoToque = null;
-  atualizarImagem(id);
-  if (visivel(id)) selecionar(id);
-  else if (estado.parteSelecionada === id) selecionar(null);
-  else atualizarSelecao();
+  if (remocaoPendente?.id === id) cancelarDesfazer();
+  const atual = grupo.atual ?? (passo > 0 ? -1 : 0);
+  definirParte(id, (atual + passo + total) % total);
 }
 
 for (const [id, acao] of Object.entries(navegacao)) {
   document.getElementById(id).addEventListener('click', () => trocarParte(...acao));
 }
+
+function cancelarDesfazer() {
+  clearTimeout(prazoDesfazer);
+  remocaoPendente = null;
+}
+
+function agendarDesfazer() {
+  clearTimeout(prazoDesfazer);
+  prazoDesfazer = setTimeout(() => {
+    cancelarDesfazer();
+    atualizarDesfazer();
+  }, 8000);
+}
+
+botoes.removerParte.addEventListener('click', () => {
+  const id = estado.parteSelecionada;
+  if (!id || contorno.hidden) return;
+  const tinhaFoco = document.activeElement === botoes.removerParte;
+  const { atual, transformacao } = grupos[id];
+  cancelarDesfazer();
+  remocaoPendente = { id, atual, transformacao: { ...transformacao }, camada: estado.ordem.indexOf(id) };
+  definirParte(id, id === 'acessorio' ? 0 : null);
+  if (tinhaFoco) botoes.desfazerRemocao.focus();
+  else agendarDesfazer();
+});
+
+botoes.desfazerRemocao.addEventListener('click', () => {
+  if (!remocaoPendente) return;
+  const { id, atual, transformacao, camada } = remocaoPendente;
+  cancelarDesfazer();
+  grupos[id].transformacao = transformacao;
+  posicionarCamada(id, camada);
+  definirParte(id, atual, !estado.parteSelecionada);
+});
+
+botoes.desfazerRemocao.addEventListener('focus', () => clearTimeout(prazoDesfazer));
+botoes.desfazerRemocao.addEventListener('blur', () => {
+  if (remocaoPendente) agendarDesfazer();
+});
 
 const atalhos = {
   i: navegacao.anteriorOlhos, o: navegacao.proximoOlhos,
@@ -218,6 +315,7 @@ document.querySelector('.navegacao').addEventListener('keydown', event => {
 
 let retornoSorteio;
 botoes.sorteio.addEventListener('click', () => {
+  cancelarDesfazer();
   ultimoToque = null;
   for (const id of ordemOriginal) {
     const grupo = grupos[id];
@@ -312,9 +410,7 @@ botoes.restaurar.addEventListener('click', () => {
   if (!estado.parteSelecionada) return;
   const id = estado.parteSelecionada;
   grupos[id].transformacao = novaTransformacao();
-  estado.ordem.splice(estado.ordem.indexOf(id), 1);
-  estado.ordem.splice(ordemOriginal.indexOf(id), 0, id);
-  atualizarCamadas();
+  posicionarCamada(id, ordemOriginal.indexOf(id));
   aplicarEdicao(document.getElementById('subir'));
 });
 

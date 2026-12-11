@@ -117,6 +117,10 @@ function exibirAmostra(nome, blob) {
 }
 
 async function testar() {
+  await new Promise(resolve => {
+    frame.addEventListener('load', resolve, { once:true });
+    frame.contentWindow.location.reload();
+  });
   const w = frame.contentWindow, d = frame.contentDocument;
   const el = id => d.getElementById(id);
   const click = id => el(id).click();
@@ -125,7 +129,7 @@ async function testar() {
   let modoCopia = 'png';
   let itensCopiados, arquivo;
   let erroAoAnexar;
-  const resultados = { bases:[], extremos:[], copiaSimulada:[], sequencias:[], milissegundos:[] };
+  const resultados = { bases:[], remocao:[], extremos:[], copiaSimulada:[], sequencias:[], milissegundos:[] };
 
   w.HTMLAnchorElement.prototype.click = function () {
     if (!this.download) return origClick.call(this);
@@ -162,7 +166,7 @@ async function testar() {
     });
   }
 
-  async function baixar(legenda, verificar = false, salvar = false) {
+  async function baixar(legenda, verificar = false, salvar = false, verificarPixels) {
     const antes = JSON.stringify(lerEstado());
     const css = verificar ? referencia(d, w) : null;
     arquivo = null;
@@ -176,6 +180,7 @@ async function testar() {
     const png = await carregarPNG(blob);
     try {
       const b = lerImagem(png);
+      verificarPixels?.(png);
       const erro = css ? comparar(css, png, b) : null;
       if (salvar) await exibirAmostra(legenda, blob);
       return { legenda, bytes:blob.size, caixa:b, erro };
@@ -199,15 +204,53 @@ async function testar() {
     finally { png.width = 0; }
   }
 
+  async function testarRemocao() {
+    const pixels = canvas => canvas.getContext('2d').getImageData(0, 0, lado, lado).data;
+    let original, comOculos;
+    await pronto();
+    resultados.remocao.push(await baixar('sem-acessorio', false, false, png => {
+      original = pixels(png);
+    }));
+
+    click('proximoAcessorio');
+    await pronto();
+    resultados.remocao.push(await baixar('com-oculos', false, false, png => {
+      comOculos = pixels(png);
+      afirmar(comOculos.some((valor, i) => valor !== original[i]), 'Os óculos aparecem no PNG');
+    }));
+
+    afirmar(!el('contornoEdicao').hidden, 'O X aparece no contorno dos óculos');
+    click('removerParte');
+    resultados.remocao.push(await baixar('apos-apagar', false, false, png => {
+      afirmar(pixels(png).every((valor, i) => valor === original[i]),
+        'O PNG após apagar é idêntico ao original, pixel a pixel');
+    }));
+
+    click('desfazerRemocao');
+    await pronto();
+    resultados.remocao.push(await baixar('apos-desfazer', false, false, png => {
+      afirmar(pixels(png).every((valor, i) => valor === comOculos[i]),
+        'Desfazer restaura o mesmo PNG com óculos, pixel a pixel');
+    }));
+    click('anteriorAcessorio');
+  }
+
   try {
-    for (let i=0; i<12; i++) {
+    await testarRemocao();
+    const totalBases = 11;
+    const primeiraBase = el('base').src;
+    const basesVisitadas = new Set();
+    for (let i = 0; i < totalBases; i++) {
       await pronto();
+      basesVisitadas.add(el('base').currentSrc);
       resultados.bases.push(await baixar('base-'+String(i+1).padStart(2,'0'), i===0 || i===8, i===0 || i===8));
       click('proximaBase');
       repetir('proximoOlhos',3);
       repetir('anteriorBoca',2);
       repetir('proximoAcessorio',3);
     }
+    afirmar(basesVisitadas.size === totalBases && el('base').src === primeiraBase,
+      'O teste percorre as 11 bases distintas e volta à primeira');
 
     // Composições assimétricas com partes afastadas em direções opostas.
     click('proximoAcessorio');
